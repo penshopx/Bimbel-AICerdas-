@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import FloatingChatbot from "@/components/FloatingChatbot";
-import ThemeProvider from "@/components/ThemeProvider";
 import ThemeToggle from "@/components/ThemeToggle";
 
 const geistSans = Geist({
@@ -45,11 +44,9 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <ThemeProvider>
-          {children}
-          <FloatingChatbot />
-          <ThemeToggle />
-        </ThemeProvider>
+        {children}
+        <FloatingChatbot />
+        <ThemeToggle />
       </body>
     </html>
   );
