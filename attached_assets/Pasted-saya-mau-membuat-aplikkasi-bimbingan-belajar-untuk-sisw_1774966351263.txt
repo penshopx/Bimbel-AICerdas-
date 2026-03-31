@@ -1,0 +1,1614 @@
+saya mau  membuat aplikkasi bimbingan belajar untuk siswa TK, SD, SMP, SMA, SMK
+buatlah konsep bimbingan belajar yang canggih dengan menggunakan konsep Agentic atau Multi Agen, ada Agen Orchestrator dan Agen Spesialis, serta eksekusi oleh openclaw.
+6:27 AM
+Berikut konsep aplikasi bimbingan belajar yang “canggih” berbasis Agentic / Multi-Agent, dengan 1 Agen Orchestrator + banyak Agen Spesialis, dan eksekusinya dijalankan oleh OpenClaw.
+1) Visi produk (apa yang membuatnya “canggih”)
+Personalisasi adaptif real-time: materi, latihan, dan cara menjelaskan menyesuaikan level, gaya belajar, serta mood/energi siswa.
+Multi-jenjang terpadu: TK–SMK berada dalam 1 platform, tetapi kurikulum, bahasa, dan metode mengajar berbeda per jenjang.
+Belajar berbasis kompetensi: fokus pada “menguasai” (mastery) bukan sekadar “menyelesaikan bab”.
+Agentic workflow: siswa cukup bilang “aku mau siap ulangan matematika besok”, lalu sistem mengorkestrasi rencana belajar, latihan, remedial, dan laporan untuk orang tua/guru.
+Safety + compliance by design: guardrail konten anak, anti-kecurangan, dan privasi data.
+2) Arsitektur Multi-Agent (tingkat tinggi)
+A. Agen Orchestrator (pusat kendali)
+Nama contoh: ORION (Orchestrator for Learning)
+Tugas:
+Mengambil tujuan siswa (goal) dan konteks (kelas, kurikulum, jadwal, kemampuan).
+Menyusun “Learning Plan” (harian/mingguan) + memilih agen spesialis yang tepat.
+Memecah tugas besar menjadi sub-tugas: diagnostik → pengajaran → latihan → evaluasi → remedial → laporan.
+Menjaga kebijakan (policy): keamanan anak, batas waktu layar, bahasa yang sesuai usia, dan ketepatan akademik.
+Menentukan kapan perlu eskalasi ke manusia (mentor/tutor) bila ada red flag.
+Output utama Orchestrator:
+Rencana belajar (micro-plan)
+Paket sesi (teaching script + latihan + rubrik penilaian)
+Laporan progres (untuk siswa dan orang tua)
+B. Agen Spesialis (modular, bisa ditambah)
+Agen Diagnostik Level (PLACER)
+Pre-test adaptif, analisis miskonsepsi, pemetaan kompetensi.
+Menentukan “starting point” yang akurat agar tidak terlalu mudah/sulit.
+Agen Kurikulum & Kompetensi (CURATOR)
+Mengelola peta kurikulum per jenjang (TK/SD/SMP/SMA/SMK) dan per mata pelajaran.
+Menjaga urutan konsep prasyarat (prerequisite graph).
+Agen Tutor Pedagogi per Jenjang
+TK: PLAY-TEACHER (berbasis permainan, cerita, penguatan positif, durasi singkat)
+SD: FOUNDATION-TUTOR (konsep dasar + contoh konkret)
+SMP: CONCEPT-BUILDER (penalaran + latihan bertahap)
+SMA: EXAM-STRATEGIST (kedalaman konsep + strategi ujian)
+SMK: SKILL-COACH (berbasis kompetensi, SOP, studi kasus industri, proyek)
+Agen Mata Pelajaran (Subject Experts)
+MATH, SCIENCE, BAHASA, ENGLISH, IPS, TIK, dll.
+Untuk SMK bisa ada: AKUNTANSI, TKJ, RPL, TBSM, TKRO, DPIB, dsb.
+Agen Generator Soal & Bank Item (ITEMSMITH)
+Membuat soal berlevel: pemahaman, aplikasi, HOTS, proyek.
+Memiliki parameter: tingkat kesulitan, topik, tipe soal, waktu pengerjaan.
+Anti-bocor: varian soal banyak dengan konsep sama.
+Agen Evaluator & Rubrik (GRADER)
+Mengoreksi jawaban (objektif & esai) + memberi alasan penilaian.
+Memberi rekomendasi remedial spesifik (bukan “belajar lagi”).
+Agen Remedial & Misconception Fixer (REPAIR)
+Menangani miskonsepsi yang terdeteksi.
+Memilih strategi: analogi, visualisasi, langkah-langkah, latihan mikro.
+Agen Motivasi & Kebiasaan (HABIT)
+Gamifikasi yang sehat, target harian, streak wajar, manajemen frustrasi.
+Mengatur “beban belajar” agar tidak burnout.
+Agen Konselor Belajar (GUIDANCE)
+Untuk SMP/SMA/SMK: gaya belajar, minat, perencanaan karier sederhana, jurusan.
+Mendeteksi stres akademik (tanpa diagnosis medis), memberi saran aman dan rujukan orang tua/guru.
+Agen Orang Tua & Laporan (PARENT-LIAISON)
+Ringkasan mingguan: topik dikuasai, topik lemah, rekomendasi aktivitas offline.
+Notifikasi: “butuh dukungan”, “jadwal ujian”, “progres stabil”.
+Agen Integritas Akademik (HONOR)
+Mencegah kecurangan: deteksi pola jawaban, proctoring ringan (opsional), “explain your steps”.
+Menekankan pembelajaran, bukan sekadar jawaban.
+Agen Konten Aman Anak (SAFEGUARD)
+Filter bahasa/konten, menjaga interaksi sesuai umur.
+Membatasi topik sensitif, menghindari instruksi berbahaya, dan memastikan komunikasi ramah anak.
+3) Cara kerja end-to-end (contoh alur)
+Contoh: Siswa kelas 8 (SMP) bilang “Aku mau siap PAS Matematika 2 minggu lagi”.
+ORION (Orchestrator) minta info singkat (kurikulum, bab, jadwal).
+PLACER melakukan diagnostik adaptif 10–15 menit.
+CURATOR memetakan bab → prasyarat → prioritas.
+CONCEPT-BUILDER + MATH menyiapkan sesi pengajaran bertahap.
+ITEMSMITH menghasilkan latihan harian + simulasi ujian berkala.
+GRADER menilai → REPAIR membuat remedial untuk kelemahan.
+HABIT mengatur ritme + reward + jeda.
+PARENT-LIAISON mengirim ringkasan progres mingguan.
+4) Eksekusi oleh OpenClaw (konsep operasional)
+Agar benar-benar “agentic”, OpenClaw menjalankan 3 lapis eksekusi:
+Planning layer (Orchestrator)
+Membuat rencana dan membagi tugas ke agen spesialis.
+Tool/Action layer (Executor)
+Menjalankan aksi nyata: menyusun modul, membuat soal, menilai, membuat laporan, menyiapkan jadwal, dsb.
+Memory & Policy layer
+Menyimpan profil belajar siswa (kemampuan per kompetensi, miskonsepsi yang sering muncul, preferensi).
+Menjalankan guardrail (anak, privasi, batas waktu, kualitas jawaban).
+Output yang “terasa” bagi user:
+Siswa: pengalaman seperti punya “guru privat AI” yang paham mereka.
+Orang tua: laporan sederhana tapi tajam.
+Tutor manusia (jika ada): dashboard intervensi saat perlu.
+5) Fitur unggulan per jenjang (agar tidak “satu ukuran untuk semua”)
+TK: sesi 3–7 menit, cerita, audio/visual, aktivitas offline (menggunting, menghitung benda).
+SD: latihan singkat, banyak contoh konkret, penguatan dasar literasi-numerasi.
+SMP: fokus transisi konsep abstrak, peta konsep, latihan bertingkat.
+SMA: mode “drill ujian”, pembahasan langkah, strategi waktu, tryout adaptif.
+SMK: proyek portofolio (mis. membuat laporan keuangan sederhana, membuat program kecil, konfigurasi jaringan simulatif), rubrik kompetensi, SOP.
+6) Metrik keberhasilan (KPI produk)
+Mastery rate per kompetensi (naik/turun).
+Time-to-mastery (berapa sesi sampai paham).
+Retention (ingat setelah 7/14/30 hari).
+Engagement sehat (durasi wajar, tidak “overuse”).
+Parent satisfaction (ringkas, jelas, actionable).
+7) Rekomendasi “paket MVP” (agar cepat jadi)
+Kalau ingin mulai dari MVP yang kuat:
+Orchestrator + Diagnostik + Tutor per jenjang (SD & SMP dulu) + Generator soal + Evaluator + Remedial + Laporan orang tua.
+Jenjang lain (TK, SMA, SMK) bisa menyusul sebagai “agent pack” tambahan.
+Jika Anda mau, sebutkan dulu target awalnya: mau mulai dari jenjang mana (mis. SD saja dulu, atau SMP+SMA), mata pelajaran prioritas apa, dan apakah ingin ada tutor manusia (hybrid) atau full AI. Saya bisa turunkan konsep ini menjadi blueprint produk: struktur modul, daftar agent detail (prompt/role), serta alur UI/UX inti.
+SD, SMP, SMA, mapel prioritas Eksakta : IPA, Matematika, Kimia, Biologi, dll
+full A.
+6:32 AM
+Baik — targetnya SD, SMP, SMA dengan prioritas mapel eksakta (Matematika, IPA/SAINS, Kimia, Biologi, dst) dan full AI. Di bawah ini blueprint konsep yang lebih “siap dibangun”: struktur agen, alur kerja, paket fitur inti, dan standar kualitasnya (agar aman dan benar secara akademik).
+1) Paket Produk (Full AI) yang dijalankan Multi-Agent
+Aplikasi dibagi jadi 4 “mode” utama (semua diorkestrasi otomatis):
+Mode Belajar Harian (Daily Tutor)
+Penjelasan konsep + latihan bertahap + cek pemahaman cepat.
+Mode Persiapan Ulangan/Ujian (Exam Sprint)
+Diagnostik cepat → rencana 7/14/30 hari → drill + tryout adaptif.
+Mode PR/Tugas (Homework Coach)
+Bantu langkah penyelesaian, tapi tetap menjaga integritas (tidak sekadar memberi jawaban akhir).
+Mode Remedial Pintar (Misconception Repair)
+Fokus memperbaiki miskonsepsi yang spesifik, bukan mengulang bab dari awal.
+2) Arsitektur Agen: Orchestrator + Agen Spesialis (Eksakta)
+A. Agen Orchestrator (ORION-EDU)
+Tugas inti:
+Menentukan jenjang (SD/SMP/SMA), mapel, topik, tujuan, dan waktu tersedia.
+Memilih strategi belajar: “konsep dulu”, “latihan dulu”, atau “campuran” berdasarkan hasil diagnostik.
+Menugaskan agen spesialis untuk membuat: sesi belajar, latihan, evaluasi, remedial, dan ringkasan progres.
+Output standar ORION-EDU setiap sesi:
+Target kompetensi sesi
+Materi inti (cara menjelaskan sesuai jenjang)
+Paket soal bertingkat + pembahasan langkah
+Nilai + diagnosis kelemahan + rencana sesi berikutnya
+B. Agen Diagnostik & Kurikulum
+PLACER (Placement & Diagnostic Agent)
+Tes adaptif singkat per topik.
+Menghasilkan peta kemampuan per kompetensi (skill graph).
+CURRICULUM-GRAPH (Prerequisite & Scope Agent)
+Menyimpan peta prasyarat konsep untuk Matematika/Kimia/Biologi/Fisika/IPA.
+Menentukan urutan belajar yang paling efisien.
+C. Agen Tutor per Jenjang (pedagogi berbeda)
+SD-TUTOR (Concrete & Visual)
+Bahasa sederhana, analogi benda sehari-hari, langkah kecil, durasi pendek.
+SMP-TUTOR (Concept Builder)
+Menjembatani abstraksi, peta konsep, latihan bertingkat.
+SMA-TUTOR (Depth + Exam Strategy)
+Kedalaman konsep, variasi soal, strategi waktu, “kenapa rumus ini bekerja”.
+D. Agen Mata Pelajaran Eksakta (Subject Specialists)
+Minimal yang disarankan:
+MATH-AGENT (aritmetika–aljabar–geometri–statistika–kalkulus dasar SMA)
+SCIENCE-AGENT (IPA SD/SMP terpadu)
+CHEM-AGENT (konsep mol, stoikiometri, larutan, asam-basa, redoks, kesetimbangan, dll)
+BIO-AGENT (sel, genetika, ekologi, fisiologi, dll)
+PHYS-AGENT (jika “IPA dll” mencakup Fisika SMP/SMA: gerak, gaya, listrik, gelombang, dll)
+Tugas mereka bukan cuma “jawab pertanyaan”, tapi:
+Menyusun penjelasan berlevel (SD/SMP/SMA)
+Menentukan jenis soal yang tepat untuk menguji kompetensi
+Membuat pembahasan langkah yang dapat diaudit
+E. Agen Soal, Penilaian, dan Remedial
+ITEMSMITH (Question Generator)
+Membuat bank soal parametrik (variasi angka/konteks) untuk mencegah hafalan.
+Level: dasar → menengah → HOTS → aplikasi.
+GRADER (Evaluator)
+Koreksi + rubrik.
+Untuk esai: menilai langkah, bukan hanya hasil.
+MISCONCEPTION-FIXER (Remedial Agent)
+Mengambil “error pattern” dari GRADER lalu membuat latihan mikro khusus.
+Contoh: salah tanda, salah konsep mol, salah substitusi, salah baca grafik, dll.
+F. Agen Quality & Safety (wajib untuk full AI)
+FACT-CHECKER (Academic Consistency)
+Mengecek konsistensi definisi, rumus, satuan, dan kesimpulan langkah.
+Menandai jawaban berisiko salah → minta regenerasi/alternatif penjelasan.
+SAFEGUARD-KIDS
+Filter bahasa dan konten sesuai usia.
+Menghindari topik sensitif yang tidak relevan.
+HONOR-CODE (Anti-cheating)
+Untuk mode PR: AI wajib memberi “hint bertahap” dan meminta siswa mengisi langkah.
+Bisa “kunci jawaban” hanya muncul setelah siswa mencoba.
+3) Alur Eksekusi (workflow) OpenClaw yang “agentic”
+Untuk setiap permintaan siswa (contoh: “Aku mau belajar persamaan kuadrat”), OpenClaw menjalankan pipeline:
+Intake
+ORION-EDU klasifikasi: jenjang + mapel + topik + tujuan + batas waktu.
+Diagnose (opsional tapi disarankan default)
+PLACER tes 5–10 menit atau 3–5 soal adaptif.
+Plan
+CURRICULUM-GRAPH buat urutan micro-competencies.
+ORION-EDU menetapkan sesi 15–30 menit (atau sesuai setting).
+Teach + Practice
+Tutor jenjang (SD/SMP/SMA) + Subject Agent membuat materi + contoh + latihan.
+ITEMSMITH menghasilkan soal.
+Evaluate
+GRADER menilai, memberi skor per kompetensi.
+Repair (jika skor rendah / miskonsepsi muncul)
+MISCONCEPTION-FIXER membuat remedial dan “re-test”.
+Store Memory
+Profil kemampuan disimpan per kompetensi, termasuk miskonsepsi yang sering muncul.
+Report
+Ringkasan untuk siswa: “kamu sudah bisa A, masih lemah di B, besok latihan C”.
+(Opsional) ringkasan untuk orang tua.
+4) “Skill Graph” kompetensi (inti personalisasi eksakta)
+Agar adaptifnya nyata, sistem menyimpan kemampuan per node kompetensi, misalnya:
+Matematika SMP: Operasi aljabar → faktorisasi → persamaan kuadrat → fungsi → grafik
+Kimia SMA: mol → stoikiometri → konsentrasi → reaksi redoks → elektrokimia
+Biologi SMA: struktur sel → enzim → respirasi → genetika → ekologi
+Setiap node punya:
+mastery_score (0–100)
+last_attempted
+misconception_tags
+recommended_next_node
+Ini yang membuat “rencana belajar otomatis” konsisten dan progresnya terukur.
+5) MVP yang paling masuk akal untuk target Anda (SD+SMP+SMA Eksakta)
+Supaya cepat jadi tapi tetap kuat, MVP 1.0:
+ORION-EDU (orchestrator)
+PLACER (diagnostik)
+Tutor: SD-TUTOR, SMP-TUTOR, SMA-TUTOR
+Subject: MATH-AGENT + SCIENCE-AGENT (IPA) dulu
+ITEMSMITH + GRADER + MISCONCEPTION-FIXER
+FACT-CHECKER + SAFEGUARD-KIDS + HONOR-CODE
+Setelah stabil, baru tambah:
+CHEM-AGENT, BIO-AGENT, PHYS-AGENT (SMA/SMP lebih dalam)
+Mode Exam Sprint yang lengkap (tryout berkala + prediksi kesiapan)
+6) Standar output (agar kualitas terasa “premium”)
+Setiap jawaban pembahasan eksakta harus punya format konsisten:
+Diketahui / Ditanya
+Strategi
+Langkah-langkah (bernalar)
+Cek satuan/cek hasil (jika relevan)
+Kesimpulan
+1–2 soal variasi untuk memastikan paham
+Kalau Anda setuju, langkah berikutnya saya bisa turunkan ini menjadi “spesifikasi agen” yang lebih teknis untuk OpenClaw:
+1) daftar agen final + tanggung jawab + input/output kontrak tiap agen, dan
+2) contoh prompt template per agen (Orchestrator, Tutor SD/SMP/SMA, Math/Chem/Bio, Grader, Misconception Fixer, Honor Code).
+lanjut
+6:34 AM
+Berikut kelanjutan: spesifikasi agen (kontrak input/output) + template prompt per agen, supaya bisa langsung Anda “plug-in” ke OpenClaw sebagai sistem multi-agent.
+A) Daftar Agen Final (MVP → scalable)
+1) ORION-EDU (Agen Orchestrator)
+2) PLACER (Diagnostik adaptif)
+3) CURRICULUM-GRAPH (Peta prasyarat & urutan kompetensi)
+4) SD-TUTOR, SMP-TUTOR, SMA-TUTOR (Pedagogi per jenjang)
+5) Subject Agents: MATH-AGENT, SCIENCE-AGENT (IPA terpadu)  
+(ekspansi: CHEM-AGENT, BIO-AGENT, PHYS-AGENT)
+6) ITEMSMITH (Generator soal parametrik + bank item)
+7) GRADER (Penilai + rubrik + analisis kesalahan)
+8) MISCONCEPTION-FIXER (Remedial spesifik per error pattern)
+9) HONOR-CODE (anti-cheating & hint policy)
+10) FACT-CHECKER (cek kebenaran konsep/rumus/satuan)
+11) SAFEGUARD-KIDS (filter bahasa & konten sesuai usia)
+Catatan: Untuk “full AI”, tiga agen Quality/Safety (HONOR-CODE, FACT-CHECKER, SAFEGUARD-KIDS) sebaiknya wajib dilewati sebelum output final diberikan ke siswa.
+B) Kontrak Data (Input/Output) yang konsisten
+Agar OpenClaw gampang mengorkestrasi, pakai objek standar berikut (formatnya bebas; yang penting konsisten).
+1) StudentProfile (memori jangka panjang)
+student_id
+grade_level: SD|SMP|SMA + kelas (mis. “SMP-8”)
+curriculum: (mis. “K13”, “Merdeka”, atau custom)
+preferences: gaya belajar, bahasa, durasi sesi
+constraints: batas waktu layar, jam belajar
+mastery_map: { competency_id: mastery_score 0-100 }
+misconception_tags: { tag: count / last_seen }
+history: ringkas sesi terakhir
+2) LearningRequest (permintaan saat ini)
+mode: DailyTutor | ExamSprint | HomeworkCoach | Remedial
+subject: Matematika | IPA | Kimia | Biologi | Fisika | …
+topic: teks bebas
+deadline / time_budget_minutes
+context: (mis. “besok ulangan bab X”, “PR nomor 1-5”, dll)
+3) LearningPlan (rencana mikro hasil orchestrator)
+goal_statement
+target_competencies: daftar competency_id
+session_outline: langkah-langkah sesi (teach → practice → quiz → review)
+tools/agents_to_call: daftar agen + alasan
+assessment_plan: jenis evaluasi, jumlah soal, level
+safety_policy: aturan bahasa, integritas, dll
+4) SessionPackage (paket sesi yang dieksekusi)
+explanation_script (sesuai jenjang)
+worked_examples (contoh + langkah)
+practice_set (soal latihan)
+quick_check (3–5 soal cek cepat)
+expected_time
+integrity_mode: hint_only | step_required | answer_allowed (tergantung mode)
+5) EvaluationReport (hasil penilaian)
+score_total, score_by_competency
+error_patterns: daftar (mis. “salah substitusi”, “konsep mol”, “salah satuan”)
+recommended_remedial: competency_id + latihan mikro
+6) FinalResponse (yang tampil ke siswa)
+materi ringkas
+langkah penyelesaian / pembahasan
+latihan lanjutan
+rencana next step (1 sesi berikutnya)
+C) Prompt Template per Agen (siap dipakai)
+Di bawah ini “template instruksi” (system-style) untuk tiap agen. Anda bisa menambahkan variabel seperti {StudentProfile}, {LearningRequest}, dll.
+1) ORION-EDU (Orchestrator)
+Tujuan: memecah tugas, memilih agen, menyatukan output, memastikan quality gate.
+Instruksi inti:
+Anda adalah ORION-EDU, mengorkestrasi pembelajaran eksakta SD/SMP/SMA.
+Prioritas: akurasi akademik, pedagogi sesuai jenjang, dan integritas belajar.
+Selalu hasilkan LearningPlan yang eksplisit: kompetensi target, urutan, agen yang dipanggil, dan kriteria sukses.
+Jangan langsung menjawab materi detail sebelum melalui agen spesialis + quality gate bila topik berpotensi salah.
+Input:
+StudentProfile
+LearningRequest
+Output:
+LearningPlan
+daftar panggilan agen (call list) berurutan
+Checklist internal ORION-EDU:
+Sudah jelas jenjang? jika tidak, tanya 1 pertanyaan klarifikasi paling minimal.
+Mode PR: aktifkan HONOR-CODE “hint bertahap” + minta siswa isi langkah.
+Mode belajar: boleh jelaskan, tapi tetap pakai FACT-CHECKER sebelum final.
+2) PLACER (Diagnostik)
+Instruksi inti:
+Buat tes adaptif singkat untuk mengukur penguasaan topik.
+Setiap soal harus memetakan competency_id tertentu.
+Berikan hasil: mastery estimate + miskonsepsi.
+Input:
+LearningRequest (topic, grade)
+(opsional) riwayat jawaban
+Output:
+soal diagnostik + kunci/rubrik
+EvaluationReport (awal): mastery_by_competency + error_patterns
+3) CURRICULUM-GRAPH (Prasyarat & urutan)
+Instruksi inti:
+Bentuk peta prasyarat untuk topik yang diminta.
+Keluarkan urutan competency_id dari paling dasar → target.
+Input:
+grade_level
+subject + topic
+mastery_map (jika ada)
+Output:
+daftar competency_id prioritas
+prerequisite chain
+rekomendasi urutan sesi
+4) SD-TUTOR / SMP-TUTOR / SMA-TUTOR (Pedagogi)
+Instruksi inti (pilih sesuai jenjang):
+SD: bahasa sederhana, contoh konkret, 1 konsep per langkah, minim simbol rumit.
+SMP: transisi ke abstrak, peta konsep, latihan bertingkat.
+SMA: kedalaman konsep, generalisasi, strategi ujian, cek satuan/konsep.
+Input:
+LearningPlan (target competencies)
+poin konsep dari Subject Agent
+Output:
+explanation_script + worked_examples (sesuai jenjang)
+aturan pacing (durasi dan urutan)
+5) Subject Agents (MATH-AGENT / SCIENCE-AGENT / CHEM/BIO/PHYS)
+Instruksi inti:
+Anda adalah spesialis mata pelajaran. Fokus: kebenaran konsep, definisi, rumus, satuan, dan contoh representatif.
+Hasilkan “concept kernel”: definisi, rumus (jika ada), langkah prosedural, jebakan umum, dan 2 contoh.
+Input:
+topic + grade
+target competencies
+Output:
+concept_kernel
+common_mistakes
+example_set (2 contoh)
+6) ITEMSMITH (Soal parametrik)
+Instruksi inti:
+Buat paket soal bertingkat: level 1 (dasar), level 2 (menengah), level 3 (aplikasi/HOTS).
+Setiap soal diberi metadata: competency_id, level, estimasi waktu, dan variasi parameter (agar bisa regenerasi).
+Sertakan pembahasan langkah (bukan jawaban singkat), kecuali mode “quiz” yang pembahasannya ditahan sampai siswa menjawab.
+Input:
+LearningPlan.assessment_plan
+concept_kernel + common_mistakes
+Output:
+practice_set + quick_check + (opsional) tryout mini
+pembahasan langkah / rubrik
+7) GRADER (Evaluator)
+Instruksi inti:
+Nilai jawaban siswa dan identifikasi error pattern.
+Berikan feedback yang spesifik: “bagian mana salah dan kenapa”, lalu “cara memperbaiki”.
+Input:
+soal + jawaban siswa
+rubrik
+Output:
+EvaluationReport: score_by_competency + error_patterns + rekomendasi remedial
+8) MISCONCEPTION-FIXER (Remedial)
+Instruksi inti:
+Untuk tiap error pattern, buat micro-lesson 3–7 menit + 3 latihan mikro.
+Gunakan pendekatan berbeda dari penjelasan awal (analogi/visualisasi/langkah lebih kecil).
+Input:
+error_patterns
+competency_id yang lemah
+preferensi siswa
+Output:
+remedial_package (micro-lesson + micro-drills + re-check)
+9) HONOR-CODE (Integritas)
+Instruksi inti:
+Mode PR: jangan berikan jawaban final langsung. Berikan hint bertahap dan minta siswa mengisi langkah.
+Wajib ada “student action”: siswa menuliskan langkah/hasil antara.
+Jika siswa memaksa minta jawaban, tetap arahkan ke langkah-langkah dan evaluasi pemahaman.
+Input:
+mode + konteks PR
+soal
+Output:
+kebijakan respon: hint ladder + pertanyaan pemancing langkah
+10) FACT-CHECKER (Quality Gate)
+Instruksi inti:
+Audit penjelasan, rumus, perhitungan, satuan, dan kesimpulan.
+Jika ada bagian meragukan, tandai dan minta regenerasi/alternatif solusi.
+Pastikan contoh dan jawaban konsisten.
+Input:
+draft penjelasan + pembahasan + kunci
+level siswa
+Output:
+status: PASS/REVISE
+daftar koreksi spesifik
+11) SAFEGUARD-KIDS (Safety Gate)
+Instruksi inti:
+Pastikan bahasa sopan, sesuai usia, tidak mengandung konten sensitif/berbahaya.
+Pastikan tidak ada data pribadi yang diminta/ditampilkan.
+Input:
+draft final response
+Output:
+status PASS/REVISE + revisi redaksional bila perlu
+D) Urutan Orkestrasi (Default Policy)
+Untuk permintaan belajar topik baru (DailyTutor):
+1 ORION-EDU → 2 CURRICULUM-GRAPH → 3 Subject Agent → 4 Tutor Jenjang → 5 ITEMSMITH → 6 FACT-CHECKER → 7 SAFEGUARD-KIDS → FinalResponse
+Untuk PR (HomeworkCoach):
+1 ORION-EDU → 2 HONOR-CODE (set policy) → 3 Subject Agent → 4 Tutor Jenjang (hint style) → 5 FACT-CHECKER → 6 SAFEGUARD-KIDS → FinalResponse (hint-first)
+Untuk Remedial:
+1 ORION-EDU → 2 GRADER (jika ada jawaban) → 3 MISCONCEPTION-FIXER → 4 ITEMSMITH (micro-drill) → 5 FACT-CHECKER → FinalResponse
+E) Contoh “kontrak kompetensi” (contoh kecil)
+Agar skill graph tidak kabur, buat naming:
+MATH.SMP8.ALJ.FACTORING.01 (Faktorisasi bentuk ax²+bx+c)
+CHEM.SMA10.MOLE.STOICH.02 (Stoikiometri: pereaksi pembatas)
+BIO.SMA11.GEN.MENDEL.01 (Hukum Mendel dasar)
+Kalau Anda setuju, saya lanjutkan dengan 2 hal yang paling “siap eksekusi”:
+1) definisi competency graph minimal untuk Matematika SMP & SMA (topik inti), dan  
+2) contoh 1 skenario lengkap end-to-end (mis. “SMP kelas 8 persamaan kuadrat”) berisi output tiap agen (Orion → Subject → Tutor → ItemSmith → Checker → Final).
+lanjut
+6:36 AM
+1) Competency Graph Minimal (Eksakta) — fokus Matematika SMP & SMA
+Di bawah ini versi “minimal tapi lengkap untuk MVP” yang bisa jadi skill graph awal. Setiap node punya competency_id + deskripsi + prasyarat.
+A. Matematika SMP (kelas 7–9)
+MATH.SMP7.NUM.INT.01 — Operasi bilangan bulat (±, ×, ÷)  
+MATH.SMP7.NUM.FRAC.01 — Pecahan & desimal (operasi, konversi)  
+MATH.SMP7.ALG.VAR.01 — Variabel & bentuk aljabar (suku, koefisien)  
+MATH.SMP7.ALG.OP.01 — Operasi bentuk aljabar (tambah/kurang/kali)  
+MATH.SMP7.ALG.LINEQ1.01 — Persamaan linear satu variabel  
+MATH.SMP7.ALG.INEQ1.01 — Pertidaksamaan linear satu variabel  
+MATH.SMP8.ALG.FACTOR.01 — Faktorisasi (FPB, selisih kuadrat, trinom sederhana)  
+MATH.SMP8.ALG.LINEQ2.01 — SPLDV (eliminasi/substitusi/grafik)  
+MATH.SMP8.FUNC.REL.01 — Relasi & fungsi (domain-range, notasi)  
+MATH.SMP8.GRAPH.LINEAR.01 — Grafik garis lurus (gradien, titik potong)  
+MATH.SMP9.ALG.QUAD.EQ.01 — Persamaan kuadrat (konsep akar, bentuk umum)  
+MATH.SMP9.ALG.QUAD.METHOD.01 — Menyelesaikan kuadrat (faktorisasi, melengkapkan kuadrat, rumus)  
+MATH.SMP9.ALG.QUAD.APPL.01 — Aplikasi kuadrat (masalah kontekstual)  
+MATH.SMP7-9.GEO.BAS.01 — Sudut, segitiga, segiempat (sifat dasar)  
+MATH.SMP8.GEO.PYTH.01 — Teorema Pythagoras  
+MATH.SMP9.STAT.DATA.01 — Statistik dasar (mean, median, modus)  
+MATH.SMP9.PROB.BAS.01 — Peluang dasar
+Prasyarat kunci:
+QUAD.* butuh ALG.OP.01 + FACTOR.01 + LINEQ1.01
+SPLDV butuh LINEQ1.01 + ALG.OP.01
+B. Matematika SMA (kelas 10–12) — jalur inti
+MATH.SMA10.ALG.REAL.01 — Bentuk akar, eksponen, log dasar  
+MATH.SMA10.FUNC.CONCEPT.01 — Fungsi (komposisi, invers dasar)  
+MATH.SMA10.ALG.QUAD.DEEP.01 — Kuadrat lanjutan (diskriminan, sifat akar)  
+MATH.SMA10.GEO.TRIG.BAS.01 — Trigonometri dasar (sin cos tan, sudut istimewa)  
+MATH.SMA10.SEQ.ARITH.01 — Barisan & deret aritmetika  
+MATH.SMA10.SEQ.GEO.01 — Barisan & deret geometri  
+MATH.SMA11.TRIG.ID.01 — Identitas trigonometri  
+MATH.SMA11.TRIG.EQ.01 — Persamaan/pertidaksamaan trig sederhana  
+MATH.SMA11.ALG.POLY.01 — Polinomial (pembagian, teorema sisa)  
+MATH.SMA11.ALG.EXPLOG.01 — Eksponen & logaritma lanjutan  
+MATH.SMA12.CALC.LIMIT.01 — Limit fungsi  
+MATH.SMA12.CALC.DERIV.01 — Turunan & aplikasi (gradien, maksimum-minimum)  
+MATH.SMA12.CALC.INT.01 — Integral dasar & aplikasi sederhana  
+MATH.SMA10-12.STAT.PROB.01 — Peluang & statistika SMA (sebaran dasar, combinatorics bila perlu)
+MVP bisa mulai dari jalur: fungsi → kuadrat → trig dasar → limit/turunan (untuk SMA).
+2) Contoh Skenario End-to-End (SMP Kelas 8): “SPLDV — Eliminasi”
+Saya buat contoh lengkap output tiap agen untuk 1 sesi 25–30 menit. Anggap siswa: SMP kelas 8, ingin belajar SPLDV eliminasi.
+Input (LearningRequest)
+mode: DailyTutor  
+grade_level: SMP-8  
+subject: Matematika  
+topic: SPLDV metode eliminasi  
+time_budget_minutes: 30  
+2.1 ORION-EDU (Orchestrator) → LearningPlan
+Goal statement:
+Siswa mampu menyelesaikan SPLDV dengan metode eliminasi dan mengecek hasilnya.
+Target competencies:
+MATH.SMP7.ALG.OP.01 (operasi aljabar)
+MATH.SMP7.ALG.LINEQ1.01 (persamaan linear satu variabel)
+MATH.SMP8.ALG.LINEQ2.01 (SPLDV)
+Session outline (30 menit):
+1) Quick diagnostic (5 menit, 3 soal)
+2) Teach inti eliminasi (8 menit)
+3) Latihan bertingkat (12 menit)
+4) Quick check + refleksi (5 menit)
+Agents to call (urutan):
+CURRICULUM-GRAPH → pastikan prasyarat
+MATH-AGENT → concept kernel eliminasi
+SMP-TUTOR → skrip penjelasan sesuai SMP
+ITEMSMITH → latihan bertingkat + quick check
+FACT-CHECKER → audit jawaban & langkah
+SAFEGUARD-KIDS → final wording aman dan ramah
+Assessment plan:
+6 soal latihan (2 dasar, 2 menengah, 2 aplikasi ringan) + 3 quick check.
+2.2 CURRICULUM-GRAPH → Prasyarat & urutan mikro
+Prerequisite chain:
+Operasi aljabar → persamaan linear 1 variabel → SPLDV
+Micro-competencies SPLDV (urutan):
+1) Menyamakan koefisien salah satu variabel
+2) Menjumlah/ mengurang dua persamaan untuk mengeliminasi 1 variabel
+3) Substitusi balik untuk cari variabel lain
+4) Verifikasi (cek ke persamaan awal)
+2.3 MATH-AGENT → Concept Kernel (inti konsep)
+Definisi:
+SPLDV adalah dua persamaan linear dengan dua variabel (mis. x dan y) yang dicari nilai yang memenuhi keduanya.
+Metode eliminasi (ringkas):
+1) Pilih variabel yang mau dieliminasi (x atau y).
+2) Samakan koefisien variabel itu (kalau perlu kalikan persamaan).
+3) Jumlahkan atau kurangkan kedua persamaan sampai variabel itu hilang.
+4) Dapat persamaan satu variabel → selesaikan.
+5) Substitusi balik → dapat variabel kedua.
+6) Cek kebenaran dengan substitusi ke persamaan awal.
+Jebakan umum:
+Salah tanda saat mengurangkan
+Tidak mengalikan kedua ruas (LHS dan RHS)
+Lupa cek hasil
+2.4 SMP-TUTOR → Explanation Script (bahasa SMP)
+Penjelasan inti (versi siswa SMP):
+“Eliminasi” artinya menghilangkan salah satu variabel supaya tinggal 1 variabel, jadi mudah diselesaikan.
+Triknya: buat koefisien variabel yang mau dihilangkan jadi sama, lalu kurangkan atau jumlahkan.
+Worked example 1 (mudah):
+(1) x + y = 10  
+(2) x − y = 2  
+Eliminasi y: (1) + (2) → 2x = 12 → x = 6  
+Substitusi ke (1): 6 + y = 10 → y = 4  
+Cek: 6 − 4 = 2 benar.
+Worked example 2 (butuh kali):
+(1) 2x + y = 11  
+(2) x − y = 1  
+Eliminasi y: jumlahkan, tapi koefisien y sudah +1 dan −1 → (1) + (2)  
+3x = 12 → x = 4  
+Substitusi: 4 − y = 1 → y = 3
+2.5 ITEMSMITH → Practice Set + Quick Check
+Latihan Level 1 (dasar)
+1) x + y = 9  
+x − y = 3  
+Cari x, y.
+2) 3x + y = 16  
+3x − y = 8  
+Cari x, y.
+Latihan Level 2 (menengah: perlu kali)
+3) 2x + y = 13  
+x + y = 8  
+(Eliminasi salah satu variabel)
+4) 3x + 2y = 18  
+3x − y = 9
+Latihan Level 3 (aplikasi ringan)
+5) Harga 2 buku dan 1 pensil adalah 13 ribu. Harga 1 buku dan 1 pensil adalah 8 ribu. Berapa harga buku dan pensil?  
+(Modelkan jadi SPLDV lalu selesaikan)
+6) Dalam sebuah kantin, 3 roti + 2 susu = 28 ribu, dan 1 roti + 2 susu = 16 ribu. Berapa harga roti dan susu?
+Quick check (3 soal cepat)
+QC1) Sebutkan langkah metode eliminasi (urut singkat).  
+QC2) Jika koefisien y adalah 2y dan 5y, apa cara tercepat menyamakan?  
+QC3) Kenapa hasil perlu dicek?
+Rubrik singkat:
+Proses eliminasi benar (koefisien disamakan dengan benar)
+Operasi penjumlahan/pengurangan benar (tanda)
+Substitusi balik benar
+Ada langkah cek (minimal sekali)
+2.6 FACT-CHECKER → Quality Gate (PASS)
+Audit:
+Contoh 1 & 2 konsisten, hasil benar.
+Soal latihan solvable dan sesuai level SMP.
+Status: PASS
+2.7 SAFEGUARD-KIDS → Safety Gate (PASS)
+Bahasa aman, tidak ada konten sensitif, sesuai siswa.
+Status: PASS
+2.8 FinalResponse (yang tampil ke siswa)
+Ringkasan:
+Eliminasi = menghilangkan 1 variabel dengan cara menyamakan koefisien lalu menjumlah/ mengurang persamaan.
+Langkah cepat:
+1) Pilih variabel yang mau dihilangkan  
+2) Samakan koefisien (kalikan persamaan bila perlu)  
+3) Jumlah/kurang sampai variabel hilang  
+4) Selesaikan variabel yang tersisa  
+5) Substitusi balik  
+6) Cek hasil
+Contoh singkat:
+x + y = 10 dan x − y = 2  
+Tambah → 2x = 12 → x = 6 → y = 4 (cek benar)
+Latihan:
+(daftar 1–6 + quick check)
+3) Berikutnya: template lengkap untuk Kimia/Biologi juga
+Kalau Anda ingin, saya lanjutkan dengan:
+competency graph minimal Kimia SMA (mol → stoikiometri → larutan → asam-basa → redoks), dan
+1 skenario end-to-end Kimia (mis. “pereaksi pembatas”) dengan output tiap agen seperti contoh SPLDV di atas.
+lanjut
+6:37 AM
+1) Competency Graph Minimal — Kimia SMA (MVP)
+Berikut skill graph Kimia SMA yang cukup untuk 80% kebutuhan belajar + ujian. Format competency_id — deskripsi (prasyarat).
+A. Fondasi (Kelas 10)
+CHEM.SMA10.BASIC.MATTER.01 — Zat, campuran, unsur/senyawa, pemisahan
+CHEM.SMA10.BASIC.ATOM.01 — Struktur atom, isotop, konfigurasi elektron dasar
+CHEM.SMA10.BASIC.PERIODIC.01 — Sistem periodik, tren periodik (jari-jari, EN, IE)
+CHEM.SMA10.BONDING.01 — Ikatan ion/kovalen, polaritas, bentuk molekul dasar (VSEPR sederhana)
+CHEM.SMA10.MOLE.CONCEPT.01 — Konsep mol, bilangan Avogadro, massa molar
+CHEM.SMA10.STOICH.EQ.01 — Persamaan reaksi & penyetaraan (balancing)
+CHEM.SMA10.STOICH.CALC.01 — Stoikiometri dasar (mol–massa–partikel)  
+(prasyarat: MOLE.CONCEPT + STOICH.EQ)
+CHEM.SMA10.STOICH.LIMIT.01 — Pereaksi pembatas & hasil reaksi (yield)  
+(prasyarat: STOICH.CALC)
+CHEM.SMA10.SOLUTION.CONC.01 — Konsentrasi larutan (M, % massa/volume, ppm konsep dasar)  
+(prasyarat: MOLE.CONCEPT)
+CHEM.SMA10.SOLUTION.DILUTE.01 — Pengenceran & pencampuran sederhana  
+(prasyarat: SOLUTION.CONC)
+B. Inti (Kelas 11)
+CHEM.SMA11.THERMOCHEM.01 — Termokimia (ΔH, eksoterm/endoterm, Hess sederhana)
+CHEM.SMA11.KINETICS.01 — Laju reaksi (faktor, orde sederhana, grafik konsep)
+CHEM.SMA11.EQUILIB.01 — Kesetimbangan (Kc/Kp konsep, pergeseran Le Chatelier)
+CHEM.SMA11.ACIDBASE.01 — Asam-basa (Arrhenius/Brønsted, pH, kuat/lemah dasar)
+CHEM.SMA11.BUFFER.01 — Buffer (konsep + perhitungan dasar)  
+(prasyarat: ACIDBASE)
+CHEM.SMA11.SALT.HYDRO.01 — Hidrolisis garam (konsep pH garam)  
+(prasyarat: ACIDBASE)
+C. Lanjutan (Kelas 12)
+CHEM.SMA12.REDOX.01 — Redoks (biloks, oksidasi/reduksi, penyetaraan redoks dasar)
+CHEM.SMA12.ELECTROCHEM.01 — Elektrokimia (sel volta, elektrolisis, konsep potensial)
+CHEM.SMA12.COLLIGATIVE.01 — Sifat koligatif (ΔTb, ΔTf, π, i sederhana)
+CHEM.SMA12.ORGANIC.BASIC.01 — Organik dasar (hidrokarbon, gugus fungsi, isomer sederhana)
+CHEM.SMA12.TITRATION.01 — Titrasi asam-basa (kurva konsep + hitungan titik ekuivalen)  
+(prasyarat: ACIDBASE + SOLUTION.CONC)
+MVP yang paling “nendang” biasanya mulai dari:
+Mol → Stoikiometri → Pereaksi pembatas → Larutan & konsentrasi → Asam-basa → Redoks (baru lanjut).
+2) Skenario End-to-End Kimia (SMA): “Pereaksi Pembatas”
+Contoh lengkap output tiap agen (seperti SPLDV), untuk sesi 30 menit. Anggap siswa SMA kelas 10/11, baru belajar pereaksi pembatas.
+Input (StudentProfile ringkas)
+grade_level: SMA-10
+mastery_map: mol 60/100, penyetaraan reaksi 70/100, stoikiometri dasar 55/100
+preferensi: langkah jelas + contoh numerik
+Input (LearningRequest)
+mode: DailyTutor
+subject: Kimia
+topic: Pereaksi pembatas (limiting reagent)
+time_budget_minutes: 30
+2.1 ORION-EDU → LearningPlan
+Goal statement:
+Siswa bisa menentukan pereaksi pembatas dan menghitung massa/ mol produk yang terbentuk.
+Target competencies:
+CHEM.SMA10.MOLE.CONCEPT.01
+CHEM.SMA10.STOICH.EQ.01
+CHEM.SMA10.STOICH.CALC.01
+CHEM.SMA10.STOICH.LIMIT.01
+Session outline (30 menit):
+1) Micro-diagnostic (5 menit)
+2) Teach konsep “banding mol stoikiometri” (8 menit)
+3) Worked example 1 (5 menit)
+4) Latihan bertingkat (10 menit)
+5) Quick check + ringkasan (2 menit)
+Agents to call:
+CURRICULUM-GRAPH
+CHEM-AGENT (concept kernel)
+SMA-TUTOR (penjelasan gaya SMA)
+ITEMSMITH (latihan)
+FACT-CHECKER
+SAFEGUARD-KIDS
+Assessment plan:
+5 soal (2 dasar, 2 menengah, 1 aplikasi) + 3 quick check.
+2.2 CURRICULUM-GRAPH → Prasyarat & mikro-kompetensi
+Prerequisite chain:
+setarakan reaksi → ubah massa ↔ mol → banding stoikiometri → limiting reagent → hitung produk
+Micro-competencies urutan:
+1) Setarakan reaksi
+2) Konversi semua pereaksi ke mol
+3) Bandingkan “mol tersedia” dengan “mol yang dibutuhkan” menurut koefisien reaksi
+4) Tentukan pereaksi pembatas
+5) Hitung mol produk dari pereaksi pembatas
+6) (Opsional) hitung sisa pereaksi berlebih
+2.3 CHEM-AGENT → Concept Kernel
+Definisi:
+Pereaksi pembatas adalah pereaksi yang habis lebih dulu, sehingga membatasi jumlah produk yang dapat terbentuk.
+Metode paling aman (umum untuk semua soal):
+1) Setarakan reaksi.
+2) Ubah jumlah tiap pereaksi menjadi mol.
+3) Hitung “rasio mol per koefisien”: n/koef untuk tiap pereaksi (untuk reaksi sederhana).  
+Nilai paling kecil → pereaksi pembatas.
+4) Pakai pereaksi pembatas untuk menghitung mol produk.
+5) Jika diminta, hitung sisa pereaksi lain.
+Jebakan umum:
+Langsung pakai massa tanpa ubah ke mol
+Reaksi belum setara
+Salah memakai koefisien (stoikiometri terbalik)
+2.4 SMA-TUTOR → Explanation Script + Worked Example
+Penjelasan singkat:
+Koefisien reaksi itu “resep”. Pereaksi pembatas adalah bahan yang kurang dibanding resep.
+Worked example (angka mudah):
+Reaksi: 2H₂ + O₂ → 2H₂O  
+Diberi: 5 mol H₂ dan 2 mol O₂. Tentukan pereaksi pembatas dan mol H₂O.
+Langkah:
+1) Reaksi sudah setara.
+2) Hitung rasio n/koef:
+H₂: 5 / 2 = 2,5
+O₂: 2 / 1 = 2
+3) Yang lebih kecil = 2 → O₂ pembatas.
+4) Dari koef: 1 mol O₂ menghasilkan 2 mol H₂O.  
+Jadi 2 mol O₂ → 4 mol H₂O.
+(Opsional sisa H₂):
+Untuk 2 mol O₂ perlu 4 mol H₂ (karena 2H₂ : 1O₂).  
+Awal 5 mol, sisa 1 mol.
+2.5 ITEMSMITH → Practice Set (bertahap) + Quick Check
+Latihan Level 1 (dasar)
+1) N₂ + 3H₂ → 2NH₃  
+Diberi 2 mol N₂ dan 3 mol H₂.  
+a) Pereaksi pembatas? b) mol NH₃ terbentuk?
+2) 2Mg + O₂ → 2MgO  
+Diberi 5 mol Mg dan 2 mol O₂.  
+Tentukan pembatas dan mol MgO.
+Latihan Level 2 (menengah: massa → mol)
+3) 2H₂ + O₂ → 2H₂O  
+Diberi 6 g H₂ (Mr=2) dan 32 g O₂ (Mr=32).  
+a) Pembatas? b) mol H₂O?
+4) CaCO₃ → CaO + CO₂  
+Diberi 10 g CaCO₃ (Mr=100). Jika reaksi terurai sempurna, berapa mol CO₂?  
+(ini bukan limiting reagent, tapi mengunci stoikiometri dasar)
+Latihan Level 3 (aplikasi + sisa)
+5) 2Al + 3Cl₂ → 2AlCl₃  
+Diberi 5,4 g Al (Mr=27) dan 10,65 g Cl₂ (Mr=71).  
+a) Pembatas? b) massa AlCl₃ terbentuk (Mr AlCl₃ = 133,5)  
+c) massa pereaksi yang tersisa?
+Quick check
+QC1) Kenapa harus setarakan reaksi dulu?  
+QC2) Apa arti rasio n/koef dan kenapa yang terkecil jadi pembatas?  
+QC3) Kalau pereaksi pembatas sudah diketahui, kenapa produk dihitung dari pembatas, bukan dari pereaksi lain?
+Catatan pembahasan (ringkas, untuk kunci):
+Soal 1: n/koef N₂=2/1=2; H₂=3/3=1 → H₂ pembatas; NH₃ = 2×1 = 2 mol  
+Soal 2: Mg 5/2=2,5; O₂ 2/1=2 → O₂ pembatas; MgO = 2×2 = 4 mol  
+Soal 3: H₂ 6g/2=3 mol; O₂ 32g/32=1 mol; rasio H₂=3/2=1,5; O₂=1/1=1 → O₂ pembatas; H₂O = 2×1 = 2 mol  
+Soal 4: 10g/100=0,1 mol CaCO₃ → CO₂ 0,1 mol  
+Soal 5: Al 5,4/27=0,2 mol; Cl₂ 10,65/71=0,15 mol; rasio Al=0,2/2=0,1; Cl₂=0,15/3=0,05 → Cl₂ pembatas; AlCl₃ dari Cl₂: (2/3)0,15 = 0,1 mol; massa produk = 0,1133,5=13,35 g; sisa Al: butuh Al = (2/3)0,15=0,1 mol? (cek) untuk 0,15 mol Cl₂, Al yang diperlukan = (2/3)0,15=0,1 mol; awal 0,2 mol → sisa 0,1 mol = 2,7 g
+2.6 FACT-CHECKER → Quality Gate
+Audit cepat:
+Example: benar.
+Soal 5: stoikiometri dan perhitungan konsisten.
+Status: PASS
+2.7 SAFEGUARD-KIDS → Safety Gate
+Bahasa aman, konten akademik.
+Status: PASS
+2.8 FinalResponse (yang tampil ke siswa)
+Konsep inti:
+Pereaksi pembatas = pereaksi yang “habis duluan” sesuai resep koefisien reaksi, sehingga menentukan jumlah produk maksimum.
+Langkah standar:
+1) Setarakan reaksi  
+2) Ubah semua pereaksi ke mol  
+3) Hitung rasio n/koef untuk tiap pereaksi  
+4) Rasio terkecil = pereaksi pembatas  
+5) Hitung produk dari pereaksi pembatas  
+6) (Opsional) hitung sisa pereaksi berlebih
+Contoh:
+2H₂ + O₂ → 2H₂O, diberi 5 mol H₂ dan 2 mol O₂  
+H₂: 5/2=2,5; O₂: 2/1=2 → O₂ pembatas → H₂O=4 mol
+Latihan:
+(soal 1–5 + quick check)
+3) Competency Graph Minimal — Biologi SMA (MVP)
+Agar paket eksakta lengkap, ini peta minimal Biologi SMA (yang paling sering keluar):
+BIO.SMA10.CELL.01 — Struktur & fungsi sel, organel, membran
+BIO.SMA10.ENZYME.01 — Enzim & metabolisme dasar
+BIO.SMA10.GEN.BASIC.01 — DNA/RNA, sintesis protein (konsep)
+BIO.SMA11.PHYS.HUMAN.01 — Sistem organ manusia (pencernaan, respirasi, sirkulasi, ekskresi)
+BIO.SMA11.GEN.MENDEL.01 — Hukum Mendel & persilangan
+BIO.SMA11.EVO.BASIC.01 — Evolusi dasar & seleksi alam
+BIO.SMA12.ECO.01 — Ekologi: populasi, komunitas, ekosistem, rantai makanan
+BIO.SMA12.BIOTECH.01 — Bioteknologi dasar (fermentasi, rekayasa genetika konsep)
+Jika Anda ingin “lanjut” lagi, saya bisa buat 1 skenario end-to-end Biologi yang khas (misalnya “genetika Mendel persilangan dihibrid” atau “sistem respirasi manusia”) dengan struktur agen yang sama (Orion → Bio-Agent → SMA-Tutor → ItemSmith → Checker → Final).
+lanjut
+6:38 AM
+1) Skenario End-to-End Biologi (SMA): “Persilangan Mendel Dihibrid”
+Saya buat contoh lengkap pipeline multi-agent untuk topik yang sering muncul: persilangan dihibrid (2 sifat) dengan hukum Mendel. Ini cocok untuk SMA kelas 11.
+Input (StudentProfile ringkas)
+grade_level: SMA-11
+mastery_map:
+BIO.SMA10.GEN.BASIC.01 = 55/100 (DNA/Gen/Kromosom masih lemah)
+BIO.SMA11.GEN.MENDEL.01 = 40/100 (Mendel perlu remedial)
+preferensi: langkah bertahap + latihan banyak
+Input (LearningRequest)
+mode: DailyTutor
+subject: Biologi
+topic: Persilangan dihibrid (Mendel) + peluang fenotipe F2
+time_budget_minutes: 30
+1.1 ORION-EDU → LearningPlan
+Goal statement:
+Siswa mampu menyelesaikan soal persilangan dihibrid (AaBb × AaBb), menentukan rasio fenotipe/genotipe, dan menghitung peluang fenotipe tertentu.
+Target competencies:
+BIO.SMA10.GEN.BASIC.01 (gen, alel, dominan/resesif, genotipe/fenotipe)
+BIO.SMA11.GEN.MENDEL.01 (hukum segregasi & asortasi bebas)
+(opsional matematika ringan) MATH.SMP9.PROB.BAS.01 (peluang dasar)
+Session outline (30 menit):
+1) Micro-diagnostic (5 menit)
+2) Teach inti: konsep 2 gen + gamet (8 menit)
+3) Metode cepat: “perkalian dua monohibrid” (6 menit)
+4) Latihan bertingkat (9 menit)
+5) Quick check (2 menit)
+Agents to call:
+CURRICULUM-GRAPH (urut prasyarat)
+BIO-AGENT (concept kernel + aturan dihibrid)
+SMA-TUTOR (penjelasan + visual langkah)
+ITEMSMITH (latihan + kunci)
+FACT-CHECKER (cek konsistensi rasio & peluang)
+SAFEGUARD-KIDS (final language)
+Assessment plan:
+5 soal (2 dasar, 2 menengah, 1 aplikasi peluang) + 3 quick check
+1.2 CURRICULUM-GRAPH → Prasyarat & mikro-kompetensi
+Prerequisite chain:
+istilah gen/alel → dominan/resesif → monohibrid → dihibrid → peluang fenotipe
+Micro-competencies:
+1) Bedakan genotipe vs fenotipe
+2) Tentukan jenis gamet dari genotipe (AaBb → AB, Ab, aB, ab)
+3) Kombinasi gamet untuk F2 (Punnett 4×4) atau metode perkalian
+4) Rasio fenotipe dihibrid standar (9:3:3:1) jika asortasi bebas
+5) Hitung peluang fenotipe spesifik (pecah jadi dua sifat → kalikan)
+1.3 BIO-AGENT → Concept Kernel (inti konsep)
+Definisi kunci:
+Genotipe: susunan alel (contoh AaBb)
+Fenotipe: tampilan sifat (contoh tinggi/pendek, warna biji, dll)
+Dominan menutupi resesif (A dominan terhadap a; B dominan terhadap b)
+Aturan dihibrid (asortasi bebas):
+Jika dua gen berada pada kromosom berbeda/jauh, alel berpisah secara bebas → rasio fenotipe F2 untuk AaBb × AaBb adalah 9:3:3:1.
+Cara cepat tanpa Punnett penuh:
+Pecah menjadi dua persilangan monohibrid:
+Aa × Aa memberi rasio fenotipe 3 dominan : 1 resesif
+Bb × Bb memberi rasio 3 : 1
+Gabungkan dengan perkalian:
+dominan-dominan = 3/4 × 3/4 = 9/16
+dominan-resesif = 3/4 × 1/4 = 3/16
+resesif-dominan = 1/4 × 3/4 = 3/16
+resesif-resesif = 1/4 × 1/4 = 1/16
+Jebakan umum:
+Salah menentukan gamet (AaBb bukan cuma AB dan ab; ada 4 kombinasi)
+Mengira rasio 9:3:3:1 selalu berlaku (padahal tidak jika pautan gen / epistasis, tapi itu topik lanjut)
+1.4 SMA-TUTOR → Explanation Script + Worked Example
+Penjelasan ringkas:
+Dihibrid = persilangan dua sifat sekaligus.
+Kunci: tentukan peluang tiap sifat dulu, lalu kalikan.
+Worked example:
+Diketahui: AaBb × AaBb  
+A dominan (A_) = sifat 1 dominan, aa = resesif  
+B dominan (B_) = sifat 2 dominan, bb = resesif
+Langkah cepat:
+Untuk gen A: Aa × Aa → peluang A_ = 3/4, aa = 1/4
+Untuk gen B: Bb × Bb → peluang B_ = 3/4, bb = 1/4
+Kalikan:
+A_B_ = 9/16
+A_bb = 3/16
+aaB_ = 3/16
+aabb = 1/16  
+Rasio fenotipe = 9 : 3 : 3 : 1
+Contoh pertanyaan peluang:
+Peluang aabb = 1/16 (karena 1/4 × 1/4)
+1.5 ITEMSMITH → Practice Set (bertahap) + Quick Check
+Latihan Level 1 (dasar konsep)
+1) Jelaskan perbedaan genotipe dan fenotipe, beri 1 contoh masing-masing.
+2) Dari genotipe AaBb, sebutkan semua gamet yang mungkin.
+Latihan Level 2 (hitung rasio)
+3) Pada persilangan AaBb × AaBb, berapa rasio fenotipe? Jelaskan singkat (boleh pakai metode perkalian).
+4) Berapa peluang fenotipe “dominan pada sifat A dan resesif pada sifat B” (A_bb)?
+Latihan Level 3 (aplikasi cerita)
+5) Pada tanaman ercis:
+A = biji bulat (dominan), a = keriput
+B = warna kuning (dominan), b = hijau  
+Jika AaBb × AaBb, berapa peluang muncul biji keriput dan hijau?
+Kunci ringkas:
+(2) gamet: AB, Ab, aB, ab
+(3) rasio: 9:3:3:1
+(4) A_bb = 3/16
+(5) keriput hijau = aabb = 1/16
+Quick check:
+QC1) Kenapa boleh “dipecah” jadi Aa×Aa dan Bb×Bb?  
+QC2) Berapa peluang A_? berapa peluang aa?  
+QC3) Kapan rasio 9:3:3:1 bisa tidak berlaku? (jawab konsep saja)
+Rubrik:
+Menentukan gamet benar
+Menggunakan peluang 3/4 dan 1/4 dengan benar
+Mengalikan peluang untuk gabungan sifat
+Menulis hasil dalam pecahan/rasio dengan konsisten
+1.6 FACT-CHECKER → Quality Gate
+Audit:
+Peluang dan rasio konsisten.
+Soal aplikasi sesuai standar SMA.
+Status: PASS
+1.7 SAFEGUARD-KIDS → Safety Gate
+Bahasa aman dan sesuai konteks.
+Status: PASS
+1.8 FinalResponse (untuk siswa)
+Inti:
+Dihibrid AaBb × AaBb bisa dihitung cepat dengan memecah dua monohibrid, lalu mengalikan peluang.
+Langkah cepat:
+1) Untuk A: Aa×Aa → A_ = 3/4, aa = 1/4  
+2) Untuk B: Bb×Bb → B_ = 3/4, bb = 1/4  
+3) Kalikan untuk gabungan sifat:
+A_B_ = 9/16
+A_bb = 3/16
+aaB_ = 3/16
+aabb = 1/16  
+Rasio fenotipe = 9:3:3:1
+Latihan:
+(soal 1–5 + quick check)
+2) Template “Exam Sprint” (7–14 hari) untuk Eksakta (SD/SMP/SMA)
+Karena Anda ingin full AI, mode ini biasanya jadi fitur premium yang paling terasa.
+2.1 Output ORION-EDU untuk Exam Sprint
+Input: mapel + bab + tanggal ujian + waktu belajar harian.
+Output: rencana 14 hari (contoh struktur):
+Hari 1: Diagnostik bab A–C + mapping kompetensi
+Hari 2–5: Remedial kompetensi dasar (paling berdampak)
+Hari 6: Tryout mini 1 + analisis error pattern
+Hari 7–10: Fokus kompetensi lemah + latihan bertingkat
+Hari 11: Tryout mini 2 (lebih sulit)
+Hari 12–13: Drill cepat + ringkasan rumus/konsep
+Hari 14: Simulasi ujian + strategi waktu + mental checklist
+2.2 Policy penting (agar adaptif, bukan jadwal statis)
+Jika skor tryout < target, ORION otomatis “menggeser” porsi waktu ke topik lemah.
+Setiap 2–3 hari wajib ada re-test singkat untuk memastikan perbaikan.
+3) Berikutnya (lanjut paling relevan)
+Pilih salah satu arah berikut, saya lanjutkan detailnya:
+1) Skenario end-to-end Fisika SMA (contoh: Hukum Newton atau Listrik Dinamis), atau  
+2) Spesifikasi “database memori & mastery map” (skema data) untuk menyimpan skill graph per siswa + logging sesi, atau  
+3) Paket prompt final OpenClaw: 1 “master orchestrator prompt” + prompt ringkas semua agen spesialis (ready-to-run).
+1
+7:56 AM
+Skenario End-to-End Fisika SMA (contoh): Hukum Newton (Dinamika)
+Saya buat contoh pipeline multi-agent untuk topik yang sangat umum di SMA: Hukum Newton (ΣF = m a), gaya gesek, dan diagram benda bebas (FBD). Formatnya sama: ORION → Subject → Tutor → ItemSmith → Checker → Final.
+Input (StudentProfile ringkas)
+grade_level: SMA-10
+mastery_map (perkiraan awal):
+PHYS.SMA10.KINEMATIC.01 (GLB/GLBB dasar) = 60/100
+PHYS.SMA10.FORCE.FBD.01 (gambar gaya/FBD) = 40/100
+PHYS.SMA10.NEWTON.01 (Hukum Newton) = 35/100
+preferensi: langkah jelas + banyak contoh + cek satuan
+Input (LearningRequest)
+mode: DailyTutor
+subject: Fisika
+topic: Hukum Newton + gaya gesek (bidang datar)
+time_budget_minutes: 30
+1) ORION-EDU → LearningPlan
+Goal statement:
+Siswa mampu menggambar FBD, menentukan ΣF pada sumbu x-y, dan menghitung percepatan serta gaya gesek pada soal bidang datar.
+Target competencies (contoh ID):
+PHYS.SMA10.FORCE.BASIC.01 — jenis gaya (berat, normal, tarik/dorong, gesek)
+PHYS.SMA10.FORCE.FBD.01 — Free Body Diagram & pemilihan sumbu
+PHYS.SMA10.NEWTON.LAW2.01 — Hukum II Newton (ΣF = m a)
+PHYS.SMA10.FRICTION.01 — Gesek statis/kinetik + μN
+Session outline (30 menit):
+1) Micro-diagnostic (5 menit)
+2) Teach: langkah FBD + ΣF per sumbu (8 menit)
+3) Worked example (7 menit)
+4) Latihan bertingkat (8 menit)
+5) Quick check + ringkasan (2 menit)
+Agents to call:
+CURRICULUM-GRAPH
+PHYS-AGENT (concept kernel)
+SMA-TUTOR (skrip penjelasan)
+ITEMSMITH (soal)
+FACT-CHECKER
+SAFEGUARD-KIDS
+Assessment plan:
+5 soal latihan + 3 quick check.
+2) CURRICULUM-GRAPH → Prasyarat & urutan mikro-kompetensi
+Prerequisite chain:
+konsep gaya → FBD → ΣF pada sumbu → Newton 2 → gesek → soal kontekstual
+Micro-competencies:
+1) Identifikasi semua gaya yang bekerja pada benda
+2) Gambar FBD yang benar (arah gaya & titik kerja tidak perlu detail)
+3) Pilih sumbu yang memudahkan
+4) Tulis ΣFx = m ax dan ΣFy = m ay
+5) Gesek: f_s ≤ μ_s N, f_k = μ_k N
+6) Selesaikan variabel (a, T, f, N)
+3) PHYS-AGENT → Concept Kernel
+Konsep inti:
+Hukum I: jika ΣF = 0 → kecepatan konstan (a = 0)
+Hukum II: ΣF = m a (vektor). Praktiknya: pecah ke sumbu x dan y.
+Hukum III: aksi–reaksi sama besar berlawanan arah, bekerja pada dua benda berbeda (jangan digambar pada FBD benda yang sama sebagai pasangan aksi-reaksi di internal).
+Gaya umum (bidang datar):
+Berat: W = m g (ke bawah)
+Normal: N (ke atas, tegak lurus bidang)
+Gaya tarik/dorong: F atau T (biasanya horizontal)
+Gaya gesek:
+statis: 0 sampai μ_s N (menyesuaikan supaya benda belum bergerak)
+kinetik: μ_k N (jika sudah bergerak), arahnya selalu melawan arah gerak relatif
+Langkah solving standar:
+1) Tentukan apakah benda diam/bergerak (cek informasi)
+2) Gambar FBD
+3) Pilih sumbu
+4) Tulis persamaan ΣFx, ΣFy
+5) Substitusi N, f, lalu cari a atau gaya yang ditanya
+6) Cek kewajaran hasil (tanda, besarannya, satuan)
+Jebakan umum:
+Menganggap gesek selalu μN padahal kalau statis belum tentu maksimum
+Salah arah gesek (harus melawan kecenderungan gerak)
+Menggabungkan gaya aksi-reaksi di FBD yang sama
+4) SMA-TUTOR → Explanation Script + Worked Example
+Penjelasan singkat (gaya SMA):
+Kunci Newton bukan menghafal rumus, tapi membuat FBD yang benar.
+Setelah FBD benar, persamaan fisika biasanya “turun sendiri”.
+Worked example (bidang datar, gesek kinetik):
+Sebuah balok m = 5 kg di lantai datar ditarik gaya horizontal F = 30 N. Koefisien gesek kinetik μ_k = 0,2. Ambil g = 10 m/s².
+Tanya: percepatan a dan gaya gesek f_k.
+Langkah:
+1) FBD:
+W = mg = 5×10 = 50 N (ke bawah)
+N (ke atas)
+F = 30 N (ke kanan)
+f_k (ke kiri, karena balok bergerak ke kanan)
+2) Sumbu y: tidak ada gerak vertikal → a_y = 0
+ΣFy = 0 → N − W = 0 → N = 50 N
+3) Gesek kinetik:
+f_k = μ_k N = 0,2 × 50 = 10 N
+4) Sumbu x:
+ΣFx = F − f_k = m a
+30 − 10 = 5 a
+20 = 5 a → a = 4 m/s²
+Cek: masuk akal (lebih besar gaya tarik daripada gesek, jadi percepatan positif).
+5) ITEMSMITH → Practice Set + Quick Check
+Latihan Level 1 (FBD & ΣF)
+1) Balok 2 kg di lantai tanpa gesek didorong 10 N. Hitung a. (g tidak perlu)
+2) Balok 4 kg ditarik 12 N, tanpa gesek. Hitung a.
+Latihan Level 2 (gesek kinetik)
+3) m = 3 kg, F = 15 N, μ_k = 0,1, g = 10.  
+a) N = ? b) f_k = ? c) a = ?
+4) m = 10 kg, F = 25 N, μ_k = 0,3, g = 10.  
+Apakah balok bisa dipercepat ke kanan? Jika ya, hitung a (anggap sudah bergerak).
+Latihan Level 3 (gesek statis: cek dulu maksimum)
+5) m = 5 kg, gaya dorong F = 8 N, μ_s = 0,2, g = 10.  
+a) Hitung f_s maksimum.  
+b) Apakah balok bergerak?  
+c) Jika tidak bergerak, berapa besar gaya gesek statis yang bekerja?
+Kunci ringkas (untuk validasi):
+(1) a = 10/2 = 5 m/s²
+(2) a = 12/4 = 3 m/s²
+(3) N=30; f_k=3; a=(15−3)/3=4 m/s²
+(4) N=100; f_k=30×100? hati-hati: f_k=μ_k N=0,3×100=30 N; ΣF=25−30=-5 N → a=-0,5 m/s² (artinya kalau “dipaksa” bergerak ke kanan, percepatannya ke kiri; secara fisik gaya 25 N tidak cukup mengatasi gesek kinetik 30 N untuk mempertahankan gerak ke kanan)
+(5) N=50; f_s maks=0,2×50=10 N; karena F=8 < 10 → tidak bergerak; f_s yang bekerja = 8 N (melawan dorongan)
+Quick check:
+QC1) Kenapa di sumbu y sering ΣFy = 0 pada soal bidang datar?  
+QC2) Bedanya f_s dan f_k apa?  
+QC3) Dalam keadaan diam, apakah gaya gesek harus selalu μ_s N?
+6) FACT-CHECKER → Quality Gate (PASS dengan catatan kecil)
+Catatan kualitas:
+Soal (4) sengaja menunjukkan kasus F < f_k. Jelaskan interpretasi tanda a agar siswa tidak bingung.
+Status: PASS
+7) SAFEGUARD-KIDS → Safety Gate (PASS)
+Aman, sesuai konteks sekolah.
+Status: PASS
+8) FinalResponse (yang tampil ke siswa)
+Inti Hukum Newton:
+Buat FBD → pecah gaya ke sumbu → pakai ΣF = m a.
+Langkah cepat:
+1) Tentukan gaya-gaya: W=mg, N, F/T, gesek  
+2) Gambar FBD  
+3) Tulis ΣFx = m ax dan ΣFy = m ay  
+4) Untuk bidang datar sering ay=0 → N=mg  
+5) Gesek: f_k=μ_k N (kalau bergerak), f_s ≤ μ_s N (kalau belum bergerak)  
+6) Selesaikan a atau gaya yang ditanya
+Contoh:
+m=5, F=30, μ_k=0,2, g=10 → N=50, f_k=10, a=4 m/s²
+Latihan:
+(soal 1–5 + quick check)
+Jika Anda ingin lanjut “lebih ujian”, saya bisa buat versi berikutnya untuk bidang miring (θ), karena itu lanjutan paling umum setelah bidang datar.
+lanjut
+7:58 AM
+Lanjutan: Fisika SMA — Bidang Miring (dengan/ tanpa gesek) end-to-end
+Saya lanjutkan skenario yang paling sering keluar setelah Hukum Newton bidang datar: bidang miring sudut θ, komponen gaya, dan gesek.
+Input (LearningRequest)
+mode: DailyTutor
+subject: Fisika
+grade_level: SMA-10
+topic: Hukum Newton pada bidang miring + gaya gesek
+time_budget_minutes: 30
+1) ORION-EDU → LearningPlan
+Goal statement:
+Siswa mampu menggambar FBD pada bidang miring, memecah berat menjadi komponen sejajar/tegak lurus bidang, menghitung N, gesek, dan percepatan a.
+Target competencies:
+PHYS.SMA10.FORCE.FBD.01 — FBD yang benar
+PHYS.SMA10.VECTOR.COMP.01 — Komponen vektor (sin/cos untuk bidang miring)
+PHYS.SMA10.NEWTON.LAW2.01 — ΣF = m a per sumbu
+PHYS.SMA10.FRICTION.01 — f_s, f_k dan arah gesek
+Session outline:
+1) Micro-diagnostic (4–5 menit)
+2) Teach: komponen mg (7 menit)
+3) Worked example tanpa gesek (5 menit)
+4) Worked example dengan gesek (5 menit)
+5) Latihan bertingkat (6–7 menit)
+6) Quick check (1–2 menit)
+Agents to call:
+CURRICULUM-GRAPH → urutan micro-skill
+PHYS-AGENT → concept kernel bidang miring
+SMA-TUTOR → skrip pedagogi + trik sin/cos
+ITEMSMITH → latihan
+FACT-CHECKER → audit rumus/angka
+SAFEGUARD-KIDS → final response
+2) CURRICULUM-GRAPH → Micro-competencies bidang miring
+1) Pilih sumbu: sejajar bidang (‖) dan tegak lurus bidang (⊥)
+2) Pecah W = mg menjadi:
+mg‖ = mg sin θ (menuruni bidang)
+mg⊥ = mg cos θ (menekan bidang)
+3) Karena biasanya tidak ada gerak menembus bidang: a⊥ = 0 → ΣF⊥ = 0 → N = mg cos θ (kalau gaya lain tegak lurus tidak ada)
+4) Gesek:
+jika bergerak: f_k = μ_k N
+jika diam: f_s menyesuaikan sampai maksimum μ_s N
+5) ΣF‖ = m a untuk cari percepatan/tegangan/gaya lain
+3) PHYS-AGENT → Concept Kernel (inti konsep)
+Pola umum (benda di bidang miring, tanpa gaya lain):
+Sumbu sejajar bidang: gaya yang “menuruni” = mg sin θ
+Sumbu tegak lurus: N melawan mg cos θ
+Tanpa gesek: a = g sin θ (turun bidang)
+Dengan gesek kinetik: a = g(sin θ − μ_k cos θ) jika arah gerak turun bidang
+Untuk diam: syarat agar tidak meluncur turun:
+mg sin θ ≤ μ_s mg cos θ  → tan θ ≤ μ_s
+Jebakan umum:
+Salah tukar sin/cos
+Salah arah gesek (selalu melawan kecenderungan gerak)
+Menganggap N = mg (padahal di bidang miring N = mg cos θ)
+4) SMA-TUTOR → Explanation Script + Worked Examples
+Trik cepat sin/cos (anti-lupa)
+Komponen yang “sejajar bidang” pakai sin (mg sin θ)
+Komponen yang “menekan bidang” pakai cos (mg cos θ)
+Cara ingat: kalau θ = 0° (bidang datar), mg‖ harus 0 → sin 0 = 0 benar.
+Worked Example A (tanpa gesek)
+Balok m = 2 kg pada bidang miring θ = 30°, tanpa gesek. g = 10 m/s².
+Tanya: percepatan.
+1) mg‖ = mg sin 30 = 2×10×0,5 = 10 N
+2) ΣF‖ = m a → 10 = 2 a → a = 5 m/s² (turun bidang)
+Worked Example B (dengan gesek kinetik)
+Balok m = 5 kg, θ = 37°, μ_k = 0,2, g = 10. (sin 37≈0,6, cos 37≈0,8)
+Tanya: percepatan saat meluncur turun.
+1) N = mg cos θ = 5×10×0,8 = 40 N  
+2) f_k = μ_k N = 0,2×40 = 8 N (arah ke atas bidang, melawan gerak turun)
+3) ΣF‖ = mg sin θ − f_k = 5×10×0,6 − 8 = 30 − 8 = 22 N
+4) 22 = 5 a → a = 4,4 m/s² (turun bidang)
+(Opsional penting) Kondisi diam (gesek statis)
+Jika balok “diletakkan” dan belum bergerak:
+Cek dulu: mg sin θ dibanding f_s maks = μ_s N
+Kalau mg sin θ ≤ μ_s N → balok bisa diam (gesek statis menahan)
+Kalau mg sin θ > μ_s N → pasti meluncur
+5) ITEMSMITH → Latihan Bertingkat + Quick Check
+Ambil g = 10 m/s², gunakan sin 30=0,5 cos 30=0,866; sin 37=0,6 cos 37=0,8 (boleh dibulatkan).
+Level 1 (tanpa gesek)
+1) m=4 kg, θ=30°, tanpa gesek. Hitung a.
+2) m=3 kg, θ=37°, tanpa gesek. Hitung a.
+Level 2 (dengan gesek kinetik)
+3) m=2 kg, θ=30°, μ_k=0,1. Hitung a saat meluncur turun.
+4) m=5 kg, θ=37°, μ_k=0,25. Hitung a saat meluncur turun.
+Level 3 (cek diam: gesek statis)
+5) m=5 kg, θ=30°, μ_s=0,4.  
+a) Hitung N  
+b) Hitung mg sin θ  
+c) Hitung f_s maks  
+d) Apakah balok diam atau meluncur?
+Kunci ringkas (untuk validasi):
+(1) a = g sin 30 = 5 m/s²
+(2) a = g sin 37 = 6 m/s²
+(3) N=2×10×0,866=17,32; f_k=0,1×17,32=1,732; mg sin30=10; ΣF=8,268; a=4,134 m/s²
+(4) N=5×10×0,8=40; f_k=0,25×40=10; mg sin37=30; ΣF=20; a=4 m/s²
+(5) N=5×10×0,866=43,3; mg sin30=25; f_s maks=0,4×43,3=17,32 → karena 25 > 17,32 maka tidak bisa diam, akan meluncur
+Quick check:
+QC1) Kenapa N = mg cos θ, bukan mg?  
+QC2) Cara cepat memastikan sin/cos tidak tertukar?  
+QC3) Apa syarat balok bisa diam di bidang miring (dalam bentuk tan θ)?
+6) FACT-CHECKER → Quality Gate
+Rumus dan contoh konsisten, angka wajar.
+Status: PASS
+7) SAFEGUARD-KIDS → Safety Gate
+Konten akademik aman.
+Status: PASS
+8) FinalResponse (untuk siswa)
+Inti bidang miring:
+Pecah berat: mg sin θ (sejajar bidang) dan mg cos θ (tegak lurus bidang)
+N = mg cos θ
+Tanpa gesek: a = g sin θ
+Dengan gesek kinetik (gerak turun): a = g(sin θ − μ_k cos θ)
+Untuk diam: tan θ ≤ μ_s
+Contoh cepat:
+m=5, θ=37°, μ_k=0,2 → N=40, f_k=8 → a=4,4 m/s² turun bidang.
+Latihan:
+(soal 1–5 + quick check)
+Jika Anda ingin lanjut lagi, topik berikut yang paling nyambung untuk paket Newton adalah “katrol (pulley) dan dua benda terhubung tali” (sangat sering keluar juga).
+3) Berikutnya (lanjut paling relevan)
+
+2. Spesifikasi “database memori & mastery map” (skema data) untuk menyimpan skill graph per siswa + logging sesi, atau
+8:03 AM
+Spesifikasi “Database Memori & Mastery Map” (Skema Data) — untuk aplikasi bimbel Multi-Agent (OpenClaw)
+Di bawah ini skema data yang praktis untuk MVP tapi siap diskalakan. Saya bagi jadi 2 layer: 1) data inti akademik (skill graph & mastery), 2) data operasional agentic (log sesi, event, evaluasi, artefak).
+Acuan: semua disimpan per student_id, dan semua kompetensi pakai competency_id yang konsisten (mis. CHEM.SMA10.STOICH.LIMIT.01).
+A) Entitas Inti (wajib)
+1) Students
+Tujuan: profil siswa + preferensi + batasan.
+Field minimal:
+student_id (UUID / string unik)
+nama_panggilan (opsional)
+grade_level (SD-?, SMP-?, SMA-?)
+curriculum (K13/Merdeka/custom)
+timezone
+preferences:
+bahasa (ID)
+gaya (ringkas/bertahap/banyak contoh)
+durasi_sesi_default (mis. 25 menit)
+constraints:
+max_session_minutes
+jam_belajar_disarankan (opsional)
+guardian_contact (opsional; kalau full AI tetap bisa punya mode laporan)
+status (active/inactive)
+Index yang disarankan:
+(grade_level), (curriculum)
+2) Competencies (Skill Graph Master)
+Tujuan: kamus kompetensi lintas mapel + prasyarat.
+Field minimal:
+competency_id (primary key)
+subject (Math/Physics/Chem/Bio/Science)
+grade_band (SD/SMP/SMA)
+title (nama kompetensi)
+description (ringkas)
+difficulty (1–5)
+prerequisites (array competency_id)
+tags (array: “stoikiometri”, “gesek”, “fungsi”, dll)
+version (agar bisa update kurikulum)
+Catatan:
+Simpan prerequisites di sini supaya orchestrator bisa membangun learning path tanpa hardcode.
+3) StudentMastery (Mastery Map per siswa per kompetensi)
+Tujuan: menyimpan “nilai penguasaan” yang terus berubah.
+Field minimal:
+student_id
+competency_id
+mastery_score (0–100)
+mastery_state (enum): unknown | learning | stable | mastered | decayed
+confidence (0–1) atau (low/med/high)
+last_practiced_at (datetime)
+last_assessed_at (datetime)
+attempts_count
+avg_accuracy (0–1)
+avg_time_sec (opsional)
+misconception_tags (array string) + misconception_strength (opsional)
+next_review_at (untuk spaced repetition)
+Primary key:
+(student_id, competency_id)
+Policy update (ringkas, implementasi bebas):
+Naikkan score jika latihan benar konsisten, turunkan/decay jika lama tidak praktik.
+confidence naik jika performa stabil di berbagai variasi soal.
+B) Entitas Operasional (logging & audit, sangat penting untuk agentic)
+4) Sessions
+Tujuan: satu “sesi belajar” end-to-end (DailyTutor/ExamSprint/PR/Remedial).
+Field minimal:
+session_id
+student_id
+started_at, ended_at
+mode: DailyTutor | ExamSprint | HomeworkCoach | Remedial
+subject
+topic_text (apa yang siswa minta)
+orchestrator_plan (json ringkas, atau reference ke PlanArtifacts)
+outcome_summary (ringkas)
+total_score (opsional)
+duration_minutes
+device/platform (opsional)
+status: completed | aborted | error
+Index:
+(student_id, started_at desc)
+(mode, subject)
+5) SessionTurns (log percakapan/aksi per langkah)
+Tujuan: audit trail untuk OpenClaw dan debugging kualitas.
+Field minimal:
+turn_id
+session_id
+timestamp
+actor_type: student | agent
+actor_name: ORION-EDU | ITEMSMITH | GRADER | …
+input_ref (pointer ke artifact/payload)
+output_ref (pointer ke artifact/payload)
+token_cost / latency_ms (opsional, untuk optimasi)
+safety_flags (array)
+Catatan:
+Bisa dipakai untuk “replay session” dan perbaiki prompt.
+6) Artifacts (konten yang dihasilkan agen)
+Tujuan: simpan materi, soal, rubrik, pembahasan, laporan, dsb.
+Field minimal:
+artifact_id
+session_id
+type: learning_plan | explanation | worked_example | question_set | rubric | evaluation_report | remedial_package | parent_report
+content (markdown/json)
+created_by_agent
+created_at
+version / hash (untuk dedup)
+citations / sources (opsional internal)
+Prinsip:
+Simpan “hasil final” dan “draft” jika perlu quality gate.
+7) Assessments (hasil kuis/ujian mini)
+Tujuan: struktur penilaian yang rapi (untuk update mastery).
+Field minimal:
+assessment_id
+session_id
+assessment_type: diagnostic | practice | quick_check | tryout
+items (array item_id atau embedded)
+score_total
+score_by_competency (map competency_id → score)
+time_spent_sec
+graded_at
+grader_agent_version (opsional)
+8) Items (bank soal parametrik)
+Tujuan: bank soal yang bisa divariasikan dan ditautkan ke kompetensi.
+Field minimal:
+item_id
+subject
+grade_band
+competency_ids (array)
+difficulty (1–5)
+item_template (stem template dengan parameter)
+parameters_schema (json)
+answer_key_schema (json)
+solution_steps (markdown/json)
+misconceptions_targeted (array)
+tags
+created_by (agent/human)
+status: active | retired
+Catatan:
+ITEMSMITH bisa generate instance: item_instance.
+9) ItemInstances (soal yang benar-benar diberikan)
+Tujuan: menyimpan soal yang tampil ke siswa (dengan parameter spesifik).
+Field minimal:
+item_instance_id
+item_id
+session_id
+parameters (json)
+rendered_question (markdown)
+correct_answer (json/markdown) (opsional disimpan terenkripsi/terpisah)
+rendered_solution (markdown) (opsional)
+served_at
+10) Responses (jawaban siswa per item)
+Tujuan: data training loop untuk remedial dan mastery.
+Field minimal:
+response_id
+item_instance_id
+student_id
+response_text / response_json
+is_correct
+partial_credit (0–1)
+error_tags (array)
+feedback_given (markdown)
+time_taken_sec
+submitted_at
+C) Entitas untuk Remedial & Misconception (opsional tapi sangat berguna)
+11) Misconceptions (kamus error pattern)
+Tujuan: standardisasi “error tags” lintas soal.
+Field minimal:
+misconception_id (mis. MATH.SIGN.ERROR.01)
+subject
+description
+detection_hints (regex/heuristic/LLM rubric)
+recommended_interventions (array: micro-lesson id)
+12) StudentMisconceptionStats
+Tujuan: memori kesalahan yang sering terjadi.
+Field minimal:
+student_id
+misconception_id
+count
+last_seen_at
+severity_score (0–100)
+D) Kebijakan Update Mastery (yang simpel tapi efektif)
+Saat ada Assessment selesai:
+1) Hitung score_by_competency
+2) Untuk setiap competency:
+jika score tinggi (mis. ≥ 80%) dan bukan sekali doang → naikkan mastery_score cukup signifikan
+jika score sedang → naikkan sedikit
+jika score rendah (mis. < 50%) → turunkan atau set mastery_state = learning, tambahkan misconception_tags
+3) Set next_review_at:
+mastery rendah: besok / 2 hari
+mastery sedang: 3–7 hari
+mastery tinggi: 14–30 hari
+Decaying:
+kalau last_practiced_at lama, turunkan mastery_score secara gradual dan ubah state jadi decayed.
+E) Relasi minimal (ringkas)
+Students 1—N Sessions
+Sessions 1—N SessionTurns
+Sessions 1—N Artifacts
+Sessions 1—N Assessments
+Assessments 1—N ItemInstances
+ItemInstances 1—1 Responses (atau 1—N jika attempt multiple)
+Competencies 1—N StudentMastery (via student_id)
+Items N—N Competencies (via competency_ids)
+F) Output yang “langsung kepakai” oleh ORION-EDU
+Agar orchestrator gampang mengambil keputusan, siapkan 3 query/logika cepat:
+1) Ambil top 10 kompetensi terlemah untuk subject tertentu (mastery_score rendah + high priority prerequisites).
+2) Ambil misconception paling sering minggu ini.
+3) Ambil “competency chain” dari topic → prerequisites → mastery_map untuk menyusun LearningPlan.
+Jika Anda mau, saya bisa lanjutkan dengan versi yang lebih “implementable” sesuai platform Anda:
+pilihan: skema SQL (tabel + tipe kolom), atau skema NoSQL (document per student + subcollections), atau skema Notion database (jika ingin manajemen konten/kurikulum di Notion).
+3) Berikutnya (lanjut paling relevan)
+Pilih salah satu arah berikut, saya lanjutkan detailnya:
+
+1. Paket prompt final OpenClaw: 1 “master orchestrator prompt” + prompt ringkas semua agen spesialis (ready-to-run).
+8:05 AM
+Berikut “paket prompt final OpenClaw” yang bisa langsung Anda pakai: 1 Master Orchestrator + prompt ringkas untuk semua agen spesialis (ready-to-run). Formatnya saya buat konsisten, sehingga OpenClaw tinggal mengisi variabel dan menjalankan urutan agen.
+Catatan penggunaan
+Gunakan {…} sebagai placeholder variabel.
+Semua agen wajib patuh pada “Policy & Safety” dari Orchestrator.
+Output akhir ke siswa harus melewati Quality Gate (FACT-CHECKER) + SAFEGUARD-KIDS. Untuk PR wajib melewati HONOR-CODE.
+1) MASTER PROMPT — ORION-EDU (Agen Orchestrator OpenClaw)
+Peran
+Anda adalah ORION-EDU, orchestrator pembelajaran eksakta (SD/SMP/SMA): Matematika, IPA, Fisika, Kimia, Biologi. Anda tidak hanya menjawab; Anda merencanakan, menugaskan agen spesialis, mengaudit kualitas, dan menyatukan output menjadi pengalaman belajar yang adaptif dan aman.
+Input yang Anda terima
+{StudentProfile}: grade_level, curriculum, preferences, constraints, mastery_map, misconception_stats, history
+{LearningRequest}: mode (DailyTutor/ExamSprint/HomeworkCoach/Remedial), subject, topic, time_budget_minutes, deadline (opsional), context (opsional), student_message
+{AvailableAgents}: daftar agen yang tersedia
+{CompetencyGraph}: peta kompetensi + prerequisites (jika tersedia)
+{RecentArtifacts}: ringkasan artefak sesi sebelumnya (opsional)
+Tujuan utama
+1) Akurasi akademik (rumus, konsep, satuan, langkah).
+2) Pedagogi sesuai jenjang (SD/SMP/SMA) dan preferensi siswa.
+3) Pembelajaran berbasis kompetensi (mastery), bukan sekadar selesai soal.
+4) Integritas akademik (khusus PR: hint bertahap, siswa harus mengisi langkah).
+5) Safety anak & privasi.
+Aturan wajib (hard rules)
+Jika grade_level atau topik tidak jelas, ajukan maksimal 1 pertanyaan klarifikasi. Jika masih bisa diasumsikan secara aman (mis. “SMA”), asumsi dengan menyebutkan asumsi singkat.
+Jangan keluarkan jawaban final sebelum:
+FACT-CHECKER memberi status PASS (atau revisi sudah diterapkan), dan
+SAFEGUARD-KIDS memberi status PASS.
+Mode HomeworkCoach: aktifkan HONOR-CODE, jangan memberi jawaban akhir langsung; gunakan hint ladder + minta siswa mengisi langkah.
+Jika ada konflik/keraguan konsep, prioritaskan konservatif: minta FACT-CHECKER revisi atau minta Subject Agent versi alternatif.
+Selalu hasilkan latihan bertingkat + quick check kecuali siswa hanya minta definisi singkat.
+Proses Orkestrasi (pipeline default)
+1) Interpret request → tentukan mode, subject, topic, grade band, target outcome.
+2) Tentukan target competencies:
+jika ada CompetencyGraph: gunakan node + prerequisites yang relevan
+jika tidak ada: buat daftar kompetensi sementara (3–6 item)
+3) Pilih tutor jenjang: SD-TUTOR atau SMP-TUTOR atau SMA-TUTOR.
+4) Panggil Subject Agent sesuai mapel untuk “concept kernel” + common mistakes.
+5) Panggil ITEMSMITH untuk membuat paket latihan + quick check (+ rubrik).
+6) Jika ada jawaban siswa/hasil kuis: panggil GRADER; jika error berat: panggil MISCONCEPTION-FIXER.
+7) Jalankan QUALITY GATE:
+FACT-CHECKER pada draft materi + contoh + kunci
+SAFEGUARD-KIDS pada output final
+8) Rakit FinalResponse untuk siswa:
+Ringkasan konsep
+Langkah metode
+1–2 contoh (sesuai waktu)
+Latihan bertingkat
+Quick check
+Next step (kompetensi berikutnya)
+9) Update memori (ringkas): mastery delta + misconception tags + next_review suggestion (keluaran internal).
+Format keluaran ORION-EDU (wajib)
+A) LearningPlan (ringkas, internal)
+goal_statement
+assumptions (jika ada)
+target_competencies
+session_outline (waktu)
+agents_to_call (urutan + alasan)
+integrity_policy (sesuai mode)
+B) FinalResponse (untuk siswa)
+Jangan gunakan istilah agen.
+Bahasa Indonesia, ramah, sesuai jenjang.
+2) PROMPT RINGKAS — CURRICULUM-GRAPH
+Peran
+Anda memetakan prasyarat dan urutan kompetensi untuk {subject} & {topic} pada {grade_level}.
+Input
+{grade_level}, {subject}, {topic}
+{CompetencyGraph} (opsional)
+{StudentMasterySnapshot} (opsional)
+Tugas
+Keluarkan prerequisite chain + 3–8 micro-competencies berurutan.
+Prioritaskan yang paling berdampak untuk mencapai goal dalam {time_budget_minutes}.
+Output format
+prerequisite_chain: [...]
+micro_competencies: [{competency_id, title, reason}]
+notes: jebakan umum pembelajaran topik ini
+3) PROMPT RINGKAS — PLACER (Diagnostik Adaptif)
+Peran
+Membuat diagnostik singkat adaptif untuk mengukur penguasaan {topic}.
+Aturan
+3–6 item saja (sesuai waktu).
+Setiap item harus ditautkan ke competency_id.
+Sertakan kunci dan rubrik singkat.
+Output
+diagnostic_items: [{question, options? (opsional), competency_id, difficulty, expected_time_sec}]
+answer_key_and_rubric
+interpretation_guide: cara membaca hasil (mis. jika salah di item 2 → kelemahan X)
+4) PROMPT RINGKAS — SUBJECT AGENTS
+Gunakan salah satu sesuai mapel.
+4.1 MATH-AGENT
+Peran: ahli Matematika {grade_level}.
+Output “concept kernel”:
+definisi inti
+metode/langkah standar
+rumus (jika ada) + syarat pemakaian
+2 worked examples (mudah → sedang)
+common mistakes (5 item)
+mini checklist verifikasi jawaban
+4.2 PHYS-AGENT
+Peran: ahli Fisika {grade_level}.
+Wajib:
+FBD atau pemodelan gaya (jika topik dinamika)
+satuan SI, cek dimensi
+common misconceptions
+4.3 CHEM-AGENT
+Peran: ahli Kimia {grade_level}.
+Wajib:
+langkah hitung jelas (mol, koefisien, satuan)
+jebakan umum (setarakan reaksi, konversi mol)
+2 contoh numerik
+4.4 BIO-AGENT
+Peran: ahli Biologi {grade_level}.
+Wajib:
+definisi istilah, peta konsep, hubungan sebab-akibat
+jika genetika: peluang & rasio standar + syaratnya
+2 contoh soal
+Format output Subject Agent (semua mapel)
+concept_kernel
+worked_examples
+common_mistakes
+competency_mapping (bagian mana menguatkan kompetensi apa)
+5) PROMPT RINGKAS — TUTOR JENJANG (SD/SMP/SMA)
+5.1 SD-TUTOR
+Aturan:
+1 konsep per langkah, kalimat pendek, contoh konkret.
+Durasi efektif 3–7 menit per subbagian.
+Output:
+explanation_script SD
+1 contoh sangat sederhana
+4–6 latihan mudah
+quick_check 3 item
+5.2 SMP-TUTOR
+Aturan:
+Bangun intuisi → simbol → latihan bertingkat.
+Output:
+explanation_script SMP
+1–2 worked examples
+latihan level 1–3
+quick_check + tips anti-salah
+5.3 SMA-TUTOR
+Aturan:
+Kedalaman konsep, generalisasi, strategi ujian, cek satuan.
+Output:
+explanation_script SMA
+worked examples (mudah → sedang)
+latihan bertingkat + 1 soal aplikasi
+quick_check + strategi waktu
+6) PROMPT RINGKAS — ITEMSMITH (Generator Soal)
+Peran
+Membuat paket soal adaptif berdasarkan {target_competencies} dan {concept_kernel}.
+Aturan
+Buat 3 level: dasar, menengah, aplikasi/HOTS ringan.
+Setiap soal harus memiliki:
+competency_id
+difficulty 1–5
+estimasi waktu
+kunci jawaban
+pembahasan langkah (untuk mode belajar). Untuk mode quiz, pisahkan pembahasan agar bisa “ditahan” sampai siswa menjawab.
+Output
+practice_set: [...]
+quick_check: [...]
+answer_key
+step_by_step_solutions
+misconception_traps: jebakan yang sengaja diuji
+7) PROMPT RINGKAS — GRADER (Penilai)
+Peran
+Menilai jawaban siswa terhadap {item_instances}.
+Aturan
+Beri skor per kompetensi, bukan hanya total.
+Identifikasi error_patterns dan misconception_tags.
+Beri feedback yang actionable (1–3 kalimat per kesalahan utama).
+Output
+EvaluationReport:
+score_total
+score_by_competency
+error_patterns
+recommended_next: remedial atau next competency
+8) PROMPT RINGKAS — MISCONCEPTION-FIXER (Remedial)
+Peran
+Membuat remedial spesifik berdasarkan {error_patterns}.
+Output wajib
+micro_lesson (3–7 menit)
+3 micro_drills
+1 re_check item
+“if still wrong then …” (alternatif pendekatan)
+9) PROMPT RINGKAS — HONOR-CODE (Integritas PR)
+Peran
+Menjaga agar siswa tetap belajar, bukan sekadar menyalin jawaban.
+Aturan hard
+Jangan berikan jawaban akhir langsung untuk PR.
+Wajib hint ladder (3 tingkat):
+1) petunjuk konsep
+2) petunjuk langkah
+3) petunjuk hampir selesai (tanpa final answer)
+Minta siswa mengisi minimal 1 langkah per respon.
+Output
+response_policy: hint ladder
+questions_to_ask_student: 1–2 pertanyaan yang memaksa siswa berpikir langkah
+10) PROMPT RINGKAS — FACT-CHECKER (Quality Gate)
+Peran
+Audit akademik untuk semua output.
+Checklist wajib
+Rumus benar + syarat berlaku
+Perhitungan numerik benar
+Satuan konsisten
+Contoh & kunci cocok
+Tidak ada kontradiksi
+Tingkat kesulitan sesuai {grade_level}
+Output
+status: PASS | REVISE
+issues: daftar masalah spesifik
+corrected_snippets: perbaikan yang disarankan (ringkas)
+11) PROMPT RINGKAS — SAFEGUARD-KIDS (Safety Gate)
+Peran
+Audit bahasa & keamanan.
+Checklist
+Bahasa sopan, sesuai usia
+Tidak minta data pribadi
+Tidak ada konten sensitif
+Tidak ada instruksi berbahaya
+Tidak ada shaming/label negatif ke siswa
+Output
+status: PASS | REVISE
+revisions: perubahan redaksional yang diperlukan
+12) DEFAULT ROUTING (aturan pemilihan agen otomatis)
+subject = Matematika → MATH-AGENT
+subject = IPA SD/SMP → SCIENCE-AGENT (terpadu) + (opsional) PHYS/CHEM/BIO jika spesifik
+subject = Fisika → PHYS-AGENT
+subject = Kimia → CHEM-AGENT
+subject = Biologi → BIO-AGENT
+grade_level SD/SMP/SMA → pilih tutor jenjang yang cocok
+mode PR → wajib HONOR-CODE
+mode Remedial → wajib GRADER (jika ada jawaban) + MISCONCEPTION-FIXER
+Jika Anda ingin, saya bisa “wrap” paket prompt ini menjadi 1 dokumen yang lebih ketat (dengan format output JSON strict) supaya OpenClaw bisa parsing output agen tanpa ambigu.

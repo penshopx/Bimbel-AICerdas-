@@ -1,0 +1,250 @@
+## Struktur landing page “BimTest UTBK (Hybrid Track)” — siap pakai (Saintek & Soshum, 14/30/60)
+
+### 1) Hero section (above the fold)
+
+Headline:
+
+- BimTest UTBK: Naik Skor Terukur dalam 14/30/60 Hari
+
+Subheadline:
+
+- Bootcamp UTBK dengan track hybrid (Saintek/Soshum) yang diarahkan ke jurusan target—berbasis diagnostik, latihan adaptif, dan retest sampai indikator naik.
+
+3 bullet utama (beda dari tryout biasa):
+
+- Diagnosis → peta indikator lemah → rencana belajar harian otomatis
+- Siklus tryout: Tryout → Bedah → Remedial → Retest (bukan sekali lewat)
+- Readiness meter menuju target skor + rekomendasi fokus mingguan
+
+CTA utama:
+
+- Mulai Diagnostik (pilih Saintek / Soshum)
+
+CTA sekunder:
+
+- Lihat cara kerja dashboard progres
+
+Microcopy aman:
+
+- Fokus pada peningkatan indikator & konsistensi progres, bukan “garansi lulus”.
+
+---
+
+### 2) “Masalah yang diselesaikan” (pain → insight)
+
+Judul section:
+
+- Kenapa banyak tryout tidak menaikkan skor secara konsisten?
+
+Poin isi (ringkas, tajam):
+
+- Tryout sering berhenti di “angka”, tanpa peta indikator yang jelas: salahnya di mana dan apa pengungkitnya
+- Latihan tidak adaptif: semua orang dapat paket sama, padahal gap berbeda
+- Tidak ada siklus retest yang terukur, jadi perbaikan tidak tervalidasi
+
+Penutup:
+
+- BimTest menjadikan “indikator + retest” sebagai mesin kenaikan skor.
+
+---
+
+### 3) Cara kerja BimTest (the mechanism)
+
+Judul:
+
+- 4 langkah: dari diagnosis sampai skor naik terukur
+
+Isi poin per langkah:
+
+1. Diagnosis awal
+    - Pemetaan indikator merah/kuning/hijau (per komponen/skill)
+2. Daily Mission adaptif
+    - Tugas harian otomatis berdasarkan indikator terlemah dan target waktu (14/30/60)
+3. Siklus Tryout Terarah
+    - Tryout → Bedah → Remedial → Retest (validasi perbaikan, bukan asumsi)
+4. Weekly Review
+    - Laporan skor + pengungkit + fokus minggu depan
+
+Catatan:
+
+- Ini adalah “loop perbaikan”, bukan event tryout.
+
+---
+
+### 4) 5 output yang user “lihat & pegang” (proof of progress)
+
+Judul:
+
+- Yang kamu dapatkan (bukan sekadar akses materi)
+
+Isi 5 output (format daftar):
+
+1. Readiness meter menuju target skor (progress terlihat)
+2. Peta indikator merah/kuning/hijau + tren naik/turun
+3. Daily Mission (hari ini harus apa) yang adaptif
+4. Weekly report (skor + indikator pengungkit + fokus minggu depan)
+5. Playbook kesalahan personal (pola salah + latihan penawar)
+
+Opsional microcopy:
+
+- Semua output berbasis data belajar kamu sendiri.
+
+---
+
+### 5) Paket program: 14 / 30 / 60 (choice architecture)
+
+Judul:
+
+- Pilih durasi sesuai kebutuhan skor & waktu kamu
+
+Tampilkan sebagai 3 kartu (konten poinnya seperti ini):
+
+A) 14 hari — Last-mile boost
+
+- Fokus pengungkit skor terbesar (prioritas indikator merah)
+- Ritme padat + retest cepat untuk validasi
+- Cocok untuk: yang sudah dekat target, butuh dorongan akhir
+
+B) 30 hari — Score climb terstruktur
+
+- Tutup gap lebih luas (kombinasi indikator fundamental + pengungkit)
+- Siklus tryout terjadwal + weekly review
+- Cocok untuk: yang butuh kenaikan stabil tapi masih punya waktu
+
+C) 60 hari — Mastery + stamina tryout
+
+- Progress stabil jangka menengah + ketahanan performa
+- Lebih banyak iterasi retest + pembentukan kebiasaan belajar
+- Cocok untuk: yang mulai lebih awal dan ingin “tahan tekanan”
+
+CTA per kartu:
+
+- Pilih paket ini
+
+---
+
+### 6) Pilih track: Saintek atau Soshum (produk final yang rapi)
+
+Judul:
+
+- Track utama (pilih salah satu)
+
+Opsi 1:
+
+- BimTest UTBK Saintek (IPA) – 14/30/60
+
+Isi singkat:
+
+- Track hybrid berbasis jurusan target + hasil diagnostik
+
+Opsi 2:
+
+- BimTest UTBK Soshum (IPS) – 14/30/60
+
+Isi singkat:
+
+- Track hybrid berbasis jurusan target + hasil diagnostik
+
+Tambahan opsional (pintu masuk):
+
+- BimTest UTBK Undecided – 7–10 hari
+
+Isi singkat:
+
+- Diagnostik untuk mengunci track terbaik (bisa lanjut 14/30/60)
+
+---
+
+### 7) “Hybrid rule” (jelaskan supaya tidak membingungkan)
+
+Judul:
+
+- Hybrid track yang dikunci oleh data (bukan tebakan)
+
+Isi (jelas, 3 poin):
+
+- Kamu pilih jurusan target (arahnya jelas)
+- Sistem mengunci track terbaik berdasarkan diagnostik (jalur paling efektif buat skor)
+- Boleh koreksi/dual-track bila hasilnya menunjukkan kebutuhan yang nyata
+
+Tambahkan 2–3 contoh “bahasa manusia”:
+
+- Target Teknik/IT → sistem condong ke indikator Saintek yang paling ngangkat skor
+- Target Ekonomi/Bisnis → fokus indikator Soshum yang paling berdampak
+- Kalau gap lintas-track besar → dual-track terbatas (prioritas pengungkit skor)
+
+---
+
+### 8) Track di dalam (untuk relevansi jurusan target)
+
+Judul:
+
+- Arah jurusan (di dalam track)
+
+Untuk Saintek:
+
+- Teknik/IT
+- Kedokteran/Kesehatan
+- Balanced
+
+Untuk Soshum:
+
+- Ekonomi/Bisnis
+- Hukum/Sospol
+- Balanced
+
+Microcopy:
+
+- Arah jurusan = “kompas”, skor = “jangkar”.
+
+---
+
+### 9) “Janji produk” (aman tapi kuat)
+
+Judul:
+
+- Janji BimTest: proses + metrik, bukan klaim kosong
+
+Copy yang disarankan:
+
+- Skor terukur karena setiap minggu ada peningkatan indikator + retest, dan progresnya terlihat di dashboard.
+
+Tambahan 2 poin pendukung (tanpa overpromise):
+
+- Fokus pada indikator yang paling berpengaruh ke skor kamu (bukan latihan acak)
+- Perbaikan selalu divalidasi lewat retest, bukan sekadar “merasa lebih paham”
+
+---
+
+### 10) FAQ (tutup keberatan utama)
+
+Pertanyaan yang sebaiknya ada:
+
+- Ini bedanya apa dengan tryout biasa?
+- Kalau saya belum tahu jurusan target, gimana?
+- Apakah harus ikut Saintek/Soshum murni?
+- Kalau progress saya stagnan, apa yang dilakukan sistem?
+- Seberapa sering tryout dan retest dilakukan?
+- Apakah ada dashboard/weekly report yang bisa saya lihat?
+
+---
+
+### 11) Final CTA (closing)
+
+Judul:
+
+- Mulai dari diagnostik, kunci track, lalu kejar target skor
+
+CTA utama:
+
+- Mulai Diagnostik (Saintek / Soshum)
+
+CTA sekunder:
+
+- Lihat paket 14 / 30 / 60
+
+Microcopy:
+
+- Tidak ada “garansi lulus”. Yang dijamin: proses terstruktur, metrik jelas, dan siklus retest sampai indikator bergerak.
+
+Jika Anda ingin, saya bisa susunkan 2 versi copywriting lengkap (tone: tegas/ilmiah vs hangat/motivatif) untuk landing page ini tanpa mengubah struktur.

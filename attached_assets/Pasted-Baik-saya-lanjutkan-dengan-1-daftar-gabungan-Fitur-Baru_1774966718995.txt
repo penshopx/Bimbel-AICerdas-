@@ -1,0 +1,84 @@
+Baik, saya lanjutkan dengan 1 daftar gabungan “Fitur Baru Paling Prioritas” (tanpa membahas langkah implementasi), hasil sintesis dari pembanding yang sudah kita lihat: Teman Pelajar, Klaskoo, Ruangguru, BISOLPIN, Skolla, EduMatrix, Rumah Pintar, serta ide umum dari artikel referensi.
+
+Saya bagi 3 kategori sesuai yang Anda minta: Learning Core, Ecosystem (Orang tua/Guru), dan Bisnis/Operasional.
+
+1) Fitur Belajar (Learning Core) – melengkapi kekuatan chatbot agentic Anda
+
+A. Konten adaptif non-chat
+
+1) Video adaptif bercabang (jalur Ringkas vs Detail) seperti konsep Adapto Ruangguru.[[1]](https://www.ruangguru.com/ruangbelajar)
+
+2) Interaksi di tengah materi (checkpoint/game/kuis singkat) seperti konsep AdaptoX.[[1]](https://www.ruangguru.com/ruangbelajar)
+
+3) Learning Path / Playlist per topik dan per tujuan ujian (belajar jadi terarah).[[1]](https://www.ruangguru.com/ruangbelajar)
+
+B. Bank soal yang “produktif” (bukan cuma generator)
+
+4) Paket bank soal siap pakai per ujian (UH/PTS/PAS/TKA/UTBK), bukan hanya dibuat on-demand.[[1]](https://www.ruangguru.com/ruangbelajar)
+
+5) Drill soal mengikuti kisi-kisi sekolah (pilih ujian → AI menyesuaikan latihan).[[1]](https://www.ruangguru.com/ruangbelajar)
+
+6) Penjenjangan soal LOTS→MOTS→HOTS sebagai standar tagging dan progres (Skolla).[[2]](https://skolla.online/)
+
+C. Input soal yang sangat praktis
+
+7) Scan soal (kamera/OCR) untuk memasukkan soal cepat (ide dari Photomath/Socratic pada artikel).[[3]](https://cerdig.com/10-aplikasi-pendidikan-terbaik-untuk-meningkatkan-belajar-siswa/)
+
+D. Personal tutor jangka panjang
+
+8) “Academic Advisor Agent” model 1 pendamping : 1 siswa (ala BISOLPIN) untuk rencana belajar & konsistensi.[[4]](https://www.bisolpin.com/)
+
+9) Assessment diagnostik awal (placement) untuk memetakan kemampuan (Rumah Pintar).[[5]](https://rumahpintar.co.id/)
+
+10) Assessment minat bakat + learning style untuk personalisasi + rekomendasi jurusan/karier (Skolla).[[2]](https://skolla.online/)
+
+E. Printable / offline support
+
+11) Rangkuman infografis + lembar kerja printable (Ruangguru).[[1]](https://www.ruangguru.com/ruangbelajar)
+
+F. Gamification yang bermakna
+
+12) XP/badge/avatar berbasis progres & rubrik proses berpikir (inspirasi Ruangguru + bisa jadi pembeda Anda).[[1]](https://www.ruangguru.com/ruangbelajar)
+
+2) Fitur Orang Tua & Guru (Ecosystem)
+
+A. Orang tua (monitoring + keterlibatan)
+
+1) Dashboard orang tua: nilai, presensi, aktivitas belajar, feedback (Teman Pelajar).[[6]](https://app.temanpelajar.com/)
+
+2) Feed aktivitas harian dengan foto/video + komentar dua arah sekolah/ortu (Klaskoo).[[7]](https://klaskoo.com/id/beranda/)
+
+3) Laporan berkala via WhatsApp (Ruangguru) supaya orang tua tetap ter-update tanpa harus buka app.[[1]](https://www.ruangguru.com/ruangbelajar)
+
+B. Guru/tentor (human-in-the-loop)
+
+4) Panel tentor: kelola kelas, materi, penilaian (Teman Pelajar).[[6]](https://app.temanpelajar.com/)
+
+5) Live class terjadwal + rekaman (Skolla, BISOLPIN) sebagai opsi hybrid AI + manusia.[[2]](https://skolla.online/)[[4]](https://www.bisolpin.com/)
+
+6) “Tugas & pengumpulan digital + buku penghubung/eRapor/komunikasi” (gagasan LMS dari artikel CERdig).[[3]](https://cerdig.com/10-aplikasi-pendidikan-terbaik-untuk-meningkatkan-belajar-siswa/)
+
+C. Wellbeing / support siswa
+
+7) Screening/dukungan psikologis ringan sebagai fitur pendamping belajar (Rumah Pintar menyebut screening mental).[[5]](https://rumahpintar.co.id/)
+
+Catatan: ini sensitif, tapi sebagai fitur produk bisa menjadi pembeda bila dirancang hati-hati.
+
+3) Fitur Bisnis & Operasional (untuk skala lembaga/cabang)
+
+1) Jadwal & presensi terintegrasi (Teman Pelajar).[[6]](https://app.temanpelajar.com/)
+
+2) Penagihan & pembayaran online + riwayat pembayaran & laporan keuangan (Klaskoo).[[7]](https://klaskoo.com/id/beranda/)
+
+3) Monitoring cabang: operasional, keuangan, performa cabang (Teman Pelajar / Klaskoo).[[6]](https://app.temanpelajar.com/)[[7]](https://klaskoo.com/id/beranda/)
+
+4) Matching tutor–siswa dan mekanisme “ganti tutor sampai cocok” (EduMatrix) bila Anda pakai tentor manusia.[[8]](https://edumatrix-indonesia.com/les-privat/)
+
+Ringkasan “fitur yang paling unik untuk jadi pembeda aplikasi Anda”
+
+Kalau dibanding semua pembanding, kombinasi pembeda paling kuat untuk aplikasi Anda adalah:
+
+- Tutor AI agentic multi-agent yang benar-benar membimbing (tanya balik + step-by-step + cek paham + kunci setelah siswa mencoba)
+- Ditambah: Assessment diagnostik + learning path + advisor 1-on-1 + analitik progres + dashboard orang tua + printable pack
+
+Silakan share aplikasi pembanding berikutnya (kalau masih ada). Nanti setelah selesai semua, saya susun “fitur gap final” yang benar-benar: mana yang belum ada sama sekali, mana yang sudah ada sebagai konsep tapi perlu dipaketkan jadi fitur aplikasi.
