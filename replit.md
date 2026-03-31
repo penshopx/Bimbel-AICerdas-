@@ -3,6 +3,20 @@
 ## Overview
 CerdasAI is a multi-agent AI-driven educational platform (Bimbingan Belajar) for Indonesian students from TK/PAUD through SMK. It features 7 coordinating AI agents, 14 subjects, 200+ competency nodes, spaced repetition, and a full Socratic chatbot experience across all jenjang.
 
+## Recent Major Improvements (Session 5)
+- **Homepage — Section "SOP & Template Operasional Bimbel"** (dari File 1: Template End-to-End Leveling TK–SMK):
+  - SOP 9 Langkah dalam grid 3-kolom: Parameter Jenjang → Peta Kurikulum → Asesmen+Rubrik → Leveling → Modul Ajar → Monitoring → Rapor → PDCA → Siklus Berikutnya
+  - Paket Dokumen Minimum 8 dokumen dengan scope dan deskripsi per dokumen (nomor kode + scope badge)
+  - Struktur Folder 9-folder standar ditampilkan sebagai tampilan file explorer (font mono)
+  - Instrumen Diagnostik per Jenjang (5 jenjang): kolom LIT/NUM/EXT/decision rule per jenjang dengan warna yang berbeda (biru/amber/hijau/ungu)
+- **Homepage — Section "Bimbel Studi ke Luar Negeri"** (dari File 3: Kerangka informasi bimbel ke luar negeri):
+  - Alur Besar 7 Tahap: Tentukan negara+intake → Dokumen akademik → Apply kampus → Dokumen imigrasi kampus → Visa → Persiapan keberangkatan → Tiba & izin tinggal
+  - Checklist 6 Kategori: A (Identitas) / B (Akademik) / C (Bahasa) / D (Penerimaan+Imigrasi) / E (Keuangan-sangat krusial) / F (Visa+Aplikasi) — setiap kategori 3–4 butir spesifik
+  - Apostille vs Legalisasi: card hijau (apostille lebih sederhana) + card amber (legalisasi berantai)
+  - 6 Layanan Bimbel LN: Pemetaan Jurusan, Review Dokumen, Guidance Submit, Guidance Visa, Legalisasi+Apostille, Pre-Departure Briefing
+  - Footer section: teks penjelasan tentang checklist yang lebih presisi + CTA "Konsultasi via Chatbot"
+  - Data source: File 1 (Template End-to-End Leveling) + File 3 (kerangka bimbel studi luar negeri) dari lampiran user
+
 ## Recent Major Improvements (Session 4)
 - **Homepage — Section Baru "Modul Program Lengkap per Jenjang"**: Ditambahkan section besar berisi kerangka bimbel terstruktur dari 5 file modul yang dilampirkan user, mencakup semua jenjang (TK/PAUD, SD, SMP, SMA, SMK) dengan tampilan 3-kolom per jenjang:
   - **Header card**: nama jenjang + usia + semua paket program sebagai badge tag

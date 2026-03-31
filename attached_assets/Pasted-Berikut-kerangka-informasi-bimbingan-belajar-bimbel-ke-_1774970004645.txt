@@ -1,0 +1,95 @@
+Berikut kerangka informasi “bimbingan belajar (bimbel) ke luar negeri” yang biasanya dibutuhkan: alur, peran konsuler/kedutaan, dan checklist dokumen. (Nanti bisa saya rapikan jadi checklist sesuai negara tujuan dan jenjang: sekolah, S1, S2, kursus, dll.)
+
+1) Alur besar (end-to-end)
+
+1. Tentukan negara + jenjang + intake (bulan mulai kuliah)
+2. Siapkan dokumen akademik + bahasa + portofolio (kalau perlu)
+3. Apply kampus/program → dapat LoA/Offer/Acceptance (surat diterima)
+4. Setelah accepted, kampus menerbitkan dokumen imigrasi (tiap negara beda)
+    - Contoh AS: Form I-20 / DS-2019 untuk student/exchange visa
+5. Ajukan visa pelajar via kedutaan/konsulat negara tujuan (buat akun, isi formulir, bayar fee, biometrik, interview jika perlu)
+6. Persiapan keberangkatan (akomodasi, asuransi, tiket, rencana keuangan)
+7. Saat tiba: proses izin tinggal (kalau negara tersebut mewajibkan residence permit)
+
+2) Apa peran “konsuler/kedutaan” (yang relevan untuk studi)
+
+Umumnya kedutaan/konsulat menangani:
+
+- Penerimaan aplikasi visa pelajar dan/atau interview (aturan detail selalu spesifik negara/negara bagian)
+- Informasi resmi persyaratan visa dan daftar dokumen
+- Terkadang layanan legalisasi dokumen / verifikasi dokumen (namun untuk negara-negara yang ikut Konvensi Apostille, legalisasi konsuler bisa tidak diperlukan)
+
+Contoh referensi resmi AS: kategori student visa (F/M) dan penegasan bahwa studi berijazah tidak boleh memakai visa turis.
+
+3) Checklist dokumen (umum) untuk STUDI & VISA
+
+A) Dokumen identitas
+
+- Paspor (masa berlaku cukup panjang; banyak negara minta ≥ 6 bulan setelah rencana tinggal)
+- Pas foto sesuai spesifikasi kedutaan
+- KTP/KK/akta lahir (kadang diminta untuk dependents)
+
+B) Dokumen akademik (untuk apply kampus dan kadang untuk visa)
+
+- Ijazah & transkrip nilai / rapor
+- Surat keterangan lulus (jika belum wisuda)
+- Sertifikat prestasi (opsional)
+
+C) Dokumen kemampuan bahasa
+
+- IELTS/TOEFL atau tes yang diminta kampus (jika diwajibkan)
+
+D) Dokumen penerimaan & imigrasi dari kampus
+
+- Letter of Acceptance/Offer
+- Dokumen imigrasi yang diterbitkan kampus (contoh AS: I-20/DS-2019)
+
+E) Dokumen keuangan (sangat krusial)
+
+- Rekening koran/bank statement (punya sendiri atau sponsor)
+- Surat sponsor + bukti hubungan (kalau sponsor orang tua/keluarga)
+- Bukti beasiswa (jika ada)
+
+Beberapa kampus juga meminta bank statement untuk proses dokumen student mereka (contoh kampus AS meminta bank statement & declaration of finance).
+
+F) Dokumen visa (contoh pola untuk AS, negara lain mirip tapi formulirnya beda)
+
+- Form aplikasi online + bukti submit
+- Bukti pembayaran biaya visa
+- Jadwal appointment biometrik/interview
+- Dokumen pendukung sesuai checklist kedutaan
+
+Untuk AS, halaman resmi mencantumkan “Required Documentation” sebagai bagian proses visa pelajar.
+
+4) Apostille vs legalisasi (untuk dokumen Indonesia dipakai di luar negeri)
+
+Kalau Anda perlu “mengesahkan” ijazah/akta/dokumen Indonesia agar diakui di negara tujuan, biasanya jalurnya salah satu:
+
+- Apostille (lebih sederhana) bila negara tujuan adalah anggota Konvensi Apostille, dan instansi tujuan menerima apostille.
+- Legalisasi berantai (lebih panjang) untuk negara non-Apostille atau kasus tertentu.
+
+Catatan penting: Indonesia sudah menjadi pihak Konvensi Apostille (rujukan layanan konsuler KBRI juga menyebut ini dan menjelaskan dokumen dari negara peserta cukup apostille).  
+
+Untuk verifikasi apostille Indonesia ada portal verifikasi.
+
+5) Apa yang biasanya dilakukan “bimbel/konsultan studi luar negeri”
+
+Supaya jelas ekspektasi layanan, biasanya paketnya mencakup:
+
+- Pemetaan jurusan/kampus (shortlist) + strategi intake
+- Review dokumen (CV, personal statement/SOP, LOR strategy)
+- Guidance submit aplikasi kampus
+- Guidance visa: checklist, simulasi interview, kerapian bukti keuangan
+- Guidance legalisasi/apostille & terjemah tersumpah (jika diperlukan)
+- Pre-departure briefing
+
+6) Supaya saya bisa buat checklist yang “tepat sasaran”
+
+Jawab singkat saja:
+
+- Negara tujuan: (mis. Australia / Jepang / US / UK / Jerman / dll)
+- Jenjang: kursus / SMA / S1 / S2 / S3
+- Target intake: bulan-tahun
+- Sumber biaya: mandiri / sponsor / beasiswa (sudah ada atau belum)
+
+Kalau Anda sebut negara + jenjang, saya akan turunkan jadi checklist dokumen yang lebih presisi (format “siapkan dulu / opsional / hanya jika diminta”) dan urutan langkah per minggu sampai jadwal apply visa.
