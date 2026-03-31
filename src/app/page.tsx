@@ -9,6 +9,7 @@ export default function Home() {
           <div className="text-xl font-bold text-indigo-400">🎓 CerdasAI</div>
           <nav className="flex items-center gap-4">
             <Link href="/chat" className="text-sm text-emerald-400 font-medium hover:text-emerald-300 transition-colors">Chatbot</Link>
+            <Link href="/bimtest" className="text-sm text-red-400 font-medium hover:text-red-300 transition-colors">BimTest</Link>
             <Link href="/tutor" className="text-sm text-neutral-400 hover:text-white transition-colors">Tutor</Link>
             <Link href="/leveling" className="text-sm text-neutral-400 hover:text-white transition-colors">Diagnostik</Link>
             <Link href="/exam-sprint" className="text-sm text-neutral-400 hover:text-white transition-colors">Exam Sprint</Link>

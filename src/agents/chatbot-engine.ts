@@ -349,6 +349,128 @@ function getStepsForTopic(topic: string, mapel: string, jenjang: JenjangChat): s
     ];
   }
 
+  if ((mapel === "Fisika" || mapel === "IPA") && topicLower.includes("tekanan")) {
+    return [
+      "Identifikasi jenis zat: padat, cair, atau gas",
+      "Tentukan rumus yang tepat (P=F/A atau P=rho.g.h)",
+      "Substitusi nilai yang diketahui",
+      "Hitung hasil dengan satuan yang benar (Pa atau N/m2)",
+      "Cek kewajaran jawaban",
+    ];
+  }
+
+  if (mapel === "Matematika" && (topicLower.includes("pecahan") || topicLower.includes("operasi pecahan"))) {
+    return [
+      "Tentukan operasi yang diminta: tambah, kurang, kali, atau bagi",
+      "Jika tambah/kurang: samakan penyebut dulu",
+      "Jika kali: kalikan pembilang x pembilang, penyebut x penyebut",
+      "Jika bagi: balik pecahan kedua, lalu kalikan",
+      "Sederhanakan hasil jika memungkinkan",
+      "Cek jawaban dengan cara terbalik",
+    ];
+  }
+
+  if (mapel === "Matematika" && topicLower.includes("pythagoras")) {
+    return [
+      "Pastikan segitiga siku-siku",
+      "Identifikasi sisi tegak (a, b) dan sisi miring (c)",
+      "Gunakan a2 + b2 = c2",
+      "Jika cari sisi miring: c = akar(a2+b2)",
+      "Jika cari sisi tegak: a = akar(c2-b2)",
+      "Cek: kuadrat hasil harus positif dan masuk akal",
+    ];
+  }
+
+  if (mapel === "Matematika" && (topicLower.includes("persamaan linear") || topicLower.includes("plsv"))) {
+    return [
+      "Tulis persamaan dalam bentuk ax + b = c",
+      "Pindahkan konstanta ke ruas lain (ubah tanda)",
+      "Bagi kedua ruas dengan koefisien x",
+      "Cek jawaban dengan substitusi ke persamaan awal",
+    ];
+  }
+
+  if (mapel === "Matematika" && topicLower.includes("bangun datar")) {
+    return [
+      "Identifikasi jenis bangun datar (persegi, segitiga, lingkaran, dll)",
+      "Tentukan yang ditanya: keliling atau luas",
+      "Gunakan rumus yang tepat",
+      "Substitusi nilai yang diketahui",
+      "Hitung dan tuliskan satuan yang benar",
+    ];
+  }
+
+  if (mapel === "Matematika" && (topicLower.includes("volume") || topicLower.includes("bangun ruang"))) {
+    return [
+      "Identifikasi jenis bangun ruang (kubus, balok, tabung, kerucut, bola)",
+      "Tentukan yang ditanya: volume atau luas permukaan",
+      "Gunakan rumus yang tepat",
+      "Substitusi nilai yang diketahui",
+      "Hitung dan tuliskan satuan kubik (cm3, m3)",
+    ];
+  }
+
+  if (mapel === "Biologi" && topicLower.includes("sel")) {
+    return [
+      "Bedakan sel prokariotik dan eukariotik",
+      "Sebutkan organel sel beserta fungsinya",
+      "Bedakan sel hewan dan sel tumbuhan",
+      "Pahami fungsi setiap organel (mitokondria, kloroplas, dll)",
+      "Gambar dan beri label jika diminta",
+    ];
+  }
+
+  if (mapel === "Biologi" && topicLower.includes("ekosistem")) {
+    return [
+      "Pahami komponen biotik dan abiotik",
+      "Kenali rantai makanan dan jaring-jaring makanan",
+      "Pahami aliran energi dalam ekosistem",
+      "Kenali peran produsen, konsumen, dekomposer",
+      "Pahami daur biogeokimia (air, karbon, nitrogen)",
+    ];
+  }
+
+  if (mapel === "Kimia" && (topicLower.includes("asam") || topicLower.includes("basa") || topicLower.includes("ph"))) {
+    return [
+      "Identifikasi apakah larutan asam atau basa",
+      "Tentukan konsentrasi [H+] atau [OH-]",
+      "Gunakan pH = -log[H+] atau pOH = -log[OH-]",
+      "Ingat: pH + pOH = 14",
+      "Cek: pH < 7 = asam, pH = 7 = netral, pH > 7 = basa",
+    ];
+  }
+
+  if (mapel === "Kimia" && topicLower.includes("mol")) {
+    return [
+      "Tentukan apa yang diketahui: massa, mol, atau jumlah partikel",
+      "Gunakan rumus: n = massa/Mr atau n = N/NA",
+      "Jika cari massa: massa = n x Mr",
+      "Jika cari jumlah partikel: N = n x NA",
+      "Cek satuan dan kewajaran jawaban",
+    ];
+  }
+
+  if (mapel === "IPA" && topicLower.includes("energi")) {
+    return [
+      "Identifikasi jenis energi yang terlibat (kinetik, potensial, listrik, dll)",
+      "Pahami hukum kekekalan energi: energi tidak hilang, hanya berubah bentuk",
+      "Tuliskan energi awal dan energi akhir",
+      "Selesaikan persamaan energi",
+      "Cek satuan (Joule)",
+    ];
+  }
+
+  if (mapel === "IPA" && topicLower.includes("listrik")) {
+    return [
+      "Identifikasi jenis rangkaian: seri atau paralel",
+      "Tulis Hukum Ohm: V = I x R",
+      "Untuk seri: I sama, V total = V1+V2+V3, R total = R1+R2+R3",
+      "Untuk paralel: V sama, I total = I1+I2+I3, 1/R total = 1/R1+1/R2",
+      "Hitung dan cek satuan (Volt, Ampere, Ohm)",
+    ];
+  }
+
+  // Default fallback
   return [
     "Pahami dulu konsep inti dari topik ini",
     "Identifikasi apa yang diketahui dan apa yang ditanya",
@@ -392,6 +514,76 @@ export function generateOptions(
         correct: 1,
       };
     }
+  }
+
+  // Matematika - Pecahan
+  if (mapel === "Matematika" && topic.toLowerCase().includes("pecahan")) {
+    return {
+      question: "Untuk menjumlahkan 1/3 + 1/4, langkah pertama yang benar adalah...",
+      options: [
+        "Langsung tambahkan pembilang: 1+1=2, penyebut tetap",
+        "Samakan penyebut dulu (cari KPK dari 3 dan 4)",
+        "Kalikan semua angka",
+        "Bagi penyebut dengan pembilang",
+      ],
+      correct: 1,
+    };
+  }
+
+  // Matematika - Pythagoras
+  if (mapel === "Matematika" && topic.toLowerCase().includes("pythagoras")) {
+    return {
+      question: "Pada segitiga siku-siku dengan sisi tegak 3 dan 4, sisi miringnya adalah...",
+      options: [
+        "5 (karena 3+4=7, dibagi 2)",
+        "5 (karena 3²+4²=9+16=25, akar 25=5)",
+        "7 (karena 3+4=7)",
+        "12 (karena 3×4=12)",
+      ],
+      correct: 1,
+    };
+  }
+
+  // Fisika - Newton
+  if ((mapel === "Fisika" || mapel === "IPA") && topic.toLowerCase().includes("newton")) {
+    return {
+      question: "Langkah pertama mengerjakan soal Hukum Newton adalah...",
+      options: [
+        "Langsung tulis F=ma",
+        "Gambar Free Body Diagram (FBD) dulu",
+        "Cari massa benda",
+        "Tentukan percepatan",
+      ],
+      correct: 1,
+    };
+  }
+
+  // Kimia - Pereaksi Pembatas
+  if ((mapel === "Kimia" || mapel === "IPA") && topic.toLowerCase().includes("pereaksi")) {
+    return {
+      question: "Untuk menentukan pereaksi pembatas, langkah pertama adalah...",
+      options: [
+        "Langsung bandingkan massa pereaksi",
+        "Setarakan reaksi, lalu ubah semua ke mol",
+        "Lihat mana pereaksi yang paling banyak",
+        "Kalikan semua koefisien",
+      ],
+      correct: 1,
+    };
+  }
+
+  // Biologi - Mendel
+  if ((mapel === "Biologi" || mapel === "IPA") && topic.toLowerCase().includes("mendel")) {
+    return {
+      question: "Pada persilangan AaBb x AaBb, berapa jenis gamet yang mungkin dari satu induk?",
+      options: [
+        "2 jenis (AB dan ab saja)",
+        "4 jenis (AB, Ab, aB, ab)",
+        "8 jenis",
+        "16 jenis",
+      ],
+      correct: 1,
+    };
   }
 
   return {
@@ -452,9 +644,114 @@ export function generateKeyAndExplanation(
       ],
       practice: "Selesaikan: x - 7x + 12 = 0 dengan rumus ABC.",
     },
+    "pecahan": {
+      key: "Untuk tambah/kurang: samakan penyebut dulu. Untuk kali: kalikan pembilang x pembilang, penyebut x penyebut. Untuk bagi: balik pecahan kedua, lalu kalikan.",
+      steps: [
+        "Tentukan operasi (tambah/kurang/kali/bagi)",
+        "Jika tambah/kurang: cari KPK penyebut, samakan",
+        "Jika kali: kalikan langsung",
+        "Jika bagi: balik yang kedua, lalu kalikan",
+        "Sederhanakan hasil",
+      ],
+      mistakes: [
+        "Langsung tambah penyebut (salah! harus samakan dulu)",
+        "Salah mengalikan pecahan (pembilang × penyebut yang salah)",
+        "Lupa menyederhanakan hasil",
+      ],
+      practice: "Hitung: 2/3 + 1/6 - 1/4 = ?",
+    },
+    "pythagoras": {
+      key: "Pada segitiga siku-siku: a² + b² = c² (a dan b = sisi tegak, c = sisi miring)",
+      steps: [
+        "Pastikan segitiga siku-siku",
+        "Identifikasi sisi tegak dan sisi miring",
+        "Substitusi ke a² + b² = c²",
+        "Akar kuadrat untuk dapat hasil",
+        "Cek jawaban masuk akal",
+      ],
+      mistakes: [
+        "Tidak memastikan segitiga siku-siku",
+        "Salah menentukan mana sisi miring",
+        "Salah menghitung akar kuadrat",
+      ],
+      practice: "Segitiga siku-siku dengan sisi tegak 5 dan 12. Berapa sisi miringnya?",
+    },
+    "newton": {
+      key: "ΣF = m·a. Pecah ke sumbu x dan y. Gambar FBD dulu sebelum menulis persamaan.",
+      steps: [
+        "Gambar Free Body Diagram (FBD)",
+        "Tentukan semua gaya yang bekerja",
+        "Pilih sumbu koordinat",
+        "Tulis ΣFx = m·ax dan ΣFy = m·ay",
+        "Substitusi nilai, selesaikan untuk a",
+        "Cek satuan dan kewajaran",
+      ],
+      mistakes: [
+        "Tidak menggambar FBD",
+        "Salah arah gaya gesek",
+        "Menganggap N=mg pada bidang miring (harus mg·cosθ)",
+      ],
+      practice: "Balok 3 kg ditarik 15 N, μk=0,1, g=10. Hitung percepatan.",
+    },
+    "pereaksi": {
+      key: "Pereaksi pembatas = pereaksi yang habis duluan. Hitung rasio mol/koefisien, yang terkecil = pembatas.",
+      steps: [
+        "Setarakan reaksi",
+        "Ubah semua pereaksi ke mol",
+        "Hitung rasio n/koefisien tiap pereaksi",
+        "Rasio terkecil = pereaksi pembatas",
+        "Hitung produk dari pereaksi pembatas",
+      ],
+      mistakes: [
+        "Langsung pakai massa tanpa ubah ke mol",
+        "Reaksi belum setara",
+        "Salah koefisien stoikiometri",
+      ],
+      practice: "2H₂ + O₂ → 2H₂O. 4 mol H₂ + 3 mol O₂. Tentukan pembatas dan mol H₂O.",
+    },
+    "mendel": {
+      key: "Dihibrid = pecah jadi 2 monohibrid, kalikan peluang. Rasio fenotipe F2 = 9:3:3:1.",
+      steps: [
+        "Tentukan genotipe induk",
+        "Pecah jadi 2 monohibrid (Aa×Aa dan Bb×Bb)",
+        "Hitung peluang tiap kombinasi",
+        "Kalikan untuk gabungan",
+        "Tentukan rasio fenotipe",
+      ],
+      mistakes: [
+        "Gamet AaBb bukan cuma AB dan ab (ada 4: AB, Ab, aB, ab)",
+        "Rasio 9:3:3:1 hanya untuk asortasi bebas",
+      ],
+      practice: "AaBb × AaBb. Berapa peluang aabb (resesif kedua sifat)?",
+    },
   };
 
-  const keyData = keys[topic.toLowerCase().includes("spldv") ? "spldv" : topic.toLowerCase().includes("kuadrat") ? "kuadrat" : "spldv"];
+  // Topic matching
+  const topicLower = topic.toLowerCase();
+  let keyData: { key: string; steps: string[]; mistakes: string[]; practice: string };
+
+  if (topicLower.includes("spldv") || topicLower.includes("eliminasi")) {
+    keyData = keys["spldv"];
+  } else if (topicLower.includes("kuadrat")) {
+    keyData = keys["kuadrat"];
+  } else if (topicLower.includes("pecahan")) {
+    keyData = keys["pecahan"];
+  } else if (topicLower.includes("pythagoras")) {
+    keyData = keys["pythagoras"];
+  } else if (topicLower.includes("newton") || topicLower.includes("dinamika")) {
+    keyData = keys["newton"];
+  } else if (topicLower.includes("pereaksi") || topicLower.includes("limiting")) {
+    keyData = keys["pereaksi"];
+  } else if (topicLower.includes("mendel") || topicLower.includes("genetika")) {
+    keyData = keys["mendel"];
+  } else {
+    keyData = {
+      key: `Konsep inti ${topic} sesuai kurikulum ${jenjang}`,
+      steps: ["Pahami konsep dasar", "Identifikasi diketahui-ditanya", "Kerjakan langkah demi langkah", "Cek jawaban"],
+      mistakes: ["Tidak membaca soal dengan teliti", "Langsung menjawab tanpa langkah"],
+      practice: `Coba latihan soal ${topic} lainnya di menu Materi.`,
+    };
+  }
 
   messages.push(createBotMessage(
     `**Kunci Jawaban:**\n${keyData.key}\n\n**Langkah Pengerjaan:**\n${keyData.steps.map((s, i) => `${i+1}. ${s}`).join("\n")}`,

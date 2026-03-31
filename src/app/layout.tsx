@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import FloatingChatbot from "@/components/FloatingChatbot";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,18 +16,20 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "CerdasAI - Bimbingan Belajar Multi-Agent",
   description:
-    "Aplikasi bimbingan belajar adaptif untuk SD, SMP, SMA dengan arsitektur Multi-Agent AI. Fokus mata pelajaran eksakta: Matematika, Fisika, Kimia, Biologi.",
+    "Aplikasi bimbingan belajar adaptif untuk TK, SD, SMP, SMA, SMK dengan Chatbot Agentic Multi-Agent. Fokus Matematika, Fisika, Kimia, Biologi.",
   keywords: [
     "bimbingan belajar",
-    "AI tutor",
+    "chatbot AI",
     "multi-agent",
     "matematika",
     "fisika",
     "kimia",
     "biologi",
+    "TK",
     "SD",
     "SMP",
     "SMA",
+    "SMK",
   ],
 };
 
@@ -41,6 +44,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
+        <FloatingChatbot />
       </body>
     </html>
   );
