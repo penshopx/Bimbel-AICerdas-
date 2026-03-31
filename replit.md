@@ -1,7 +1,14 @@
 # CerdasAI
 
 ## Overview
-CerdasAI is a multi-agent AI-driven educational platform (Bimbingan Belajar) for students from Kindergarten (TK) through Vocational High School (SMK). It uses a pedagogical framework with an Orchestrator Agent (ORION-EDU) coordinating specialist subject agents.
+CerdasAI is a multi-agent AI-driven educational platform (Bimbingan Belajar) for Indonesian students from TK/PAUD through SMK. It features 7 coordinating AI agents, 14 subjects, 200+ competency nodes, spaced repetition, and a full Socratic chatbot experience across all jenjang.
+
+## Recent Major Improvements (Session 2)
+- **Homepage** — Full redesign: agent architecture pipeline visualization, 5-step how-it-works, 6-feature grid, 5-jenjang pedagogy cards, 14-subject matrix, skill graph preview, BimTest highlight section, 4-column footer with links
+- **Leveling/Diagnostik** — Jenjang-specific question sets: TK (10 observasi/literasi/numerasi), SD (10), SMP (10), SMA (10), SMK (10 business/vocation focused); answer explanations with color feedback; animated progress dots; detailed results with level badges; answer recap grid; 3-action buttons at end
+- **Dashboard** — 4-stat summary row, 4-subject cards, 3-tab interface (Skill Graph/Spaced Review/Activity Feed), weekly bar chart, streak tracker, recommendations engine with priority colors and action buttons, 8-icon quick actions grid, overall mastery distribution chart
+- **Chat Page** — New jenjang cards with subject/grade preview, 6-tip feature grid, topic preview tags, session info bar with live step indicator and message count, tryout progress bar, 3 tryout size options (10/20/30), done state with next actions, richer re-explanation per subject
+- **BimTest Page** — 3-tab interface (Program Structure/Readiness Meter/Daily Mission); readiness meter per mapel with progress bars and gap indicators; daily mission preview with urgency colors; step-by-step configuration with Dipilih badges; program fase timeline
 
 ## Tech Stack
 - **Framework:** Next.js 16 (App Router)
