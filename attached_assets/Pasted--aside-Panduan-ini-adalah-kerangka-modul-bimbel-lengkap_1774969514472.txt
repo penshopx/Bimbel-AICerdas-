@@ -1,0 +1,410 @@
+<aside>
+🎯
+
+Panduan ini adalah kerangka modul bimbel lengkap untuk SD, SMP, SMA, dan SMK. Silakan sesuaikan dengan kurikulum sekolah/daerah, target ujian (PTS/PAS/AKM/UTBK), dan kebutuhan peserta.
+
+</aside>
+
+## Cara memakai modul
+
+- Setiap jenjang memiliki:
+    - Struktur level (Kelas 1–6, 7–9, 10–12)
+    - Paket mata pelajaran inti
+    - Peta kompetensi per semester
+    - Model pertemuan (90/120 menit)
+    - Paket latihan (diagnostik, formatif, sumatif)
+    - Rencana evaluasi + laporan perkembangan
+
+---
+
+# SD (Kelas 1–6)
+
+## Profil peserta & tujuan
+
+- Target: Kelas 1–6 SD (Primary School)
+- Fokus utama:
+    - Literasi: membaca pemahaman, kosakata, menulis terstruktur
+    - Numerasi: operasi hitung, pemodelan soal cerita, penalaran dasar
+    - Karakter belajar: fokus, kemandirian, growth mindset
+    - Keterampilan abad-21 (ringan): komunikasi, kolaborasi, kreativitas
+
+## Paket program SD (pilihan layanan)
+
+- SD Reguler (penguatan mingguan)
+- SD Remedial (membangun fondasi yang tertinggal)
+- SD Intensif PTS/PAS (4–8 minggu)
+- SD AKM Mini (literasi & numerasi kontekstual)
+
+## Desain kurikulum internal SD (kerangka 4 pilar)
+
+### Pilar A: Literasi Bahasa Indonesia
+
+- Membaca pemahaman: ide pokok, detail penting, inferensi sederhana
+- Kosakata & ejaan: imbuhan dasar, tanda baca, sinonim/antonim
+- Menulis: kalimat efektif → paragraf → teks (narasi, deskripsi, prosedur)
+
+### Pilar B: Numerasi Matematika
+
+- Konsep bilangan & operasi (sesuai kelas)
+- Pecahan/desimal/persen (kelas 4–6)
+- Pengukuran (panjang, massa, waktu, luas, volume)
+- Geometri (bangun datar/ruang) + visualisasi
+- Soal cerita: strategi gambar, tabel, bar model
+
+### Pilar C: Sains Dasar (IPA)
+
+- Observasi, klasifikasi, eksperimen sederhana
+- Energi, gaya, perubahan wujud (kelas tinggi)
+- Lingkungan & ekosistem (kelas tinggi)
+
+### Pilar D: English (opsional)
+
+- Phonics (kelas 1–2) / vocabulary theme (kelas 3–6)
+- Simple sentence + reading short text
+
+---
+
+## Struktur modul SD (siap pakai) — 1 paket = 8 pertemuan
+
+<aside>
+🧩
+
+Setiap paket 8 pertemuan bisa diputar 3 kali per semester (24 pertemuan) atau disusun sesuai tema sekolah.
+
+</aside>
+
+### 1) Diagnostik awal (Pertemuan 1)
+
+- Literasi (15–20 menit): membaca teks pendek + 5 pertanyaan
+- Numerasi (20–25 menit): operasi hitung + 2 soal cerita
+- Menulis (10 menit): 5–7 kalimat tentang topik sederhana
+- Output tutor:
+    - Level: Remedial / Reguler / Akselerasi
+    - 3 kekuatan utama + 3 prioritas perbaikan
+    - Target 8 pertemuan
+
+### 2) Siklus pembelajaran per pertemuan (Pertemuan 2–7)
+
+- Mini review (5–10’): cek PR + 1 soal cepat
+- Konsep inti (20–25’): 1 konsep saja, konkret → gambar → simbol
+- Latihan terbimbing (15’): tutor memodelkan cara berpikir
+- Latihan mandiri (20’): 10–15 soal campuran
+- Refleksi (5’): “Saya sudah bisa…”, “Saya perlu latihan…”
+
+### 3) Evaluasi akhir paket (Pertemuan 8)
+
+- Tes ringkas (30–40’): literasi + numerasi
+- Umpan balik: fokus miskonsepsi & strategi belajar
+- Rapor modul: skor, grafik topik, rekomendasi paket berikutnya
+
+---
+
+## Peta materi SD per jenjang (ringkas)
+
+### Kelas 1–2 (Fondasi)
+
+- Literasi: fonik/aku bisa membaca, suku kata, kalimat sederhana, cerita bergambar
+- Numerasi: 0–100, penjumlahan-pengurangan, nilai tempat, pengukuran sederhana
+
+### Kelas 3–4 (Penguatan)
+
+- Literasi: ide pokok, informasi tersurat, menulis paragraf 5–7 kalimat
+- Numerasi: perkalian-pembagian, pecahan dasar, keliling/luas sederhana, soal cerita 2 langkah
+
+### Kelas 5–6 (Kesiapan evaluasi)
+
+- Literasi: inferensi sederhana, membandingkan dua teks, ringkasan
+- Numerasi: pecahan-desimal-persen, skala, volume, data & diagram, soal cerita multi-langkah
+- IPA: eksperimen sederhana + penalaran sebab-akibat
+
+---
+
+## Template RPP mini per pertemuan (SD)
+
+- Identitas: Kelas, Mapel, Topik, Durasi
+- Tujuan: 2–3 tujuan terukur (contoh: “siswa dapat menyelesaikan 8/10 soal pecahan senilai”)
+- Materi inti: 1 konsep + 2 contoh
+- Latihan:
+    - Level 1 (mudah): 6 soal
+    - Level 2 (sedang): 6 soal
+    - Level 3 (tantangan): 3 soal
+- PR terarah: 8–10 soal (maks. 15 menit)
+- Catatan tutor: miskonsepsi + strategi perbaikan
+
+## Standar latihan & bank soal SD
+
+- Setiap topik wajib punya:
+    - Kartu konsep (1 halaman)
+    - 30–50 soal per topik per kelas (mix mudah-sedang-tantangan)
+    - 5 soal cerita kontekstual
+    - Kunci + pembahasan singkat
+
+## Format 1 pertemuan SD (90 menit)
+
+- 10’ pemanasan (flash card, mental math, membaca cepat)
+- 25’ konsep inti (1 konsep)
+- 35’ latihan + pembahasan
+- 10’ literasi singkat (reading comprehension) atau numerasi singkat (problem solving)
+- 10’ refleksi + PR
+
+---
+
+# SMP (Kelas 7–9)
+
+## Tujuan belajar
+
+- Menguasai konsep inti dan strategi pengerjaan soal.
+- Menyiapkan PTS/PAS dan (bila relevan) persiapan seleksi/kelas unggulan.
+
+## Paket program SMP
+
+- SMP Reguler (penguatan konsep)
+- SMP Intensif (PTS/PAS)
+- SMP AKM (literasi & numerasi)
+- SMP Sains & Matematika (untuk siswa target olimpiade dasar) (opsional)
+
+## Mapel inti
+
+- Matematika
+- IPA
+- Bahasa Indonesia
+- Bahasa Inggris
+
+## Struktur modul SMP (per mapel)
+
+### Matematika (contoh silabus ringkas)
+
+- Kelas 7:
+    - Bilangan, aljabar dasar, persamaan/pertidaksamaan sederhana
+    - Perbandingan & skala
+    - Bangun datar & sudut
+    - Statistika dasar
+- Kelas 8:
+    - Relasi & fungsi
+    - Sistem persamaan linear dua variabel
+    - Teorema Pythagoras
+    - Lingkaran
+    - Peluang dasar
+- Kelas 9:
+    - Pangkat & akar
+    - Kesebangunan & kekongruenan
+    - Bangun ruang
+    - Statistika & peluang lanjut
+
+### IPA (tema besar)
+
+- Pengukuran & metode ilmiah
+- Materi & perubahannya
+- Energi & gerak
+- Sistem organ & ekosistem
+
+### Bahasa Indonesia
+
+- Teks eksplanasi, prosedur, persuasi
+- Struktur teks & kaidah kebahasaan
+- Membaca kritis (gagasan, bukti, simpulan)
+
+### Bahasa Inggris
+
+- Grammar inti (tenses dasar, modals)
+- Reading comprehension
+- Vocabulary tema sekolah/kehidupan
+
+## Format 1 pertemuan SMP (120 menit)
+
+- 15’ review PR + cek miskonsepsi
+- 35’ konsep + contoh berjenjang
+- 50’ latihan set (A, B, C)
+- 20’ pembahasan fokus kesalahan + PR
+
+## Paket latihan wajib (per modul)
+
+- Diagnostik 30–40 soal
+- Formatif (tiap 2 sesi): 15–20 soal
+- Sumatif (akhir modul): 40–50 soal
+- Bank soal tematik (minimal 200 soal per kelas per mapel utama)
+
+---
+
+# SMA (Kelas 10–12)
+
+## Jalur
+
+- IPA (Matematika, Fisika, Kimia, Biologi)
+- IPS (Matematika, Ekonomi, Sosiologi, Geografi)
+- Bahasa (opsional)
+
+## Paket program SMA
+
+- Reguler (penguatan materi sekolah)
+- Intensif (PTS/PAS)
+- UTBK/SNBT (kelas 11–12) (opsional)
+- Olimpiade (opsional)
+
+## Struktur modul SMA (template per mapel)
+
+### Komponen 1: Ringkasan konsep (1–2 lembar per bab)
+
+- Definisi
+- Rumus kunci
+- Tips cepat
+- Kesalahan umum
+
+### Komponen 2: Contoh soal bertahap
+
+- Tipe 1: konsep langsung
+- Tipe 2: variasi konteks
+- Tipe 3: kombinasi konsep
+- Tipe 4: soal cerita / penalaran
+
+### Komponen 3: Latihan (3 level)
+
+- Level A (dasar): 15 soal
+- Level B (menengah): 15 soal
+- Level C (HOTS): 10 soal
+
+### Komponen 4: Tryout mini (tiap 2 bab)
+
+- 30–40 soal, waktu ketat
+- Analisis waktu per soal
+
+## Silabus contoh SMA IPA (ringkas)
+
+### Matematika
+
+- Kelas 10: persamaan/pertidaksamaan, fungsi, trigonometri dasar, statistika
+- Kelas 11: limit, turunan, integral dasar, matriks
+- Kelas 12: geometri ruang/analitik, peluang, kalkulus lanjut (sesuaikan)
+
+### Fisika
+
+- Kelas 10: kinematika, dinamika, usaha-energi
+- Kelas 11: fluida, kalor, gelombang
+- Kelas 12: listrik-magnet, optik, fisika modern (sesuaikan)
+
+### Kimia
+
+- Struktur atom, ikatan, stoikiometri
+- Larutan, reaksi redoks, kesetimbangan
+- Organik dasar (kelas 12)
+
+### Biologi
+
+- Sel, genetika, evolusi
+- Sistem organ
+- Ekologi
+
+## Format 1 pertemuan SMA (120–150 menit)
+
+- 15’ pre-test singkat
+- 40’ konsep + contoh inti
+- 50’ drill latihan + pembahasan
+- 15–45’ tryout mini / pembahasan mendalam
+
+---
+
+# SMK (Kelas 10–12)
+
+## Pendekatan
+
+- SMK perlu kombinasi: mapel umum + mapel kejuruan + kesiapan kerja (portofolio/sertifikasi).
+
+## Paket program SMK
+
+- SMK Mapel Umum (Matematika, Bahasa Indonesia, Bahasa Inggris)
+- SMK Kejuruan (per jurusan)
+- SMK Persiapan Sertifikasi (LSP/industri) (opsional)
+- SMK Project-Based Learning (PBL) (opsional)
+
+## Modul Mapel Umum SMK (template)
+
+- Matematika terapan:
+    - Aritmetika bisnis (diskon, pajak, laba)
+    - Statistik sederhana (QC dasar)
+    - Pengukuran, skala, konversi
+    - Trigonometri terapan (untuk teknik)
+- Bahasa Indonesia:
+    - Surat lamaran, CV, laporan kerja
+    - Ringkasan, notulen
+    - Presentasi & komunikasi profesional
+- Bahasa Inggris:
+    - English for workplace (email, greeting, SOP)
+    - Vocabulary jurusan
+
+## Modul Kejuruan (kerangka universal)
+
+### Struktur 1 paket (6–10 sesi)
+
+- Kompetensi: 3–5 capaian
+- Materi inti: SOP + konsep
+- Praktik: worksheet langkah kerja
+- Produk: output nyata (laporan / desain / prototipe)
+- Penilaian: rubrik (kualitas, keselamatan, ketepatan waktu)
+
+### Contoh jurusan (pilih yang relevan)
+
+- TKJ/RPL:
+    - Jaringan dasar, IP addressing, troubleshooting
+    - Dasar pemrograman, struktur data ringan
+    - Mini project: aplikasi sederhana / konfigurasi jaringan
+- Teknik Otomotif:
+    - Sistem mesin, kelistrikan dasar
+    - Diagnostik kerusakan
+    - Mini project: job sheet servis berkala
+- Akuntansi:
+    - Siklus akuntansi, jurnal, laporan keuangan
+    - Spreadsheet praktik
+    - Mini project: pembukuan UMKM sederhana
+
+## Format 1 pertemuan SMK (120–180 menit)
+
+- 20’ teori singkat (konsep + keselamatan kerja)
+- 70–120’ praktik terstruktur (job sheet)
+- 20’ refleksi + dokumentasi portofolio
+- 10’ rencana perbaikan
+
+---
+
+# Paket Administrasi Modul (untuk semua jenjang)
+
+## 1) Struktur folder materi
+
+- 00-Administrasi
+- 01-Diagnostik
+- 02-Modul Materi
+- 03-Latihan
+- 04-Tryout/Ujian
+- 05-Rapor & Laporan
+
+## 2) Template rapor bimbel (ringkas)
+
+- Kehadiran
+- Skor diagnostik → skor akhir
+- Grafik per topik
+- Catatan tutor (3 poin)
+- Rekomendasi belajar 2 minggu berikutnya
+
+## 3) Standar kualitas soal
+
+- Soal harus punya:
+    - Kunci jawaban
+    - Pembahasan singkat
+    - Tag topik + tingkat kesulitan
+
+## 4) Model paket
+
+- Paket 1 bulan: 8 pertemuan
+- Paket 2 bulan: 16 pertemuan
+- Paket 3 bulan: 24 pertemuan
+
+---
+
+## Checklist implementasi cepat (7 hari)
+
+- [ ]  Tentukan target: PTS/PAS/AKM/UTBK/sertifikasi
+- [ ]  Tentukan mapel per jenjang
+- [ ]  Susun silabus per 8–12 pertemuan
+- [ ]  Buat diagnostik + rubrik analisis kesalahan
+- [ ]  Siapkan bank soal minimal 100 soal per mapel inti
+- [ ]  Susun format rapor bimbel
+- [ ]  Uji coba 1 kelas kecil lalu revisi

@@ -1,0 +1,1264 @@
+# Implementasi — Leveling Sekolah Menengah Atas (SMA) (End-to-End)
+
+<aside>
+🎯
+
+Dokumen ini adalah contoh implementasi lengkap (siap pakai) untuk **Sekolah Menengah Atas (SMA)** dengan pola yang sama seperti template utama.
+
+</aside>
+
+## 1) Parameter jenjang (isi utama)
+
+- Jenjang: SMA
+- Satuan pendidikan: (Nama SMA)
+- Tahun ajaran: (contoh: 2026/2027)
+- Semester: Ganjil/Genap
+- Kelas yang diterapkan: Kelas 10 / 11 / 12 (pilih)
+- Jumlah rombel: (…)
+- Jumlah peserta per rombel: (…)
+- Durasi per JP: (mis. 45 menit)
+- Fokus leveling:
+    - Wajib: Literasi & Numerasi dasar (untuk kesiapan belajar lintas mapel)
+    - Opsional: Mapel prioritas (BI, Matematika, Inggris) atau mapel peminatan
+- Mode: Tatap muka / blended
+
+### Target 8 minggu pertama (ringkas)
+
+- Literasi akademik: memahami teks argumentatif/eksposisi, ringkasan, dan evaluasi argumen
+- Numerasi terapan: pemodelan masalah, data & grafik, rasio/proporsi/persamaan sederhana
+- Kemandirian belajar: perencanaan belajar, ketuntasan tugas, refleksi
+
+---
+
+## 2) Prinsip leveling SMA (praktis & aman)
+
+Pada SMA, leveling disarankan **tidak mengubah kelas administratif**. Leveling dipakai untuk:
+
+- diferensiasi pembelajaran (kelompok dukungan/reguler/enrichment) per kompetensi/mapel,
+- program penguatan 6–8 minggu untuk peserta yang belum siap,
+- dukungan transisi (Kelas 10) dan kesiapan ujian (Kelas 11–12).
+
+---
+
+## 3) Struktur level (contoh)
+
+### 3.1 Level kompetensi umum
+
+- Literasi: L1 (dukungan) / L2 (reguler) / L3 (enrichment)
+- Numerasi: N1 / N2 / N3
+
+### 3.2 (Opsional) Level mapel prioritas
+
+- BI-L1/L2/L3; MTK-N1/N2/N3; ENG-E1/E2/E3 (jika perlu)
+
+---
+
+## 4) Asesmen diagnostik awal (instrumen contoh)
+
+Durasi total 60–90 menit/peserta (boleh 2 sesi).
+
+### 4.1 Literasi akademik (35–45 menit)
+
+- Teks 800–1.000 kata (eksposisi/argumentatif)
+- 12 soal:
+    - 2 literal
+    - 6 inferensi
+    - 2 struktur argumen (klaim–bukti)
+    - 2 evaluasi/keandalan informasi
+- Tugas singkat: ringkasan 5–7 kalimat atau “claim–evidence–reasoning” (CER) 1 paragraf
+
+### 4.2 Numerasi terapan (35–45 menit)
+
+- 18 soal numerasi terapan:
+    - Rasio/proporsi/persentase
+    - Persamaan/pertidaksamaan sederhana
+    - Interpretasi data (tabel/grafik) + pertanyaan inferensi
+    - Soal cerita 1–2 langkah (pemodelan)
+
+### 4.3 Kebiasaan belajar (observasi Week-1 + self-check 10 menit)
+
+Skala 1–4:
+
+- Ketuntasan tugas
+- Manajemen waktu belajar
+- Partisipasi diskusi
+- Kerapian catatan & refleksi
+
+---
+
+## 5) Rubrik & ambang batas (decision rule)
+
+Sesuaikan kebijakan sekolah.
+
+### 5.1 Kategori literasi (contoh)
+
+- L3: ≥ 85%
+- L2: 65–84%
+- L1: < 65%
+
+### 5.2 Kategori numerasi (contoh)
+
+- N3: ≥ 85%
+- N2: 65–84%
+- N1: < 65%
+
+### 5.3 Aturan prioritas
+
+- Jika L1 atau N1 → wajib program penguatan 6 minggu.
+- Jika kebiasaan belajar ≤ 2 → tambah intervensi kemandirian belajar 2 minggu.
+
+---
+
+## 6) Output leveling (wajib)
+
+- Rekap peserta per kelas: L1/L2/L3 dan N1/N2/N3
+- Daftar peserta prioritas (L1 dan/atau N1)
+- Rencana program penguatan 6 minggu (jadwal + PIC)
+- Jadwal review ulang (Week-6 dan Week-8)
+
+---
+
+## 7) Template siap-copas — Rekap leveling (tabel)
+
+| Nama | Kelas | Skor Lit | Kategori Lit | Skor Num | Kategori Num | Kemandirian belajar | Program 6 minggu | Tgl review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (contoh) Dimas | 10 | 62% | L1 | 70% | N2 | 2 | Literasi 2x/minggu + coaching belajar | Week-6 |
+
+---
+
+## 8) Template siap-copas — Lembar diagnostik (per peserta)
+
+### Identitas
+
+- Nama:
+- Kelas:
+- Rombel:
+- Tanggal:
+- Penguji:
+
+### Skor & catatan
+
+- Literasi: ***/*** (___%)
+    - Ringkasan/CER: __/4
+    - Catatan 1 kalimat:
+- Numerasi: ***/*** (___%)
+    - Catatan 1 kalimat:
+- Kemandirian belajar (1–4): __
+    - Catatan 1 kalimat:
+
+### Keputusan
+
+- Kategori: L1/L2/L3 dan N1/N2/N3
+- Program 6 minggu: (Lit / Num / Kemandirian / Enrichment)
+- Tanggal review: Week-6 dan Week-8
+
+---
+
+## 9) Program penguatan 6 minggu (template)
+
+### 9.1 Paket literasi akademik L1 (2×/minggu, 45’)
+
+- Fokus:
+    - Struktur argumen (klaim–bukti)
+    - Inferensi & evaluasi informasi
+    - Ringkasan akademik
+- Struktur sesi:
+    1. (10’) baca terpandu + tujuan baca
+    2. (15’) tandai klaim–bukti (template)
+    3. (15’) latihan inferensi/evaluasi (5–7 soal)
+    4. (5’) ringkasan 3–4 kalimat + refleksi
+
+### 9.2 Paket numerasi terapan N1 (2×/minggu, 45’)
+
+- Fokus:
+    - Pemodelan soal cerita → variabel/persamaan
+    - Data & grafik (termasuk pertanyaan inferensi)
+- Struktur sesi:
+    1. (10’) contoh bersama (modeling)
+    2. (25’) latihan bertahap (1 langkah → 2 langkah)
+    3. (10’) analisis kesalahan umum + strategi
+
+### 9.3 Paket kemandirian belajar (10–15’/hari, 2 minggu)
+
+- Checklist tugas + target harian
+- Time blocking 25 menit (belajar mandiri)
+- Kontrak belajar 1 minggu + refleksi 2 menit/hari
+
+---
+
+## 10) Jadwal 6 minggu (contoh ringkas)
+
+### Week-1
+
+- Diagnostik + rekap + rapat leveling
+
+### Week-2
+
+- Lit: klaim–bukti dasar
+- Num: pemodelan 1 langkah
+
+### Week-3
+
+- Lit: inferensi (mengapa/bagaimana) + ringkasan
+- Num: data (tabel/grafik) + interpretasi
+
+### Week-4
+
+- Lit: evaluasi sumber/keandalan
+- Num: persentase/rasio (konteks)
+
+### Week-5
+
+- Lit: argumen tandingan (counter-argument) sederhana
+- Num: pemodelan 2 langkah
+
+### Week-6
+
+- Tes ulang ringkas + keputusan sementara
+
+---
+
+## 11) Bank penguatan cepat (siap pilih)
+
+### 11.1 Literasi (L1)
+
+1. CER 1 paragraf (15’)
+2. 5 pertanyaan evaluasi informasi (15’)
+3. Ringkasan akademik 5 kalimat (15’)
+
+### 11.2 Numerasi (N1)
+
+1. “Diketahui–Ditanya–Model–Hitung” (20’)
+2. 10 pertanyaan membaca grafik + 2 inferensi (20’)
+3. Rasio/proporsi/persen (20’)
+
+---
+
+## 12) Paket enrichment (L3/N3)
+
+- Literasi: analisis 2 artikel (bandingkan argumen) + opini berbukti
+- Numerasi: mini proyek data (survey) → grafik → interpretasi → rekomendasi
+
+---
+
+## 13) Monitoring, artefak, dan rapor ringkas
+
+### 13.1 Artefak minimum (untuk peserta L1/N1 per 6 minggu)
+
+- Literasi: 2 CER (Week-3 & Week-6) + rubrik
+- Literasi: 1 set evaluasi informasi (Week-4)
+- Numerasi: 2 lembar pemodelan soal (Week-3 & Week-6)
+- Numerasi: 1 lembar interpretasi grafik (Week-4)
+
+### 13.2 Template monitoring mingguan
+
+- Minggu ke-:
+- Sesi penguatan terlaksana: Lit __ / Num __
+- 10 peserta prioritas (nama + progres 1 kalimat)
+- Masalah utama minggu ini:
+- Rencana minggu depan:
+
+### 13.3 Template rapor ringkas (Week-6 / Week-8)
+
+- Status program: L__ / N__
+- Ringkasan progres (2–3 kalimat)
+- Bukti utama (tautan/artefak)
+- Rekomendasi 2 minggu ke depan
+
+---
+
+## 14) KPI minimum SMA (monitoring sekolah)
+
+- Cakupan diagnostik: % peserta sudah tes Week-1
+- Cakupan penguatan: % peserta L1/N1 ikut ≥ 75% sesi
+- Dampak Week-6/8: % peserta naik kategori
+- Kemandirian: % peserta prioritas yang tepat waktu mengumpulkan tugas
+
+---
+
+## 15) Risk register (risiko umum + mitigasi)
+
+1. Risiko: Stigma “kelas bawah”
+    - Mitigasi: framing “kelas penguatan”, privasi data, target jangka pendek
+2. Risiko: Jadwal bentrok mapel/peminatan
+    - Mitigasi: slot tetap 2×/minggu, koordinasi wali kelas
+3. Risiko: Instrumen terlalu sulit/terlalu mudah
+    - Mitigasi: uji coba kecil + kalibrasi rubrik 30 menit
+
+---
+
+## 16) Safeguarding & etika (wajib)
+
+- Kategori bersifat dinamis; evaluasi minimal tiap 6–8 minggu.
+- Jangan publikasikan kategori di kelas.
+- Fokus pada strategi dukungan dan bukti progres.
+
+---
+
+## 17) PDCA siklus 8 minggu (template)
+
+### PLAN (Week-0 s.d. Week-1)
+
+- Tujuan 8 minggu (Lit/Num/Kemandirian)
+- Data awal (diagnostik + observasi)
+- Keputusan program + jadwal + PIC
+
+### DO (Week-2 s.d. Week-7)
+
+- Eksekusi sesi + monitoring mingguan
+
+### CHECK (Week-6 & Week-8)
+
+- Tes ulang ringkas + cek KPI
+
+### ACT (setelah Week-8)
+
+- Keputusan naik/lanjut/enrichment + perbaikan proses
+
+---
+
+## 18) Template rapat leveling (30 menit)
+
+1. Validasi data diagnostik (5’)
+2. Tetapkan kategori L/N (10’)
+3. Tetapkan peserta prioritas + jadwal program (10’)
+4. Tetapkan review Week-6 & Week-8 + artefak (5’)
+
+Output wajib: rekap leveling final + daftar peserta prioritas + PIC.
+
+---
+
+## 19) Kit pelatihan guru (60–90 menit)
+
+- Prinsip leveling aman (10’)
+- Simulasi penilaian 2 contoh (15’)
+- Microteaching literasi (20’)
+- Microteaching numerasi (15’)
+- Kesepakatan artefak + monitoring (10’)
+- Q&A + pembagian peran (5’)
+
+---
+
+## 20) Lampiran instrumen (skeleton) per tingkat — Kelas 10/11/12
+
+### Literasi
+
+- Kelas 10: teks 800–900 kata + fokus klaim–bukti
+- Kelas 11: teks 900–1.000 kata + evaluasi argumen
+- Kelas 12: teks 1.000 kata + evaluasi keandalan + argumen tandingan
+
+### Numerasi
+
+- Kelas 10: pemodelan 1 langkah + data
+- Kelas 11: pemodelan 1–2 langkah + data inferensi
+- Kelas 12: pemodelan 2 langkah + interpretasi grafik gabungan
+
+---
+
+## 21) Blueprint sistem Notion (opsional) — versi SMA
+
+- Peserta SMA (kelas, kategori L/N, tanggal review)
+- Asesmen (diagnostik, formatif, sumatif)
+- Hasil asesmen (per peserta)
+- Modul/program penguatan (unit)
+
+---
+
+## 22) Paket komunikasi orang tua (3 versi pesan)
+
+### 22.1 Peserta prioritas (L1/N1)
+
+- Ringkas: (nama) mengikuti program penguatan 6 minggu (2×/minggu) untuk meningkatkan kesiapan belajar. Review Week-6 & Week-8.
+
+### 22.2 Peserta reguler (L2/N2)
+
+- Ringkas: (nama) berada di jalur reguler; fokus konsistensi tugas dan kebiasaan belajar.
+
+### 22.3 Peserta enrichment (L3/N3)
+
+- Ringkas: (nama) mendapat tantangan tambahan (proyek mini/soal bertingkat).
+
+---
+
+## 23) Variasi implementasi SMA (pilih skenario)
+
+### 23.1 Skenario A — Transisi Kelas 10 (paling disarankan)
+
+- Tujuan: menyetarakan kesiapan literasi/numerasi akademik dari SMP → SMA
+- Durasi: 6–8 minggu di semester ganjil
+- Fokus: literasi akademik + numerasi terapan + kemandirian belajar
+
+### 23.2 Skenario B — Penguatan mapel prioritas (BI/MTK/ENG)
+
+- Tujuan: dukung capaian mapel dan tugas akademik
+- Durasi: 6 minggu per siklus; dapat diulang tiap semester
+
+### 23.3 Skenario C — Kesiapan ujian (Kelas 11–12)
+
+- Tujuan: penguatan kemampuan inti + strategi mengerjakan soal
+- Catatan: tetap pakai prinsip safeguarding (tidak memberi label permanen)
+
+---
+
+## 24) Jalur peminatan (MIPA/IPS/Bahasa) — opsi pemetaan tambahan
+
+Gunakan hanya jika sekolah membutuhkan diferensiasi lebih spesifik.
+
+### 24.1 Contoh pemetaan
+
+- Literasi akademik: sama untuk semua peminatan (L1–L3)
+- Numerasi:
+    - MIPA: numerasi + pemodelan lebih kuat (N1–N3)
+    - IPS: numerasi terapan data/grafik & persen (N1–N3)
+    - Bahasa: numerasi minimum fungsional (N1–N3) + fokus data sederhana
+
+---
+
+## 25) SOP pelaksanaan (H-7 s.d. Week-8) — versi rinci
+
+### Tahap A — Persiapan (H-7 s.d. H-1)
+
+- Finalisasi instrumen + rubrik + ambang batas
+- Susun jadwal pelaksanaan (2 sesi) dan pengawas
+- Brief guru & wali kelas (10–15 menit)
+
+### Tahap B — Diagnostik (Week-1)
+
+- Sesi 1: literasi (35–45’)
+- Sesi 2: numerasi (35–45’)
+- Self-check kebiasaan belajar (10’) + observasi tugas minggu pertama
+
+### Tahap C — Rapat leveling (akhir Week-1 / awal Week-2)
+
+- Tetapkan kategori L/N + daftar peserta prioritas
+- Tetapkan jadwal program 6 minggu + PIC
+- Tetapkan artefak minimum + mekanisme monitoring
+
+### Tahap D — Eksekusi program (Week-2 s.d. Week-7)
+
+- Jalankan penguatan 2×/minggu + monitoring mingguan
+- Lakukan intervensi kemandirian (2 minggu) untuk yang perlu
+
+### Tahap E — Review & tindak lanjut (Week-6 & Week-8)
+
+- Tes ulang ringkas + rapor ringkas
+- Keputusan naik/lanjut/enrichment + komunikasi orang tua
+
+---
+
+## 26) Dashboard manajemen sekolah (aturan keputusan)
+
+Gunakan KPI (Bagian 14) dalam rapat mingguan 15 menit.
+
+### Indikator wajib dipantau
+
+- % peserta belum ikut diagnostik (target: 100% Week-1)
+- % kehadiran program penguatan (target: ≥ 75%)
+- % peserta prioritas naik kategori pada Week-6 (target awal: ≥ 40%)
+
+### Aturan keputusan cepat
+
+- Jika kehadiran < 75%:
+    - Kunci jadwal; pastikan ruang & guru tetap; buat presensi sederhana
+- Jika dampak Week-6 < 40%:
+    - Audit kualitas sesi (fidelity) + sesuaikan tingkat kesulitan materi
+- Jika masalah utama kemandirian:
+    - Terapkan kontrak belajar + checklist tugas + komunikasi wali kelas
+
+---
+
+## 27) Blueprint Notion (opsional) — view yang disarankan
+
+Jika sekolah memakai Notion, buat 4 database seperti Bagian 21.
+
+### View minimal yang disarankan
+
+- Peserta SMA — “Prioritas (L1/N1)”
+- Peserta SMA — “Review Week-6 (jatuh tempo)”
+- Hasil asesmen — “Perbandingan Pre vs Post”
+- Modul/program — “Sesi minggu ini”
+
+### Kolom/field tambahan (opsional)
+
+- Peminatan (MIPA/IPS/Bahasa)
+- PIC (guru pendamping)
+- Kehadiran penguatan (angka)
+- Status tindak lanjut (Lanjut / Selesai / Enrichment)
+
+---
+
+## 28) Template rapat mingguan monitoring (15 menit)
+
+1. (5’) Cek KPI: cakupan & kehadiran
+2. (5’) Bahas 5 peserta prioritas paling stagnan (apa hambatan?)
+3. (5’) Putuskan aksi minggu ini (jadwal/materi/komunikasi)
+
+Output: 3 aksi singkat + PIC + tenggat.
+
+---
+
+## 29) Paket komunikasi wali kelas — versi super singkat
+
+### Prioritas (L1/N1)
+
+- “(Nama) ikut penguatan 2×/minggu selama 6 minggu. Review Week-6 & Week-8. Mohon dukung rutinitas 20–25 menit/hari.”
+
+### Reguler
+
+- “(Nama) di jalur reguler. Fokus konsistensi tugas dan refleksi belajar.”
+
+### Enrichment
+
+- “(Nama) mendapat tantangan tambahan (proyek/soal bertingkat) untuk memperdalam.”
+
+---
+
+## 30) Bank remedial/penguatan (siap pakai) — SMA
+
+Gunakan untuk peserta L1/N1, dipilih sesuai kebutuhan (15–25 menit).
+
+### 30.1 Literasi akademik (L1)
+
+1. Identifikasi klaim–bukti (15’)
+    - Beri teks 2 paragraf → tandai klaim utama + 2 bukti
+2. Parafrase (15’)
+    - Ubah 5 kalimat akademik menjadi kalimat sendiri (tanpa mengubah makna)
+3. Ringkasan 5 kalimat (20’)
+    - Template: topik → 3 poin inti → simpulan
+4. Evaluasi keandalan (20’)
+    - Cek: sumber, data, bias, dan apakah bukti mendukung klaim
+
+### 30.2 Numerasi terapan (N1)
+
+1. Pemodelan 1 langkah (20’)
+    - Template: diketahui–ditanya–model–hitung–cek
+2. Pemodelan 2 langkah (25’)
+    - Pecah masalah → langkah 1 → langkah 2 → interpretasi
+3. Data & grafik (20’)
+    - 8 pertanyaan literal + 2 pertanyaan inferensi sederhana
+4. Rasio/persen (20’)
+    - 10 soal konteks (diskon, pertumbuhan, komposisi)
+
+---
+
+## 31) Bank enrichment (siap pakai) — SMA
+
+Untuk peserta L3/N3, 30–60 menit.
+
+### 31.1 Literasi
+
+- Perbandingan argumen (45’): 2 artikel topik sama → simpulkan perbedaan klaim & bukti
+- Esai mini (60’): 250–300 kata dengan 2 bukti (data/kutipan)
+
+### 31.2 Numerasi
+
+- Mini proyek data (60’): rancang 3 pertanyaan survey → kumpulkan 20 respons → buat grafik → interpretasi
+- Studi kasus (45’): pilih 1 grafik publik (mis. inflasi/cuaca) → 5 kesimpulan + 2 pertanyaan lanjutan
+
+---
+
+## 32) Intervensi kemandirian belajar (2 minggu) — template coaching
+
+### 32.1 Kontrak belajar 1 minggu
+
+- Target perilaku: (contoh) tugas selesai H-1, 25 menit belajar mandiri/hari
+- Indikator: (contoh) 5/5 hari checklist terisi
+- Konsekuensi/dukungan: (contoh) pendampingan 10 menit setelah sekolah 2×/minggu
+
+### 32.2 Log refleksi harian (2 menit)
+
+- Hari ini saya belajar:
+- Hambatan utama:
+- Besok saya akan:
+
+---
+
+## 33) Integritas akademik & privasi data (tambahan safeguarding)
+
+- Diagnostik bukan “ujian ranking”; hindari publikasi skor per peserta.
+- Simpan rekap leveling di ruang terbatas (guru terkait saja).
+- Gunakan bahasa netral: “butuh penguatan” / “siap tantangan tambahan”.
+- Pastikan peserta tidak dipermalukan saat ditarik ke sesi penguatan.
+
+---
+
+## 34) Template laporan ringkas untuk kepala sekolah (1 halaman)
+
+### Ringkasan pelaksanaan
+
+- Cakupan diagnostik: __% (target 100%)
+- Peserta prioritas (L1/N1): __ orang (__%)
+- Kehadiran rata-rata penguatan: __%
+
+### Dampak (Week-6/Week-8)
+
+- Naik kategori literasi: __% dari peserta prioritas
+- Naik kategori numerasi: __% dari peserta prioritas
+
+### 3 keputusan untuk siklus berikutnya
+
+1. 
+
+---
+
+1. 
+
+---
+
+1. 
+
+---
+
+---
+
+## 35) Pembagian peran (RACI) — contoh sederhana
+
+### Peran
+
+- Kepala sekolah: sponsor kebijakan & alokasi waktu
+- Wakasek kurikulum/TPMPS: pengendali mutu (rubrik, kalibrasi)
+- Wali kelas: koordinasi peserta & komunikasi orang tua
+- Guru mapel inti: pelaksana diagnostik + penguatan
+- BK: dukungan kemandirian belajar & kesejahteraan peserta
+
+### RACI ringkas (contoh)
+
+- Desain instrumen + rubrik: R (kurikulum), A (wakasek), C (guru mapel), I (kepsek)
+- Pelaksanaan diagnostik: R (guru mapel), A (wakasek), C (wali kelas), I (kepsek)
+- Keputusan kategori L/N: R (tim guru), A (wakasek), C (BK), I (kepsek)
+- Eksekusi penguatan 6 minggu: R (guru pendamping), A (wakasek), C (wali kelas/BK), I (kepsek)
+- Review Week-6/8 + laporan: R (kurikulum), A (wakasek), C (guru), I (kepsek)
+
+---
+
+## 36) Kalender implementasi (contoh) — 8 minggu
+
+- Minggu 0 (H-7 s.d. H-1): finalisasi instrumen, jadwal, briefing
+- Minggu 1: diagnostik + observasi + rekap
+- Minggu 2–5: penguatan berjalan + monitoring mingguan
+- Minggu 6: tes ulang ringkas + keputusan sementara
+- Minggu 7: penguatan lanjutan (untuk yang masih perlu) + enrichment terarah
+- Minggu 8: tes ulang final + rapor ringkas + laporan 1 halaman
+
+---
+
+## 37) Rubrik ringkas (siap pakai) — literasi & numerasi
+
+### 37.1 Rubrik CER (Claim–Evidence–Reasoning) (skor 0–4)
+
+- 4: klaim jelas; 2 bukti relevan; penalaran kuat mengaitkan bukti → klaim
+- 3: klaim jelas; 1–2 bukti cukup; penalaran ada namun belum kuat
+- 2: klaim ada; bukti kurang relevan/kurang lengkap; penalaran lemah
+- 1: klaim tidak jelas; bukti minim; penalaran tidak nyambung
+- 0: tidak menjawab
+
+### 37.2 Rubrik pemodelan soal (skor 0–4)
+
+- 4: menentukan variabel/model tepat; perhitungan benar; jawaban diinterpretasi
+- 3: model tepat; ada kesalahan kecil hitung/interpretasi
+- 2: model kurang tepat atau langkah tidak lengkap
+- 1: mencoba tetapi tidak membentuk model
+- 0: tidak menjawab
+
+---
+
+## 38) Paket soal tes ulang ringkas (Week-6/8) — template
+
+### 38.1 Literasi (20 menit)
+
+- 1 teks 450–600 kata
+- 8 soal: 2 literal, 4 inferensi, 1 klaim–bukti, 1 evaluasi informasi
+- 1 tugas: ringkasan 4 kalimat atau CER 4–5 kalimat
+
+### 38.2 Numerasi (20 menit)
+
+- 10 soal: 4 pemodelan (campuran 1–2 langkah), 4 data/grafik, 2 rasio/persen
+
+---
+
+## 39) Checklist kualitas (quality gate) — sebelum program dimulai
+
+- Instrumen diuji coba kecil (min. 10 peserta) atau ditelaah bersama guru
+- Ambang batas L/N disepakati + ada contoh kasus borderline
+- Jadwal penguatan terkunci (ruang, waktu, guru)
+- Template rekap leveling siap (Bagian 7)
+- Safeguarding disosialisasikan (Bagian 16 + 33)
+
+---
+
+## 40) Paket konten pembelajaran SMA (siap pakai) — 8 minggu (4 sesi/minggu)
+
+Tujuan: ini **konten sesi penguatan** untuk peserta L1/N1 (literasi akademik & numerasi terapan) + opsi enrichment.
+
+### Format praktis
+
+- Frekuensi: 4×/minggu (2 sesi Literasi + 2 sesi Numerasi)
+- Durasi: 45 menit/sesi
+- Kelompok: 10–18 siswa (atau rotasi)
+
+### Struktur sesi Literasi (45’)
+
+1) (5’) tujuan baca + kosakata kunci
+
+2) (15’) membaca (beri tugas: garis bawahi klaim/ide pokok)
+
+3) (20’) latihan soal + CER/ringkasan
+
+4) (5’) exit ticket
+
+### Struktur sesi Numerasi (45’)
+
+1) (5’) pemanasan hitung cepat/konsep
+
+2) (15’) modeling contoh (diketahui–ditanya–variabel/model)
+
+3) (20’) latihan bertahap (1 langkah → 2 langkah)
+
+4) (5’) refleksi kesalahan umum
+
+---
+
+## 41) Paket mingguan siap-copy (Week-1 s.d. Week-8) — SMA
+
+Catatan: gunakan materi contoh (Bagian 44–47) agar guru tidak merancang dari nol.
+
+### 41.1 Week-1 — Fondasi (klaim–bukti + modeling 1 langkah)
+
+Sesi 1 (Lit): tandai klaim & 2 bukti
+
+- Materi: Teks A (Bagian 44.1)
+- Output: tabel klaim–bukti
+
+Sesi 2 (Num): modeling 1 langkah (persen/rasio sederhana)
+
+- Materi: Paket Num A (Bagian 45.1)
+- Output: diketahui–ditanya–model–jawab
+
+Sesi 3 (Lit): ide pokok + ringkasan 4 kalimat
+
+- Materi: Teks A
+
+Sesi 4 (Num): data dasar (tabel) + 1 inferensi
+
+- Materi: Paket Num B (Bagian 45.2)
+
+### 41.2 Week-2 — Inferensi + data/grafik
+
+Sesi 1 (Lit): inferensi + alasan (5 soal)
+
+- Materi: Teks A
+
+Sesi 2 (Num): membaca grafik batang + pertanyaan literal
+
+- Materi: Paket Num B
+
+Sesi 3 (Lit): CER 1 paragraf (skor pakai rubrik Bagian 37.1)
+
+- Materi: Teks A
+
+Sesi 4 (Num): modeling 1 langkah (konteks biaya/target)
+
+- Materi: Paket Num A
+
+### 41.3 Week-3 — Evaluasi informasi + modeling 2 langkah
+
+Sesi 1 (Lit): cek keandalan (sumber, data, bias)
+
+- Materi: Teks B (Bagian 44.2)
+
+Sesi 2 (Num): modeling 2 langkah (pecah masalah)
+
+- Materi: Paket Num C (Bagian 45.3)
+
+Sesi 3 (Lit): ringkasan akademik 5 kalimat
+
+- Materi: Teks B
+
+Sesi 4 (Num): data (rata-rata/median) + interpretasi
+
+- Materi: Paket Num B
+
+### 41.4 Week-4 — Counter-argument (ringan) + persen/rasio terapan
+
+Sesi 1 (Lit): argumen tandingan (tulis 2 kalimat)
+
+- Materi: Teks C (Bagian 44.3)
+
+Sesi 2 (Num): persen/rasio (diskon, kenaikan, komposisi)
+
+- Materi: Paket Num A + tambahan 3 soal
+
+Sesi 3 (Lit): CER (klaim + 2 bukti + reasoning)
+
+- Materi: Teks C
+
+Sesi 4 (Num): latihan campuran (10 soal)
+
+### 41.5 Week-5 — Tryout mini + klinik
+
+Sesi 1 (Lit): tryout mini literasi (Bagian 46.1)
+
+Sesi 2 (Num): tryout mini numerasi (Bagian 46.2)
+
+Sesi 3 (Lit): klinik ringkasan/CER (revisi 1 karya)
+
+Sesi 4 (Num): klinik modeling (perbaiki 3 salah umum)
+
+### 41.6 Week-6 — Tes ulang ringkas (CHECK)
+
+Sesi 1 (Lit): tes ulang ringkas (Bagian 38.1)
+
+Sesi 2 (Num): tes ulang ringkas (Bagian 38.2)
+
+Sesi 3 (Lit): remedial 3 tipe soal tersulit
+
+Sesi 4 (Num): remedial 3 tipe soal tersulit
+
+### 41.7 Week-7 — Penguatan lanjutan + enrichment terarah
+
+Sesi 1 (Lit): evaluasi argumen (pilih 1 teks, 6 soal)
+
+Sesi 2 (Num): data/grafik inferensi (6 soal)
+
+Sesi 3 (Lit): enrichment (esai mini 250 kata) untuk L3 (opsional)
+
+Sesi 4 (Num): enrichment (mini proyek data) untuk N3 (opsional)
+
+### 41.8 Week-8 — Tes ulang final + portofolio
+
+Sesi 1 (Lit): tes ulang final + portofolio CER terbaik
+
+Sesi 2 (Num): tes ulang final + portofolio solusi terbaik
+
+Sesi 3 (Lit): refleksi belajar (5–7 baris)
+
+Sesi 4 (Num): refleksi kesalahan yang berhasil dihindari
+
+---
+
+## 42) Lembar rekap nilai (siap pakai) — Diagnostik, Week-6, Week-8 (SMA)
+
+| Nama | Kelas | Lit Diagnostik | Num Diagnostik | Kategori (L/N) | Lit Week-6 | Num Week-6 | Lit Week-8 | Num Week-8 | Keputusan |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (contoh) Dimas | 10 | 62% | 70% | L1/N2 | 74% | 76% | 80% | 82% | Naik |
+
+---
+
+## 43) Lembar kerja siap cetak — format portofolio (SMA)
+
+### 43.1 Portofolio Literasi (CER)
+
+Nama: 
+
+Kelas: 
+
+Tanggal: 
+
+Judul teks: __
+
+Klaim penulis (1 kalimat):
+
+Bukti 1 (kutip/para-frase):
+
+Bukti 2 (kutip/para-frase):
+
+Reasoning (jelaskan hubungan bukti → klaim) (3–5 kalimat):
+
+Refleksi singkat (3–5 baris):
+
+### 43.2 Portofolio Numerasi (pemodelan)
+
+Nama: 
+
+Kelas: 
+
+Tanggal: 
+
+Soal:
+
+Diketahui:
+
+Ditanya:
+
+Variabel/Model:
+
+Langkah:
+
+Jawaban + interpretasi:
+
+Refleksi kesalahan yang dihindari:
+
+---
+
+## 44) Bank teks siap pakai (ringkas) — Literasi akademik SMA
+
+Catatan: teks dibuat ringkas agar praktis untuk 45 menit. Guru boleh memperpanjang jika perlu.
+
+### 44.1 Teks A (Kelas 10 — eksposisi)
+
+Judul: “Mengapa Disiplin Tidur Mempengaruhi Prestasi”
+
+Teks:
+
+Banyak siswa menganggap begadang adalah cara mengejar tugas. Padahal, kurang tidur dapat menurunkan konsentrasi, memperlambat pemrosesan informasi, dan membuat seseorang lebih mudah terdistraksi. Akibatnya, waktu belajar yang panjang tidak selalu menghasilkan pemahaman yang baik.
+
+Beberapa penelitian menunjukkan bahwa tidur yang cukup membantu otak memindahkan informasi dari memori jangka pendek ke memori jangka panjang. Selain itu, tidur mendukung kestabilan emosi sehingga siswa lebih siap menghadapi ujian. Karena itu, sekolah perlu mengedukasi siswa tentang kebiasaan tidur yang sehat, bukan hanya menambah beban tugas.
+
+Namun, disiplin tidur bukan berarti siswa tidak boleh belajar malam hari. Yang penting adalah perencanaan: membagi tugas sejak awal minggu, menghindari menunda, dan menetapkan jam tidur minimal. Dengan strategi ini, siswa tetap produktif tanpa mengorbankan kesehatan.
+
+Soal (10): 2 literal, 5 inferensi, 2 klaim–bukti, 1 evaluasi.
+
+### 44.2 Teks B (Kelas 11 — evaluasi informasi)
+
+Judul: “Benarkah Multitasking Meningkatkan Produktivitas?”
+
+Teks:
+
+Di era digital, banyak orang melakukan beberapa hal sekaligus: belajar sambil membuka media sosial, mendengarkan musik, dan membalas pesan. Sebagian orang menganggap ini membuat pekerjaan lebih cepat selesai. Namun, klaim ini perlu diuji.
+
+Multitasking sering kali berarti berpindah fokus dengan cepat. Perpindahan fokus memiliki biaya: otak membutuhkan waktu untuk kembali memahami konteks tugas utama. Karena itu, yang terlihat “sibuk” belum tentu efektif. Beberapa studi menyatakan bahwa fokus tunggal (single-tasking) lebih konsisten menghasilkan kualitas kerja yang baik.
+
+Meski begitu, ada aktivitas yang bisa digabung tanpa mengganggu, misalnya mendengarkan musik instrumental saat mengerjakan tugas mekanis. Kesimpulannya, efektivitas multitasking bergantung pada jenis tugas dan seberapa besar distraksi yang muncul.
+
+Soal (10): 2 literal, 5 inferensi, 2 evaluasi keandalan, 1 simpulan.
+
+### 44.3 Teks C (Kelas 12 — argumentatif + counter-argument)
+
+Judul: “Perlukah Waktu Belajar Mandiri di Sekolah?”
+
+Teks:
+
+Sebagian sekolah mempertimbangkan menambahkan waktu belajar mandiri di akhir hari. Pendukung kebijakan ini berargumen bahwa siswa membutuhkan ruang untuk menuntaskan tugas dengan bimbingan ringan, sehingga pekerjaan rumah berkurang. Selain itu, kebiasaan belajar mandiri dapat melatih kemandirian dan manajemen waktu.
+
+Penentang kebijakan khawatir waktu pulang menjadi terlalu sore, terutama bagi siswa yang memiliki kegiatan keluarga atau perjalanan jauh. Ada juga kekhawatiran bahwa waktu tambahan di sekolah tidak otomatis membuat siswa fokus, jika lingkungan tidak mendukung.
+
+Solusi moderat adalah menyediakan waktu belajar mandiri 2–3 kali seminggu, dengan aturan sederhana dan target kecil. Dengan demikian, sekolah membantu siswa membangun kebiasaan belajar tanpa menambah beban berlebihan.
+
+Soal (10): termasuk 1 tugas counter-argument.
+
+---
+
+## 45) Bank numerasi siap pakai — SMA (3 paket)
+
+### 45.1 Paket Num A (persen/rasio — 10 soal)
+
+1. Harga Rp250.000 diskon 20%. Harga akhir?
+2. Nilai naik dari 68 ke 85. Persentase kenaikan?
+3. Perbandingan A:B = 2:5. Jika total 84, nilai A?
+4. Campuran: sirup:air = 1:7. Jika air 1.400 ml, sirup?
+5. Target tabungan Rp600.000 dalam 12 minggu. Tabung per minggu?
+6. Biaya listrik turun dari 320.000 ke 260.000. Persen penurunan?
+7. Skala 1:50.000. Jarak peta 3,5 cm. Jarak sebenarnya (km)?
+8. 35% dari 240 adalah …
+9. Komposisi siswa laki-laki:perempuan = 3:4. Total 280. Perempuan?
+10. Jika 15% dari x = 90, x=?
+
+### 45.2 Paket Num B (data — tabel + 8 pertanyaan)
+
+Data (nilai tryout): 55, 60, 60, 65, 70, 72, 75, 78, 80, 90
+
+1. Rata-rata?
+2. Median?
+3. Modus?
+4. Rentang?
+5. Berapa siswa nilai ≥ 70?
+6. Jika 1 nilai 55 diperbaiki jadi 65, rata-rata baru?
+7. Apa kesimpulan sederhana tentang sebaran nilai?
+8. Beri 1 saran tindakan berdasarkan data.
+
+### 45.3 Paket Num C (pemodelan 2 langkah — 6 soal)
+
+1. Kelas mengumpulkan 96 buku. 1/3 disumbangkan. Sisanya dibagi rata ke 8 rak. Berapa buku per rak?
+2. Harga 1 paket data Rp40.000. Sekolah membeli 15 paket. Dapat diskon 10%. Total bayar?
+3. Sebuah panitia menjual 120 tiket. Harga tiket Rp25.000. Biaya sewa tempat Rp600.000. Keuntungan?
+4. Perjalanan 180 km. 2/5 jarak ditempuh pagi, sisanya sore. Jarak sore?
+5. Pengeluaran kantin: Senin 250.000, Selasa 300.000, Rabu 280.000. Rata-rata? Lalu bandingkan dengan target 290.000 (lebih/kurang berapa)?
+6. Sebuah kelas berisi 36 siswa. 25% ikut lomba. Sisa dibagi jadi 3 kelompok belajar. Isi tiap kelompok?
+
+---
+
+## 46) Tryout mini (siap pakai) — Literasi 12 soal + Numerasi 15 soal (SMA)
+
+### 46.1 Tryout Literasi (12 soal) — gunakan Teks B (Bagian 44.2)
+
+1–2 Literal
+
+3–8 Inferensi
+
+9–10 Evaluasi informasi
+
+11 Kosakata konteks
+
+12 Ringkasan 5 kalimat
+
+### 46.2 Tryout Numerasi (15 soal)
+
+- 6 soal persen/rasio
+- 5 soal pemodelan (campuran 1–2 langkah)
+- 4 soal data
+
+---
+
+## 47) Kunci jawaban ringkas (guru) — Numerasi Paket 45.1–45.3
+
+### Kunci Paket Num A
+
+1) 200.000
+
+3) A=24
+
+4) 200 ml
+
+5) 50.000
+
+7) 1,75 km
+
+8) 84
+
+9) 160
+
+10) 600
+
+Catatan: nomor 2 dan 6 bergantung pembulatan (%), gunakan 2 angka desimal jika perlu.
+
+### Kunci Paket Num B
+
+1) 70,5
+
+2) 71
+
+3) 60
+
+4) 35
+
+5) 6 siswa
+
+### Kunci Paket Num C
+
+1) 8
+
+2) 540.000
+
+3) 2.400.000
+
+4) 108 km
+
+6) 9
+
+---
+
+## 48) Lembar kerja siap cetak — Literasi SMA (3 paket)
+
+Catatan: format dibuat “fotokopi-ready”. Guru dapat menambahkan (Nama/Kelas/Tanggal).
+
+### 48.1 Paket Literasi A (Kelas 10) — Klaim–Bukti + Ringkasan
+
+Nama: 
+
+Kelas: 
+
+Tanggal: 
+
+Gunakan Teks A (Bagian 44.1).
+
+Tugas 1 — Klaim & bukti
+
+1. Tulis klaim utama penulis (1 kalimat):
+2. Bukti 1 (kutip/para-frase 1 kalimat):
+3. Bukti 2 (kutip/para-frase 1 kalimat):
+4. Jelaskan hubungan bukti → klaim (2–3 kalimat):
+
+Tugas 2 — Ringkasan
+
+Tulis ringkasan 4–5 kalimat:
+
+### 48.2 Paket Literasi B (Kelas 11) — Evaluasi informasi (keandalan)
+
+Nama: 
+
+Kelas: 
+
+Tanggal: 
+
+Gunakan Teks B (Bagian 44.2).
+
+Pertanyaan (jawab singkat, jelas):
+
+1. Apa klaim utama bacaan?
+2. Sebutkan 2 alasan yang mendukung klaim.
+3. Menurut bacaan, apa “biaya” dari berpindah fokus?
+4. Bagian mana yang menunjukkan bacaan bersikap seimbang (tidak ekstrem)?
+5. Evaluasi keandalan: apakah bacaan menyebut “studi/penelitian” secara jelas? Jelaskan (2 kalimat).
+6. Buat simpulan (2 kalimat).
+
+### 48.3 Paket Literasi C (Kelas 12) — Counter-argument + CER
+
+Nama: 
+
+Kelas: 
+
+Tanggal: 
+
+Gunakan Teks C (Bagian 44.3).
+
+Tugas 1 — Counter-argument
+
+Tuliskan 1 argumen tandingan yang kuat (2–3 kalimat) terhadap ide “waktu belajar mandiri di sekolah”.
+
+Tugas 2 — CER singkat (skor pakai rubrik Bagian 37.1)
+
+- Claim (1 kalimat):
+- Evidence 1 (1 kalimat):
+- Evidence 2 (1 kalimat):
+- Reasoning (3–4 kalimat):
+
+---
+
+## 49) Lembar kerja siap cetak — Numerasi SMA (3 paket)
+
+### 49.1 Paket Numerasi A (persen/rasio) — 10 soal
+
+Nama: 
+
+Kelas: 
+
+Tanggal: 
+
+Kerjakan soal berikut (tulis langkah singkat):
+
+1. Harga Rp250.000 diskon 20%.
+2. Nilai naik dari 68 ke 85. Persentase kenaikan.
+3. A:B = 2:5, total 84.
+4. Sirup:air = 1:7, air 1.400 ml.
+5. Target tabungan Rp600.000 dalam 12 minggu.
+6. Biaya turun dari 320.000 ke 260.000. Persen penurunan.
+7. Skala 1:50.000, jarak peta 3,5 cm.
+8. 35% dari 240.
+9. Laki-laki:perempuan = 3:4, total 280.
+10. 15% dari x = 90.
+
+### 49.2 Paket Numerasi B (data) — 8 pertanyaan
+
+Nama: 
+
+Kelas: 
+
+Tanggal: 
+
+Data nilai tryout: 55, 60, 60, 65, 70, 72, 75, 78, 80, 90
+
+1. Rata-rata
+2. Median
+3. Modus
+4. Rentang
+5. Banyak siswa nilai ≥ 70
+6. Jika 55 menjadi 65, rata-rata baru
+7. Kesimpulan sederhana tentang sebaran nilai (2 kalimat)
+8. 1 saran tindakan berdasarkan data (1–2 kalimat)
+
+### 49.3 Paket Numerasi C (pemodelan 2 langkah) — 6 soal
+
+Nama: 
+
+Kelas: 
+
+Tanggal: 
+
+1. 96 buku, 1/3 disumbangkan, sisanya dibagi 8 rak.
+2. 15 paket data @40.000, diskon 10%.
+3. Jual 120 tiket @25.000, biaya sewa 600.000.
+4. Perjalanan 180 km, 2/5 pagi, sisanya sore.
+5. Kantin: 250.000, 300.000, 280.000. Rata-rata + bandingkan target 290.000.
+6. 36 siswa, 25% ikut lomba, sisa dibagi 3 kelompok.
+
+---
+
+## 50) Kunci jawaban lengkap (guru) — Paket cetak (Bagian 48–49)
+
+### 50.1 Kunci Literasi (panduan)
+
+Catatan: literasi tidak selalu 1 jawaban. Gunakan rubrik CER (Bagian 37.1) + kualitas bukti.
+
+- Paket A: klaim utama tentang dampak kurang tidur; bukti bisa dari bagian konsentrasi/memori/emosi.
+- Paket B: fokus pada “biaya berpindah fokus”; bacaan seimbang karena mengakui beberapa tugas bisa digabung.
+- Paket C: counter-argument yang valid mis. waktu pulang terlalu sore atau akses kegiatan; CER dinilai rubrik.
+
+### 50.2 Kunci Numerasi
+
+Paket Numerasi A
+
+1) 200.000
+
+2) (85-68)/68×100% = 25% (≈ 25,00%)
+
+3) 24
+
+4) 200 ml
+
+5) 50.000
+
+6) (320.000-260.000)/320.000×100% = 18,75%
+
+7) 3,5×50.000=175.000 cm=1.750 m=1,75 km
+
+8) 84
+
+9) perempuan = 4/7×280 = 160
+
+10) 600
+
+Paket Numerasi B
+
+Rata-rata = 70,5
+
+Median = 71
+
+Modus = 60
+
+Rentang = 35
+
+Nilai ≥70 = 6 siswa
+
+Jika 55→65, jumlah bertambah 10 → rata-rata baru = 71,5
+
+Paket Numerasi C
+
+1) 96×2/3=64; 64/8=8
+
+2) 15×40.000=600.000; diskon 10% → 540.000
+
+3) 120×25.000=3.000.000; keuntungan = 2.400.000
+
+4) sore = 3/5×180 = 108 km
+
+5) rata-rata = (250+300+280)/3 = 276,67 (ribu); kurang 13,33 (ribu) dari target 290.000
+
+6) 25%×36=9 ikut; sisa 27; 27/3=9
+
+---
+
+## 51) Bank soal “perbaiki jawaban” (error analysis) — Numerasi SMA
+
+Instruksi: perbaiki solusi dan tulis 1 kalimat penyebab salah.
+
+1. Diskon 20% dari 250.000. Jawaban siswa: 250.000 - 20.000 = 230.000.
+2. Skala 1:50.000, peta 3,5 cm. Jawaban siswa: 3,5×50.000 = 175.000 km.
+3. 15% dari x = 90. Jawaban siswa: x = 90×15 = 1.350.
+
+---
+
+## 52) Checklist observasi kemandirian belajar (SMA) — 1 halaman
+
+Skor 1–4.
+
+1. Membawa rencana belajar/mencatat tugas
+2. Mulai mengerjakan tanpa menunda
+3. Menyelesaikan tugas sesuai target
+4. Menggunakan strategi (ringkas/CER, diketahui–ditanya–model)
+5. Bertanya saat buntu
+6. Refleksi singkat setelah sesi
+
+Ringkasan guru (2 kalimat):
+
+- Kekuatan:
+- Fokus perbaikan:

@@ -3,6 +3,15 @@
 ## Overview
 CerdasAI is a multi-agent AI-driven educational platform (Bimbingan Belajar) for Indonesian students from TK/PAUD through SMK. It features 7 coordinating AI agents, 14 subjects, 200+ competency nodes, spaced repetition, and a full Socratic chatbot experience across all jenjang.
 
+## Recent Major Improvements (Session 4)
+- **Homepage — Section Baru "Modul Program Lengkap per Jenjang"**: Ditambahkan section besar berisi kerangka bimbel terstruktur dari 5 file modul yang dilampirkan user, mencakup semua jenjang (TK/PAUD, SD, SMP, SMA, SMK) dengan tampilan 3-kolom per jenjang:
+  - **Header card**: nama jenjang + usia + semua paket program sebagai badge tag
+  - **Kolom 1 — Domain/Pilar Belajar**: 4–5 domain per jenjang dengan deskripsi detail (TK: 5 domain perkembangan; SD: 4 pilar literasi/numerasi/IPA/English; SMP: 4 mapel inti; SMA: 4 mapel peminatan; SMK: 4 area)
+  - **Kolom 2 — Sistem Leveling + Format Pertemuan**: struktur level (L1/L2/L3 · N1/N2/N3 per jenjang), decision rule, durasi, frekuensi, program intervensi
+  - **Kolom 3 — Kerangka Kurikulum + Evaluasi**: peta materi per kelas/periode (misal SD: Kelas 1–2 Fondasi, 3–4 Penguatan, 5–6 Kesiapan Evaluasi) + standar latihan, rubrik, siklus review
+  - **Checklist Implementasi Cepat 7 Hari**: 6 langkah operasional dengan struktur folder standar dan CTA diagnostik
+  - Data source: 5 file modul bimbel dilampirkan user (TK, SD, SMP, SMA, SMK end-to-end implementation frameworks)
+
 ## Recent Major Improvements (Session 3)
 - **Chatbot Engine** — Expanded from 912 → 1500+ lines: 20+ new topic handlers in `getStepsForTopic` (Kinematika GLB/GLBB, Momentum/Impuls, Energi Mekanik, Gelombang, Trigonometri, Logaritma, Turunan, Integral, Barisan Aritmatika/Geometri, Fungsi/Invers, Statistika, Peluang, Stoikiometri, Termokimia, Redoks, Larutan/Kesetimbangan, Fotosintesis, Respirasi Sel, DNA/RNA, Sistem Pencernaan, Sistem Sirkulasi); 16 new rich key-explanation entries with key formula, steps, common mistakes, and practice problem; real PG questions for 20+ topics via `REAL_PG_QUESTIONS` lookup table (replaces generic placeholders)
 - **Dashboard** — Added 4th tab "Learning Path" showing prerequisite chain visualization per mapel (Matematika/Fisika/Kimia/Biologi) with done/active/locked status indicators, progress bars, recommended next topic, and error pattern analysis (top 3 errors per subject with frequency count and solutions); updated Activity tab with session duration, question counts (benar/total), and score delta indicators (▲/▼ pts); expanded ACTIVITY_FEED to 7 sessions; new LEARNING_PATH and ERROR_PATTERNS data constants

@@ -97,6 +97,176 @@ const SUBJECTS = [
   { icon: "🔧", name: "Produktif SMK", jenjang: "SMK", color: "bg-slate-500/10 border-slate-500/20 text-slate-300" },
 ];
 
+const JENJANG_MODULES = [
+  {
+    jenjang: "TK / PAUD",
+    icon: "🧒",
+    usia: "4–6 tahun",
+    color: "from-pink-600/20 to-rose-600/20 border-pink-500/30",
+    badgeColor: "bg-pink-500/20 text-pink-300 border-pink-500/30",
+    accentColor: "text-pink-400",
+    dividerColor: "border-pink-500/20",
+    tagColor: "bg-pink-500/10 text-pink-300 border-pink-500/20",
+    paket: ["TK Reguler — stimulasi mingguan", "TK Dukungan Intensif (A1/B1)", "TK Enrichment — tantangan lebih"],
+    leveling: {
+      label: "Kelompok A (4–5 th) & Kelompok B (5–6 th)",
+      sublevel: "A1/A2/A3 · B1/B2/B3 berdasarkan 5 domain perkembangan",
+      decision: "Rata-rata skor 5 domain: ≥3.2 → Enrichment · 2.4–3.1 → Reguler · <2.4 → Dukungan Intensif",
+    },
+    domains: [
+      { icon: "🗣️", name: "Bahasa & Komunikasi", detail: "Instruksi 1–2 langkah, menjawab pertanyaan, menceritakan gambar" },
+      { icon: "✋", name: "Motorik Halus", detail: "Memegang pensil, menggunting garis, meronce balok kecil" },
+      { icon: "🏃", name: "Motorik Kasar", detail: "Berlari terkontrol, melompat dua kaki, keseimbangan 5–10 detik" },
+      { icon: "🤝", name: "Sosial-Emosional", detail: "Bergiliran, berpisah orang tua, mengelola emosi dasar" },
+      { icon: "🧹", name: "Kemandirian", detail: "Merapikan mainan, cuci tangan, makan lebih mandiri" },
+    ],
+    format: {
+      durasi: "60–90 menit/sesi",
+      frekuensi: "5 hari/minggu",
+      intervensi: "4 minggu untuk A1/B1 — 15 menit/hari (membaca terpandu + kosakata + tanya-jawab)",
+    },
+    rubrik: "Skala 1–4: 4=Mandiri & konsisten · 3=Cukup mandiri · 2=Perlu bantuan · 1=Belum tampak",
+    review: "Review ulang: Minggu ke-4 (tes ulang ringkas) → naik kategori / lanjut intervensi / enrichment",
+    kurikulum: [
+      { pilar: "Kelompok A", items: ["Adaptasi & rutinitas kelas", "Motorik dasar (kasar & halus)", "Bahasa reseptif & ekspresif dasar", "Sosial-emosional: aturan sederhana"] },
+      { pilar: "Kelompok B", items: ["Kemandirian lebih kuat", "Bahasa: cerita pengalaman, kosakata tematik", "Pra-literasi & pra-numerasi via bermain", "Kerja kelompok kecil, empati sederhana"] },
+    ],
+  },
+  {
+    jenjang: "SD",
+    icon: "📚",
+    usia: "Kelas 1–6",
+    color: "from-blue-600/20 to-cyan-600/20 border-blue-500/30",
+    badgeColor: "bg-blue-500/20 text-blue-300 border-blue-500/30",
+    accentColor: "text-blue-400",
+    dividerColor: "border-blue-500/20",
+    tagColor: "bg-blue-500/10 text-blue-300 border-blue-500/20",
+    paket: ["SD Reguler — penguatan mingguan", "SD Remedial — fondasi tertinggal", "SD Intensif PTS/PAS (4–8 minggu)", "SD AKM Mini — literasi & numerasi kontekstual"],
+    leveling: {
+      label: "L1 / L2 / L3 (Literasi) · N1 / N2 / N3 (Numerasi)",
+      sublevel: "L3≥85% · L2: 60–84% · L1<60% | N3≥85% · N2: 60–84% · N1<60%",
+      decision: "L1 atau N1 → wajib intervensi 4 minggu | Sikap belajar ≤2 → tambah intervensi kebiasaan",
+    },
+    domains: [
+      { icon: "📖", name: "Pilar A — Literasi Bahasa Indonesia", detail: "Ide pokok, detail penting, inferensi, kosakata, menulis narasi-deskripsi-prosedur" },
+      { icon: "🔢", name: "Pilar B — Numerasi Matematika", detail: "Bilangan & operasi, pecahan/desimal/persen, pengukuran, geometri, soal cerita bar model" },
+      { icon: "🔬", name: "Pilar C — Sains Dasar (IPA)", detail: "Observasi, klasifikasi, energi & gaya, lingkungan & ekosistem (kelas 5–6)" },
+      { icon: "🌍", name: "Pilar D — English (Opsional)", detail: "Phonics (kelas 1–2) / vocabulary theme (kelas 3–6), simple sentence + reading" },
+    ],
+    format: {
+      durasi: "90 menit/sesi",
+      frekuensi: "1 paket = 8 pertemuan (3 paket/semester = 24 pertemuan)",
+      intervensi: "L1: 15 menit/hari — membaca terpandu + kosakata + 3 soal tanya-jawab",
+    },
+    rubrik: "Latihan: Level 1 mudah (6 soal) · Level 2 sedang (6 soal) · Level 3 tantangan (3 soal) · PR 8–10 soal",
+    review: "Evaluasi tiap 8 sesi: tes ringkas + rapor modul (skor, grafik topik, rekomendasi paket berikutnya)",
+    kurikulum: [
+      { pilar: "Kelas 1–2 — Fondasi", items: ["Fonik, suku kata, kalimat sederhana, cerita bergambar", "Bilangan 0–100, penjumlahan-pengurangan, nilai tempat", "Pengukuran sederhana"] },
+      { pilar: "Kelas 3–4 — Penguatan", items: ["Ide pokok, informasi tersurat, menulis paragraf", "Perkalian-pembagian, pecahan dasar, keliling/luas", "Soal cerita 2 langkah"] },
+      { pilar: "Kelas 5–6 — Kesiapan Evaluasi", items: ["Inferensi, membandingkan 2 teks, ringkasan", "Pecahan-desimal-persen, skala, volume, data & diagram", "IPA: eksperimen sederhana, penalaran sebab-akibat"] },
+    ],
+  },
+  {
+    jenjang: "SMP",
+    icon: "🔬",
+    usia: "Kelas 7–9",
+    color: "from-indigo-600/20 to-violet-600/20 border-indigo-500/30",
+    badgeColor: "bg-indigo-500/20 text-indigo-300 border-indigo-500/30",
+    accentColor: "text-indigo-400",
+    dividerColor: "border-indigo-500/20",
+    tagColor: "bg-indigo-500/10 text-indigo-300 border-indigo-500/20",
+    paket: ["SMP Reguler — penguatan konsep", "SMP Intensif PTS/PAS", "SMP AKM — literasi & numerasi", "SMP Sains & Matematika — target olimpiade (opsional)"],
+    leveling: {
+      label: "L1 / L2 / L3 (Literasi) · N1 / N2 / N3 (Numerasi)",
+      sublevel: "L3≥85% · L2: 60–84% · L1<60% per kompetensi — bukan perubahan kelas administratif",
+      decision: "L1/N1 → program penguatan 6 minggu (2×/minggu, 40 menit) | Review: Minggu ke-6 & ke-8",
+    },
+    domains: [
+      { icon: "📐", name: "Matematika", detail: "Kelas 7: Bilangan, aljabar, perbandingan | Kelas 8: Fungsi, SPLDV, Pythagoras | Kelas 9: Pangkat, kesebangunan, statistika" },
+      { icon: "🔬", name: "IPA", detail: "Pengukuran & metode ilmiah, materi & perubahannya, energi & gerak, sistem organ & ekosistem" },
+      { icon: "📖", name: "Bahasa Indonesia", detail: "Teks eksplanasi, prosedur, persuasi, membaca kritis (gagasan, bukti, simpulan)" },
+      { icon: "🌍", name: "Bahasa Inggris", detail: "Grammar inti (tenses, modals), reading comprehension, vocabulary tema sekolah" },
+    ],
+    format: {
+      durasi: "120 menit/sesi",
+      frekuensi: "Bank soal min. 200 soal/kelas/mapel utama",
+      intervensi: "L1 Literasi: ide pokok + inferensi + ringkasan | N1 Numerasi: modeling soal cerita + interpretasi grafik",
+    },
+    rubrik: "Paket latihan: Diagnostik 30–40 soal · Formatif tiap 2 sesi (15–20 soal) · Sumatif akhir modul (40–50 soal)",
+    review: "PDCA 8 minggu: Plan (diagnostik) → Do (penguatan 2×/minggu) → Check (Week-6 & 8) → Act (keputusan naik/lanjut)",
+    kurikulum: [
+      { pilar: "Literasi SMP — 6 Minggu L1", items: ["Week 2: Ide pokok & 5W1H", "Week 3: Inferensi + ringkasan 3 kalimat", "Week 4: Simpulan & kosakata konteks", "Week 5: Analisis argumen sederhana", "Week 6: Tes ulang ringkas"] },
+      { pilar: "Numerasi SMP — 6 Minggu N1", items: ["Week 2: Modeling soal cerita 1 langkah", "Week 3: Data & grafik sederhana", "Week 4: Soal cerita 2 langkah", "Week 5: Rasio/proporsi kontekstual", "Week 6: Tes ulang ringkas"] },
+    ],
+  },
+  {
+    jenjang: "SMA",
+    icon: "🎓",
+    usia: "Kelas 10–12",
+    color: "from-amber-600/20 to-orange-600/20 border-amber-500/30",
+    badgeColor: "bg-amber-500/20 text-amber-300 border-amber-500/30",
+    accentColor: "text-amber-400",
+    dividerColor: "border-amber-500/20",
+    tagColor: "bg-amber-500/10 text-amber-300 border-amber-500/20",
+    paket: ["SMA Reguler — penguatan materi sekolah", "SMA Intensif PTS/PAS", "UTBK/SNBT (Kelas 11–12) — opsional", "Olimpiade — opsional"],
+    leveling: {
+      label: "L1/L2/L3 (Literasi Akademik) · N1/N2/N3 (Numerasi Terapan)",
+      sublevel: "L3≥85% · L2: 65–84% · L1<65% | Literasi: teks argumentatif/eksposisi | Numerasi: pemodelan, data & grafik",
+      decision: "L1/N1 → program penguatan 6 minggu | Kemandirian ≤2 → intervensi kemandirian 2 minggu tambahan",
+    },
+    domains: [
+      { icon: "📐", name: "Matematika", detail: "Kelas 10: persamaan, fungsi, trigonometri | Kelas 11: limit, turunan, integral, matriks | Kelas 12: geometri ruang, peluang, kalkulus lanjut" },
+      { icon: "⚡", name: "Fisika", detail: "Kelas 10: kinematika, dinamika, usaha-energi | Kelas 11: fluida, kalor, gelombang | Kelas 12: listrik-magnet, optik, fisika modern" },
+      { icon: "🧪", name: "Kimia", detail: "Struktur atom, ikatan, stoikiometri | Larutan, redoks, kesetimbangan | Organik dasar (Kelas 12)" },
+      { icon: "🧬", name: "Biologi", detail: "Sel & genetika, evolusi, sistem organ, ekologi" },
+    ],
+    format: {
+      durasi: "120–150 menit/sesi",
+      frekuensi: "Pre-test 15' → konsep 40' → drill 50' → tryout mini/pembahasan mendalam 15–45'",
+      intervensi: "L1 Literasi: CER (claim-evidence-reasoning) + evaluasi argumen | N1: pemodelan soal → persamaan/variabel",
+    },
+    rubrik: "3 Level latihan: A dasar (15 soal) · B menengah (15 soal) · C HOTS (10 soal) | Tryout mini tiap 2 bab (30–40 soal)",
+    review: "Skenario: Transisi Kelas 10 (kesiapan SMP→SMA) · Penguatan Mapel Prioritas · Kesiapan Ujian Kelas 11–12",
+    kurikulum: [
+      { pilar: "Komponen Modul SMA", items: ["Ringkasan konsep 1–2 lembar per bab (definisi, rumus kunci, tips cepat, kesalahan umum)", "Contoh soal 4 tipe: konsep langsung → variasi konteks → kombinasi → soal cerita/penalaran", "3 level latihan: Dasar/Menengah/HOTS", "Tryout mini tiap 2 bab dengan analisis waktu per soal"] },
+      { pilar: "Jalur Peminatan", items: ["IPA: Matematika · Fisika · Kimia · Biologi", "IPS: Matematika · Ekonomi · Sosiologi · Geografi", "Bahasa: opsional", "UTBK: Saintek / Soshum track"] },
+    ],
+  },
+  {
+    jenjang: "SMK",
+    icon: "🔧",
+    usia: "Kelas 10–12",
+    color: "from-slate-600/20 to-zinc-600/20 border-slate-500/30",
+    badgeColor: "bg-slate-500/20 text-slate-300 border-slate-500/30",
+    accentColor: "text-slate-400",
+    dividerColor: "border-slate-500/20",
+    tagColor: "bg-slate-500/10 text-slate-300 border-slate-500/20",
+    paket: ["SMK Mapel Umum — Matematika, BI, Inggris", "SMK Kejuruan per jurusan", "SMK Persiapan Sertifikasi LSP/Industri (opsional)", "SMK Project-Based Learning/PBL (opsional)"],
+    leveling: {
+      label: "Mapel Umum: L1/L2/L3 · Kejuruan: Rubrik Kompetensi Kerja",
+      sublevel: "Fokus: kesiapan kerja (portofolio/sertifikasi) + mapel umum + mapel kejuruan",
+      decision: "Penilaian: kualitas output kerja + keselamatan kerja + ketepatan waktu (rubrik 3 kriteria)",
+    },
+    domains: [
+      { icon: "📐", name: "Matematika Terapan", detail: "Aritmetika bisnis (diskon, pajak, laba) · Statistik sederhana (QC) · Trigonometri terapan teknik · Pengukuran & konversi" },
+      { icon: "📝", name: "Bahasa Indonesia Profesional", detail: "Surat lamaran, CV, laporan kerja · Ringkasan & notulen · Presentasi & komunikasi profesional" },
+      { icon: "🌍", name: "Bahasa Inggris Bisnis", detail: "English for workplace (email, greeting, SOP) · Vocabulary per jurusan" },
+      { icon: "🏭", name: "Produktif Kejuruan", detail: "TKJ/RPL: jaringan, IP, pemrograman | Otomotif: mesin, kelistrikan, diagnostik | Akuntansi: siklus, jurnal, laporan keuangan" },
+    ],
+    format: {
+      durasi: "120–180 menit/sesi",
+      frekuensi: "20' teori singkat → 70–120' praktik terstruktur (job sheet) → 20' refleksi & portofolio → 10' rencana perbaikan",
+      intervensi: "1 paket kejuruan = 6–10 sesi | Output: laporan / desain / prototipe nyata per paket",
+    },
+    rubrik: "Rubrik kejuruan: 3 kriteria — Kualitas output · Keselamatan kerja (K3) · Ketepatan waktu | Bank soal mapel umum min. 100 soal/mapel",
+    review: "Rapor bimbel: kehadiran + skor diagnostik→akhir + grafik topik + catatan tutor 3 poin + rekomendasi 2 minggu ke depan",
+    kurikulum: [
+      { pilar: "Modul Kejuruan Universal (6–10 sesi)", items: ["Kompetensi: 3–5 capaian per modul", "Materi inti: SOP + konsep teknis", "Praktik: worksheet langkah kerja (job sheet)", "Produk: output nyata (laporan/desain/prototipe)", "Penilaian: rubrik kualitas + K3 + ketepatan waktu"] },
+      { pilar: "Contoh Jurusan", items: ["TKJ/RPL: jaringan dasar, IP addressing, troubleshooting, dasar pemrograman, mini project app sederhana", "Teknik Otomotif: sistem mesin, kelistrikan dasar, diagnostik kerusakan, job sheet servis berkala", "Akuntansi: siklus akuntansi, jurnal, laporan keuangan, spreadsheet praktik, pembukuan UMKM"] },
+    ],
+  },
+];
+
 const HOW_IT_WORKS = [
   { step: "01", title: "Diagnostik & Leveling", desc: "Siswa mengerjakan tes adaptif sesuai jenjangnya. PLACER Agent memetakan kemampuan per kompetensi dan menentukan level (Intensif / Normal / Pengayaan).", icon: "📊", color: "text-blue-400" },
   { step: "02", title: "ORION-EDU Menyusun Rencana", desc: "Orchestrator memilih agen spesialis, menyusun urutan kompetensi berdasarkan prerequisite graph, dan membuat Learning Plan optimal untuk sesi tersebut.", icon: "🧠", color: "text-indigo-400" },
@@ -322,6 +492,179 @@ export default function Home() {
               <div className="text-[9px] text-neutral-500 mt-1">{s.jenjang}</div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* Kerangka Modul per Jenjang */}
+      <section className="max-w-6xl mx-auto px-4 py-16">
+        <div className="text-center mb-12">
+          <div className="text-xs font-semibold text-emerald-400 uppercase tracking-wider mb-2">Kerangka Bimbel Terstruktur</div>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-3">Modul Program Lengkap per Jenjang</h2>
+          <p className="text-sm text-neutral-400 max-w-2xl mx-auto">
+            Setiap jenjang punya struktur leveling, paket program, format pertemuan, kurikulum pilar, dan mekanisme review yang dirancang khusus — bukan template seragam.
+          </p>
+        </div>
+
+        <div className="space-y-6">
+          {JENJANG_MODULES.map((m) => (
+            <div key={m.jenjang} className={`bg-gradient-to-br ${m.color} border rounded-2xl overflow-hidden`}>
+              {/* Header */}
+              <div className="flex items-start justify-between p-6 pb-4">
+                <div className="flex items-center gap-3">
+                  <div className="text-3xl">{m.icon}</div>
+                  <div>
+                    <div className="flex items-center gap-2 mb-1">
+                      <h3 className="text-lg font-bold text-neutral-100">{m.jenjang}</h3>
+                      <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${m.badgeColor}`}>{m.usia}</span>
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      {m.paket.map((p) => (
+                        <span key={p} className={`text-[10px] px-2 py-0.5 rounded-full border ${m.tagColor}`}>{p}</span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className={`border-t ${m.dividerColor} mx-6`} />
+
+              <div className="p-6 pt-4 grid grid-cols-1 lg:grid-cols-3 gap-6">
+                {/* Kolom 1: Domain & Kurikulum */}
+                <div className="lg:col-span-1 space-y-4">
+                  <div>
+                    <div className={`text-[10px] font-bold uppercase tracking-wider ${m.accentColor} mb-2`}>Domain / Pilar Belajar</div>
+                    <div className="space-y-2">
+                      {m.domains.map((d) => (
+                        <div key={d.name} className="flex items-start gap-2">
+                          <span className="text-base flex-shrink-0 mt-0.5">{d.icon}</span>
+                          <div>
+                            <div className="text-xs font-semibold text-neutral-200 leading-tight">{d.name}</div>
+                            <div className="text-[10px] text-neutral-500 leading-relaxed mt-0.5">{d.detail}</div>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+
+                {/* Kolom 2: Leveling & Format */}
+                <div className="lg:col-span-1 space-y-4">
+                  <div>
+                    <div className={`text-[10px] font-bold uppercase tracking-wider ${m.accentColor} mb-2`}>Sistem Leveling</div>
+                    <div className="bg-neutral-900/40 border border-neutral-700/50 rounded-xl p-3 space-y-2">
+                      <div>
+                        <div className="text-[9px] text-neutral-600 uppercase font-semibold mb-0.5">Struktur Level</div>
+                        <div className="text-xs text-neutral-300 leading-relaxed">{m.leveling.label}</div>
+                      </div>
+                      <div>
+                        <div className="text-[9px] text-neutral-600 uppercase font-semibold mb-0.5">Sub-Level</div>
+                        <div className="text-[10px] text-neutral-400 leading-relaxed">{m.leveling.sublevel}</div>
+                      </div>
+                      <div>
+                        <div className="text-[9px] text-neutral-600 uppercase font-semibold mb-0.5">Decision Rule</div>
+                        <div className="text-[10px] text-neutral-400 leading-relaxed">{m.leveling.decision}</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div className={`text-[10px] font-bold uppercase tracking-wider ${m.accentColor} mb-2`}>Format Pertemuan</div>
+                    <div className="bg-neutral-900/40 border border-neutral-700/50 rounded-xl p-3 space-y-2">
+                      <div className="flex items-start gap-2">
+                        <span className="text-xs">⏱️</span>
+                        <div>
+                          <div className="text-[9px] text-neutral-600 uppercase font-semibold">Durasi</div>
+                          <div className="text-[10px] text-neutral-400">{m.format.durasi}</div>
+                        </div>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <span className="text-xs">📅</span>
+                        <div>
+                          <div className="text-[9px] text-neutral-600 uppercase font-semibold">Frekuensi / Struktur</div>
+                          <div className="text-[10px] text-neutral-400 leading-relaxed">{m.format.frekuensi}</div>
+                        </div>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <span className="text-xs">🎯</span>
+                        <div>
+                          <div className="text-[9px] text-neutral-600 uppercase font-semibold">Program Intervensi</div>
+                          <div className="text-[10px] text-neutral-400 leading-relaxed">{m.format.intervensi}</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Kolom 3: Kurikulum & Evaluasi */}
+                <div className="lg:col-span-1 space-y-4">
+                  <div>
+                    <div className={`text-[10px] font-bold uppercase tracking-wider ${m.accentColor} mb-2`}>Kerangka Kurikulum</div>
+                    <div className="space-y-2.5">
+                      {m.kurikulum.map((k) => (
+                        <div key={k.pilar} className="bg-neutral-900/40 border border-neutral-700/50 rounded-xl p-3">
+                          <div className="text-xs font-bold text-neutral-200 mb-2">{k.pilar}</div>
+                          <ul className="space-y-1">
+                            {k.items.map((item) => (
+                              <li key={item} className="flex items-start gap-1.5 text-[10px] text-neutral-400">
+                                <span className={`${m.accentColor} flex-shrink-0 mt-0.5`}>▸</span>
+                                <span className="leading-relaxed">{item}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="bg-neutral-900/40 border border-neutral-700/50 rounded-xl p-3 space-y-2">
+                    <div>
+                      <div className="text-[9px] text-neutral-600 uppercase font-semibold mb-0.5">📊 Standar Latihan & Rubrik</div>
+                      <div className="text-[10px] text-neutral-400 leading-relaxed">{m.rubrik}</div>
+                    </div>
+                    <div className={`border-t ${m.dividerColor} pt-2`}>
+                      <div className="text-[9px] text-neutral-600 uppercase font-semibold mb-0.5">🔄 Siklus Review & Evaluasi</div>
+                      <div className="text-[10px] text-neutral-400 leading-relaxed">{m.review}</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Checklist Implementasi */}
+        <div className="mt-8 bg-neutral-900 border border-neutral-800 rounded-2xl p-6">
+          <div className="flex items-start gap-3 mb-5">
+            <span className="text-xl">✅</span>
+            <div>
+              <div className="text-sm font-bold text-neutral-100 mb-1">Checklist Implementasi Cepat (7 Hari)</div>
+              <div className="text-xs text-neutral-500">Panduan memulai program bimbel terstruktur untuk setiap jenjang</div>
+            </div>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {[
+              { no: "01", task: "Tentukan target", desc: "PTS/PAS · AKM · UTBK · Sertifikasi — sesuaikan per jenjang" },
+              { no: "02", task: "Pilih mapel per jenjang", desc: "Mapel inti wajib + mapel opsional sesuai kebutuhan siswa" },
+              { no: "03", task: "Susun silabus 8–12 pertemuan", desc: "Mengacu peta kurikulum per jenjang di atas" },
+              { no: "04", task: "Diagnostik + rubrik analisis", desc: "Tes awal + rubrik kesalahan per domain/pilar" },
+              { no: "05", task: "Bank soal min. 100 soal/mapel", desc: "Mix mudah–sedang–tantangan dengan kunci + pembahasan" },
+              { no: "06", task: "Format rapor bimbel", desc: "Kehadiran + skor awal→akhir + grafik topik + rekomendasi 2 minggu" },
+            ].map((c) => (
+              <div key={c.no} className="flex items-start gap-3 p-3 bg-neutral-800/40 border border-neutral-700 rounded-xl">
+                <div className="w-6 h-6 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 text-[10px] font-bold flex items-center justify-center flex-shrink-0 mt-0.5 font-mono">{c.no}</div>
+                <div>
+                  <div className="text-xs font-semibold text-neutral-200">{c.task}</div>
+                  <div className="text-[10px] text-neutral-500 mt-0.5 leading-relaxed">{c.desc}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="mt-4 flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-neutral-800">
+            <div className="text-xs text-neutral-500">Struktur folder: <span className="text-neutral-400 font-mono">00-Administrasi · 01-Diagnostik · 02-Modul Materi · 03-Latihan · 04-Tryout · 05-Rapor</span></div>
+            <Link href="/leveling" className="flex-shrink-0 bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2 rounded-xl text-xs font-bold transition-all">
+              Mulai Diagnostik Sekarang →
+            </Link>
+          </div>
         </div>
       </section>
 

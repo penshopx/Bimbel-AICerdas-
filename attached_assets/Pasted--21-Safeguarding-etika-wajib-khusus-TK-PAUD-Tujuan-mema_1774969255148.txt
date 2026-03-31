@@ -1,0 +1,1027 @@
+## 21) Safeguarding & etika (wajib, khusus TK/PAUD)
+
+Tujuan: memastikan proses leveling aman, adil, dan tidak memberi label negatif.
+
+### Prinsip utama
+
+- Leveling TK/PAUD = pemetaan kebutuhan stimulasi, bukan “ranking anak”.
+- Hindari istilah label (contoh: “lemah/tertinggal”), ganti dengan “perlu dukungan pada …”.
+- Jangan gunakan satu kejadian sebagai dasar keputusan; butuh observasi berulang.
+
+### Praktik wajib
+
+- Observasi dilakukan saat anak cukup nyaman (minimal hari ke-2/3 untuk anak yang sangat cemas).
+- Minimal 2 sumber data: observasi guru + info orang tua.
+- Jika ada indikasi kebutuhan khusus, catat secara hati-hati dan rujuk prosedur sekolah (bukan diagnosis).
+
+---
+
+## 22) Checklist harian guru (operasional 10 menit)
+
+Gunakan checklist ini agar data konsisten tanpa menambah beban administratif.
+
+### Setiap hari (pilih 3 peserta fokus)
+
+- [ ]  Catat 1 perilaku sosial-emosional yang terlihat (objektif)
+- [ ]  Catat 1 indikator kemandirian (objektif)
+- [ ]  Ambil 1 bukti portofolio (foto/karya) bila ada
+
+### Setiap akhir minggu
+
+- [ ]  Update rekap leveling (jika ada perubahan)
+- [ ]  Pilih 1 strategi yang berhasil dan 1 yang perlu diperbaiki
+- [ ]  Tentukan 3 peserta fokus minggu depan
+
+---
+
+## 23) Contoh target capaian 1 semester (ringkas, bisa disesuaikan)
+
+Tujuan: memudahkan sekolah membuat peta semester tanpa menulis dari nol.
+
+### Kelompok A
+
+- Adaptasi: mampu mengikuti rutinitas kelas dasar
+- Motorik halus: menjiplak garis & bentuk sederhana
+- Bahasa: mengikuti instruksi 2 langkah dan menjawab pertanyaan sederhana
+- Sosial-emosional: menunggu giliran dan bermain berdampingan/kelompok kecil
+
+### Kelompok B
+
+- Kemandirian: rutinitas lebih mandiri (merapikan, cuci tangan, tugas sederhana)
+- Motorik halus: gunting pola sederhana + kolase lebih rapi
+- Bahasa: menceritakan pengalaman singkat, kosakata tematik
+- Pra-literasi/pra-numerasi: melalui bermain (tanpa tekanan akademik)
+
+---
+
+## 24) Risk register (risiko umum + mitigasi) — TK/PAUD
+
+Gunakan untuk mengurangi masalah operasional dan menjaga kualitas.
+
+1. Risiko: Anak sulit berpisah dari orang tua (minggu 1–2)
+    - Dampak: observasi bias, tantrum, proses belajar terganggu
+    - Mitigasi:
+        - Jadwalkan observasi utama setelah hari ke-2/3
+        - Terapkan rutinitas visual (pictogram)
+        - Libatkan orang tua dengan “ritual perpisahan 1 menit”
+    - Indikator sukses: durasi menangis menurun minggu 2
+2. Risiko: Guru menilai berdasarkan perasaan (subjektif)
+    - Dampak: leveling tidak adil, data tidak konsisten
+    - Mitigasi:
+        - Gunakan rubrik deskriptif (Bagian 16)
+        - Latihan kalibrasi 15 menit (lihat Bagian 25)
+        - Minimal 2 bukti observasi sebelum keputusan sub-level
+3. Risiko: Administrasi terlalu berat (guru tidak sempat mengisi)
+    - Dampak: data kosong, keputusan tidak berbasis bukti
+    - Mitigasi:
+        - Terapkan aturan “3 peserta fokus per hari” (Bagian 22)
+        - Batasi catatan: 1–2 kalimat objektif
+        - Gunakan rekap mingguan, bukan harian untuk semua anak
+4. Risiko: Orang tua menolak istilah “dukungan intensif”
+    - Dampak: konflik komunikasi
+    - Mitigasi:
+        - Gunakan bahasa netral: “program stimulasi terarah 4 minggu”
+        - Jelaskan tujuan: membantu adaptasi dan kemandirian
+        - Sertakan kegiatan rumah yang sederhana dan realistis
+5. Risiko: Indikasi kebutuhan khusus tidak tertangani
+    - Dampak: kebutuhan anak terlewat
+    - Mitigasi:
+        - Catat indikator secara hati-hati (tanpa diagnosis)
+        - Rujuk prosedur sekolah (BK/psikolog/klinik mitra jika ada)
+        - Komunikasi orang tua berbasis observasi faktual
+
+---
+
+## 25) Paket pelatihan singkat untuk guru (60–90 menit)
+
+Tujuan: menyamakan pemahaman, menurunkan bias, dan mempercepat implementasi.
+
+### 25.1 Agenda
+
+1. (10 menit) Prinsip leveling TK/PAUD (usia + kesiapan, tanpa label)
+2. (15 menit) Pengenalan 5 domain + contoh indikator
+3. (20 menit) Latihan kalibrasi rubrik
+    - Tampilkan 3 skenario (A: adaptasi sulit, B: motorik halus lemah, C: bahasa baik tapi SE rendah)
+    - Guru memberi skor 1–4, lalu diskusi sampai selisih ≤ 1 poin
+4. (10 menit) Cara menulis catatan objektif (contoh di bawah)
+5. (10 menit) Alur kerja H-7 s.d. minggu 4 (Bagian 12)
+6. (10 menit) Simulasi komunikasi orang tua (Bagian 9 & 21)
+
+### 25.2 Contoh catatan objektif (bukan opini)
+
+- Kurang baik: “Anak malas dan bandel.”
+- Objektif: “Saat diminta merapikan balok (3 kali), anak menolak dan meninggalkan area bermain; setelah dibantu, anak memasukkan 2 balok ke kotak.”
+
+---
+
+## 26) Template skenario rapat leveling (30 menit)
+
+Gunakan untuk rapat singkat penetapan sub-level setelah minggu 1–2.
+
+### Peserta rapat
+
+- Wali kelas
+- 1 guru pendamping (jika ada)
+- Koordinator kurikulum/kepala sekolah (opsional)
+
+### Agenda (30 menit)
+
+1. 5 menit: ringkasan data (berapa anak A1/B1 kandidat)
+2. 15 menit: bahas 5–10 anak prioritas (adaptasi paling sulit / perlu dukungan)
+3. 5 menit: tetapkan fokus 4 minggu + tanggal review
+4. 5 menit: rencana komunikasi orang tua
+
+### Output rapat
+
+- Daftar anak A1/B1 final + fokus intervensi
+- Jadwal review minggu ke-4
+
+---
+
+## 18) Paket artefak/portofolio (bukti belajar) — contoh minimum
+
+Tujuan: setiap peserta punya bukti konkret untuk rapor ringkas dan evaluasi perkembangan.
+
+### Minimum 1 bulan
+
+- Artefak 1: Foto rutinitas (cuci tangan / merapikan mainan) + catatan 2 kalimat
+- Artefak 2: Karya motorik halus (kolase/gunting/jiplak) + tanggal
+- Artefak 3: Kegiatan motorik kasar (halang rintang) + catatan observasi singkat
+- Artefak 4: Bahasa & komunikasi (rekaman/observasi menceritakan gambar) + catatan
+
+### Format label artefak (standar)
+
+- Nama peserta:
+- Tanggal:
+- Domain utama: Bahasa / MH / MK / SE / Mandiri
+- Deskripsi 1 kalimat:
+- Skor rubrik (jika ada):
+
+---
+
+## 19) Format rapor ringkas TK/PAUD (siap kirim)
+
+### Rapor Ringkas — (Nama peserta) — (Kelompok A/B)
+
+- Perkembangan umum bulan ini (2–3 kalimat):
+- Kekuatan utama (pilih 2):
+    - …
+    - …
+- Area stimulasi berikutnya (pilih 2):
+    - …
+    - …
+- Rekomendasi kegiatan rumah (2 kegiatan, 10–15 menit):
+    1. 
+    2. 
+- Jadwal review berikutnya:
+- Bukti portofolio utama (tautan/foto):
+
+---
+
+## 20) Blueprint sistem Notion (opsional) — versi TK/PAUD
+
+Jika sekolah ingin rapi dan mudah dipantau, gunakan 3 database inti berikut.
+
+### 20.1 Database 1 — Peserta TK/PAUD
+
+- Title: Nama Peserta
+- Kelompok (Select): A / B
+- Sub-level (Select): A1/A2/A3/B1/B2/B3
+- Usia (Number)
+- Status Program (Status): Reguler / Dukungan intensif / Enrichment
+- Fokus 4 minggu (Multi-select): Adaptasi / Bahasa / MH / MK / Mandiri
+- Tgl review (Date)
+
+### 20.2 Database 2 — Observasi (per peserta)
+
+- Title: (otomatis) “Nama Peserta — Tanggal”
+- Relasi ke Peserta
+- Tanggal (Date)
+- Skor Bahasa (Number)
+- Skor MH (Number)
+- Skor MK (Number)
+- Skor SE (Number)
+- Skor Mandiri (Number)
+- Catatan (Text)
+
+### 20.3 Database 3 — Portofolio (Artefak)
+
+- Title: Judul artefak
+- Relasi ke Peserta
+- Tanggal (Date)
+- Domain (Select): Bahasa / MH / MK / SE / Mandiri
+- File/Foto (Files)
+- Catatan (Text)
+- View yang disarankan
+    - View “Perlu dukungan intensif” (filter Sub-level A1/B1)
+    - View “Review minggu ini” (filter Tgl review dalam 7 hari)
+    - View “Portofolio belum lengkap” (peserta dengan artefak < 4 per bulan)
+
+<aside>
+🎯
+
+Dokumen ini adalah contoh implementasi lengkap (siap pakai) untuk **Sekolah TK/PAUD** dengan pola yang sama seperti template utama.
+
+</aside>
+
+## 1) Parameter Jenjang (isi utama)
+
+- Jenjang: TK/PAUD
+- Satuan pendidikan: (Nama TK/PAUD)
+- Tahun ajaran: (contoh: 2026/2027)
+- Semester: Ganjil/Genap
+- Kelompok: Kelompok A (4–5 th) / Kelompok B (5–6 th)
+- Jumlah peserta: (…)
+- Rasio guru: (1:…)
+- Durasi sesi: 60–90 menit (sesuaikan)
+- Frekuensi: 5 hari/minggu (atau sesuai sekolah)
+- Mode: Tatap muka (umumnya)
+
+### Target akhir jenjang (profil lulusan TK/PAUD)
+
+- Kemandirian dasar (toilet training sesuai usia, merapikan mainan, mengikuti rutinitas)
+- Bahasa & komunikasi (menyimak, mengekspresikan ide sederhana)
+- Motorik halus & kasar sesuai usia
+- Sosial-emosional (berbagi, bergiliran, mengenal emosi)
+- Nilai & kebiasaan baik (sesuai budaya sekolah)
+
+---
+
+## 2) Model Leveling TK/PAUD (praktis)
+
+Catatan: untuk TK/PAUD, leveling **lebih aman** memakai kombinasi **usia + kesiapan** (bukan akademik), dan hasilnya dipakai untuk **penentuan Kelompok A/B** serta **sub-level dukungan**.
+
+### 2.1 Struktur level
+
+- Level utama: Kelompok A, Kelompok B
+- Sub-level dukungan (opsional):
+    - A1/B1 = Perlu dukungan lebih intens
+    - A2/B2 = Reguler
+    - A3/B3 = Enrichment (stimulasi lebih menantang)
+
+### 2.2 Input leveling (wajib)
+
+- Data administrasi: usia, riwayat PAUD/TK, kondisi kesehatan penting (jika ada)
+- Observasi 30–45 menit (terstruktur) + wawancara singkat orang tua
+- Portofolio awal (jika peserta pindahan): foto/hasil karya
+
+### 2.3 Instrumen observasi (domain & indikator)
+
+Gunakan 5 domain ini.
+
+1. Bahasa & komunikasi
+    - Mengikuti instruksi 1 langkah / 2 langkah
+    - Menjawab pertanyaan sederhana (apa/siapa/dimana)
+    - Menceritakan gambar (2–3 kalimat)
+2. Motorik halus
+    - Memegang pensil/krayon dengan nyaman
+    - Menggunting garis lurus sederhana
+    - Meronce / menyusun balok kecil
+3. Motorik kasar
+    - Berlari dan berhenti terkontrol
+    - Melompat dengan dua kaki
+    - Menjaga keseimbangan 5–10 detik
+4. Sosial-emosional
+    - Menunggu giliran
+    - Berpisah dari orang tua (adaptasi)
+    - Mengelola emosi (menenangkan diri dengan bantuan)
+5. Kemandirian & kebiasaan
+    - Merapikan alat/mainan
+    - Cuci tangan dengan urutan sederhana
+    - Makan/minum lebih mandiri (sesuai usia)
+
+### 2.4 Skala penilaian (rubrik sederhana)
+
+Gunakan skala 1–4 untuk setiap indikator:
+
+- 4 = Mandiri & konsisten
+- 3 = Cukup mandiri, kadang perlu diingatkan
+- 2 = Perlu bantuan sering
+- 1 = Belum tampak / menolak / perlu observasi ulang
+
+---
+
+## 3) Aturan keputusan leveling (decision rule)
+
+### 3.1 Penetapan Kelompok A/B
+
+- Default berdasarkan usia:
+    - 4–5 th → Kelompok A
+    - 5–6 th → Kelompok B
+- Jika usia borderline (mis. 4 th 10 bln atau 5 th 0 bln), gunakan kesiapan sosial-emosional + kemandirian sebagai penentu.
+
+### 3.2 Penetapan sub-level dukungan (A1/A2/A3, B1/B2/B3)
+
+Gunakan total skor 5 domain (atau rata-rata):
+
+- Rata-rata 3.2–4.0 → A3/B3 (enrichment)
+- Rata-rata 2.4–3.1 → A2/B2 (reguler)
+- Rata-rata 1.0–2.3 → A1/B1 (dukungan intensif 4 minggu)
+
+Catatan:
+
+- Jika sosial-emosional rendah (≤ 2), prioritaskan intervensi adaptasi walau domain lain baik.
+
+---
+
+## 4) Output leveling (wajib)
+
+- Rekap peserta: Kelompok A/B + sub-level
+- Catatan kebutuhan per peserta (maks 3 poin)
+- Rencana intervensi 4 minggu untuk A1/B1
+- Jadwal review ulang (minggu ke-4)
+
+---
+
+## 5) Peta Kurikulum TK/PAUD per kelompok (ringkas)
+
+### 5.1 Kelompok A — fokus semester
+
+- Adaptasi & rutinitas kelas
+- Motorik (kasar & halus) dasar
+- Bahasa reseptif & ekspresif dasar
+- Sosial-emosional: aturan sederhana, bergiliran
+
+### 5.2 Kelompok B — fokus semester
+
+- Kemandirian lebih kuat
+- Bahasa: menceritakan pengalaman, kosakata tematik
+- Pra-literasi & pra-numerasi melalui bermain
+- Sosial-emosional: kerja kelompok kecil, empati sederhana
+
+---
+
+## 6) Modul ajar contoh (2 modul siap pakai)
+
+### Modul 1 — Adaptasi Sekolah & Rutinitas (Minggu 1)
+
+- Level: Kelompok A/B
+- Durasi: 5 hari (sesi 60–90 menit)
+- Tujuan:
+    - Peserta mengenal guru, teman, dan area kelas
+    - Peserta mampu mengikuti 3 rutinitas: masuk kelas, cuci tangan, merapikan mainan
+- Aktivitas inti:
+    1. Tur kelas (area bermain, toilet, tempat tas)
+    2. Permainan nama (lempar bola sambil sebut nama)
+    3. Simulasi rutinitas (berulang setiap hari)
+- Diferensiasi:
+    - A1/B1: durasi adaptasi lebih pendek, banyak visual cue, pendampingan dekat
+    - A2/B2: rutinitas standar
+    - A3/B3: jadi “helper” (membantu teman)
+- Asesmen formatif:
+    - Checklist rutinitas (skala 1–4)
+- Bukti:
+    - Foto peserta melakukan rutinitas + catatan guru
+
+### Modul 2 — Motorik Halus: Garis & Gunting (Minggu 2)
+
+- Level: Kelompok A/B
+- Durasi: 2 × 60 menit
+- Tujuan:
+    - Peserta mampu menjiplak garis (A) / pola sederhana (B)
+    - Peserta mampu menggunting garis lurus (A) / garis lengkung sederhana (B)
+- Aktivitas:
+    1. Pemanasan jari (playdough, meremas bola)
+    2. Menjiplak (lembar kerja bertahap)
+    3. Menggunting (kertas tebal, bertahap)
+- Diferensiasi:
+    - A1/B1: alat bantu (gunting adaptif), tugas lebih sederhana
+    - A3/B3: pola lebih kompleks, kolase sederhana
+- Asesmen:
+    - Rubrik 1–4 (ketepatan, kerapian, keselamatan)
+- Bukti:
+    - Hasil karya ditempel di portofolio
+
+---
+
+## 7) Intervensi 4 minggu untuk A1/B1 (dukungan intensif)
+
+Pilih 1–2 fokus saja per peserta.
+
+- Fokus 1: Adaptasi sosial-emosional (berpisah dari orang tua, mengikuti aturan)
+- Fokus 2: Motorik halus dasar
+- Fokus 3: Bahasa (instruksi 1–2 langkah)
+
+Template rencana:
+
+- Target minggu 1–2:
+- Target minggu 3–4:
+- Strategi harian 10–15 menit:
+- Bukti kemajuan:
+- Jadwal review ulang:
+
+---
+
+## 8) Monitoring & Rapor ringkas (format TK/PAUD)
+
+### Monitoring mingguan (kelas)
+
+- Adaptasi kelas (umum)
+- Kemandirian (umum)
+- Catatan 3 peserta yang perlu dukungan
+
+### Rapor ringkas (per peserta)
+
+- Kekuatan utama (2 poin)
+- Area perlu stimulasi (2 poin)
+- Rekomendasi kegiatan rumah (2 kegiatan sederhana)
+
+---
+
+## 9) Komunikasi orang tua (template singkat)
+
+- Ringkasan: (nama) sedang beradaptasi baik/masih perlu waktu dalam hal …
+- Program 4 minggu: fokus … dengan kegiatan …
+- Dukungan rumah: 2 kegiatan sederhana (contoh: merapikan mainan, latihan instruksi 2 langkah)
+- Review ulang: minggu ke-4 (tanggal …)
+
+---
+
+## 10) Template siap-copas — Lembar Observasi (1 peserta)
+
+Gunakan 1 lembar per peserta (bisa dicetak atau dibuat database).
+
+### Identitas
+
+- Nama peserta:
+- Kelompok (A/B):
+- Usia:
+- Tanggal observasi:
+- Observer:
+
+### Skor per domain (1–4) + catatan singkat
+
+- Bahasa & komunikasi: __ / 4
+    - Catatan:
+- Motorik halus: __ / 4
+    - Catatan:
+- Motorik kasar: __ / 4
+    - Catatan:
+- Sosial-emosional: __ / 4
+    - Catatan:
+- Kemandirian & kebiasaan: __ / 4
+    - Catatan:
+
+### Rangkuman (maks 3 poin)
+
+1. 
+2. 
+3. 
+
+### Keputusan awal
+
+- Kelompok: A / B
+- Sub-level: 1 / 2 / 3
+- Fokus 4 minggu (pilih 1–2): Adaptasi sos-emosi / Motorik halus / Bahasa / Kemandirian
+
+---
+
+## 11) Template siap-copas — Rekap Leveling (format tabel)
+
+Salin lalu isi sebagai tabel (atau database).
+
+| Nama | Usia | Kelompok | Sub-level | Bhs | MH | MK | SE | Mandiri | Fokus 4 minggu | Tgl review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (contoh) Sinta | 4.8 | A | A1 | 2 | 2 | 3 | 2 | 2 | Adaptasi + bahasa instruksi | Week-4 |
+
+Keterangan kolom domain:
+
+- Bhs = Bahasa & komunikasi
+- MH = Motorik halus
+- MK = Motorik kasar
+- SE = Sosial-emosional
+- Mandiri = Kemandirian & kebiasaan
+
+---
+
+## 12) SOP singkat hari pertama–minggu ke-4 (operasional)
+
+### H-7 s.d. H-1 (persiapan)
+
+- Siapkan jadwal observasi (per kelas)
+- Siapkan lembar observasi + rekap
+- Briefing guru: indikator, skala 1–4, cara menulis catatan objektif
+
+### Minggu 1 (adaptasi)
+
+- Fokus utama: sosial-emosional & rutinitas
+- Observasi harian singkat 5–10 menit per peserta (checklist)
+- Komunikasi orang tua untuk peserta yang sangat sulit berpisah
+
+### Minggu 2 (stimulasi dasar)
+
+- Jalankan Modul 2 (motorik halus) + variasi bahasa
+- Mulai intervensi mikro 10–15 menit/hari untuk A1/B1
+
+### Minggu 3 (konsolidasi)
+
+- Pertahankan rutinitas
+- Tambahkan kegiatan kelompok kecil (2–4 anak)
+- Monitoring kemajuan fokus intervensi
+
+### Minggu 4 (review ulang)
+
+- Observasi ulang indikator yang jadi fokus
+- Keputusan: tetap A1/B1 / naik ke A2/B2 / enrichment A3/B3
+- Kirim rapor ringkas + rekomendasi rumah
+
+---
+
+## 13) PDCA khusus TK/PAUD (template)
+
+### PDCA Bulanan — (bulan)
+
+- Data ringkas:
+    - % peserta adaptasi baik (minggu 2):
+    - Jumlah peserta A1/B1:
+    - 3 indikator paling sering rendah:
+- Analisis penyebab (ringkas):
+- Perbaikan yang diputuskan:
+    - Rutinitas kelas:
+    - Media/alat bermain:
+    - Strategi komunikasi orang tua:
+- PIC & deadline:
+- Bukti perbaikan:
+
+---
+
+## 14) KPI minimum TK/PAUD (monitoring manajemen)
+
+- KPI proses (minggu 1): % peserta sudah diobservasi minimal 1x
+- KPI adaptasi (minggu 2): % peserta mampu berpisah dari orang tua (dengan wajar)
+- KPI kemandirian (minggu 4): % peserta meningkat ≥ 1 level pada domain fokus
+- KPI portofolio: % peserta punya minimal 2 bukti karya (motorik/bahasa)
+
+---
+
+## 15) Program 4 minggu pertama (contoh jadwal tematik)
+
+Tujuan bagian ini: memberi contoh *end-to-end* yang langsung bisa dipakai sebagai acuan pelaksanaan.
+
+### Minggu 1 — Adaptasi & Rutinitas
+
+- Fokus domain: sosial-emosional, kemandirian
+- Kegiatan inti harian (pilih 2–3):
+    - Circle time: salam, absen, aturan kelas (visual)
+    - Tur area sekolah + permainan mencari tanda (toilet, tempat cuci tangan)
+    - Bermain peran: “masuk kelas–taruh tas–cuci tangan–duduk”
+    - Buku cerita tentang sekolah + tanya jawab
+- Bukti portofolio: foto rutinitas + checklist adaptasi
+
+### Minggu 2 — Motorik halus + Bahasa instruksi
+
+- Fokus domain: motorik halus, bahasa
+- Kegiatan inti:
+    - Playdough (meremas, membentuk)
+    - Menjiplak garis & pola (bertahap)
+    - Menggunting (kertas tebal) + kolase
+    - Permainan instruksi 2 langkah (contoh: “ambil bola lalu taruh di kotak”)
+- Bukti portofolio: lembar kerja + karya kolase
+
+### Minggu 3 — Motorik kasar + Kerja kelompok kecil
+
+- Fokus domain: motorik kasar, sosial-emosional
+- Kegiatan inti:
+    - Halang rintang sederhana (lompat, keseimbangan, merangkak)
+    - Permainan bergiliran (lempar bola, estafet)
+    - Proyek kelompok kecil: menyusun balok/lego sesuai contoh
+- Bukti portofolio: foto kegiatan + catatan kerja sama
+
+### Minggu 4 — Konsolidasi + Review ulang
+
+- Fokus domain: domain yang menjadi fokus intervensi A1/B1
+- Kegiatan inti:
+    - Ulang rutinitas kelas (mandiri)
+    - Stasiun bermain (rotasi 10–15 menit): bahasa, motorik halus, motorik kasar, sosial
+    - Observasi ulang indikator fokus
+- Output: keputusan sub-level + rapor ringkas + rekomendasi rumah
+
+---
+
+## 16) Rubrik ringkas per domain (contoh 1 indikator)
+
+Gunakan rubrik ini sebagai contoh penulisan rubrik yang objektif.
+
+### 16.1 Sosial-emosional — “Berpisah dari orang tua”
+
+- 4: Masuk kelas tanpa menangis/menolak, mampu mengikuti aktivitas dalam ≤ 5 menit
+- 3: Ada reaksi (menangis ringan), tetapi pulih dan ikut aktivitas dalam 5–10 menit
+- 2: Menangis/menolak cukup lama, perlu pendampingan intens, pulih > 10 menit
+- 1: Tidak dapat berpisah (menolak masuk/krisis), butuh strategi khusus & komunikasi orang tua
+
+### 16.2 Kemandirian — “Merapikan mainan”
+
+- 4: Merapikan tanpa diingatkan, mengelompokkan/menata sederhana
+- 3: Merapikan setelah diingatkan 1x
+- 2: Merapikan setelah diingatkan berulang + perlu dibantu
+- 1: Menolak/tidak mau merapikan
+
+---
+
+## 17) Form wawancara singkat orang tua (5–10 menit)
+
+Gunakan untuk melengkapi observasi dan menghindari bias.
+
+- Rutinitas di rumah:
+    - Jam tidur & bangun:
+    - Kebiasaan makan:
+    - Toilet training:
+- Sosial-emosional:
+    - Mudah berpisah dari orang tua? (ya/tidak/tergantung)
+    - Hal yang biasanya memicu tantrum:
+    - Cara menenangkan yang efektif:
+- Bahasa:
+    - Bahasa sehari-hari di rumah:
+    - Apakah sudah bisa mengikuti instruksi 2 langkah? (contoh)
+- Kesehatan & sensitivitas:
+    - Alergi/makanan tertentu:
+    - Sensori (tidak suka suara keras/tekstur tertentu):
+- Harapan orang tua untuk 1 semester:
+
+---
+
+## 27) Paket konten pembelajaran (siap pakai) — Kelompok A (4–5 th)
+
+Tujuan: sekolah punya **konten harian** untuk 4 minggu pertama yang bisa langsung dijalankan, sekaligus bisa dipakai untuk diferensiasi A1/A2/A3.
+
+### Cara pakai (ringkas)
+
+- Jalankan 1 tema per minggu.
+- Setiap hari pilih: 1 aktivitas bahasa, 1 aktivitas motorik halus, 1 aktivitas motorik kasar, 1 aktivitas sosial-emosional/kemandirian.
+- Diferensiasi:
+    - A1: durasi lebih pendek + lebih banyak modeling + alat bantu
+    - A2: standar
+    - A3: tambah tantangan/variasi (peran “helper”, pola lebih kompleks)
+
+### Minggu 1 (Tema: Aku di Sekolah) — fokus adaptasi & rutinitas
+
+Hari 1
+
+- Bahasa: cerita bergambar “Aku ke sekolah” + tanya jawab 3 pertanyaan (siapa/di mana/apa)
+- MH: tempel-stiker (besar) mengikuti garis tebal
+- MK: tur area sekolah (jalan pelan–berhenti) + permainan “ikuti guru”
+- SE/Mandiri: latihan taruh tas, antri cuci tangan (visual cue)
+
+Hari 2
+
+- Bahasa: permainan nama (lempar bola sebut nama)
+- MH: meremas playdough + bentuk bola/ular
+- MK: lompat di garis (lantai) 5 kali
+- SE/Mandiri: aturan kelas 3 hal (dengan gambar)
+
+Hari 3
+
+- Bahasa: “pilih gambar” (guru sebut 3 benda, anak tunjuk)
+- MH: menjiplak garis lurus/zigzag tebal
+- MK: jalan keseimbangan di garis pita
+- SE/Mandiri: merapikan mainan (2 menit) + pujian spesifik
+
+Hari 4
+
+- Bahasa: nyanyi + gerak (lagu salam/aturan)
+- MH: gunting-koyak kertas (opsi: koyak untuk A1) + kolase
+- MK: halang rintang sederhana (merangkak bawah tali)
+- SE/Mandiri: tunggu giliran (pakai timer 30–60 detik)
+
+Hari 5
+
+- Bahasa: menceritakan 1 hal yang disukai di sekolah (dibantu prompt)
+- MH: gambar bebas 3 warna + sebut warna
+- MK: permainan estafet sederhana (bawa bola)
+- SE/Mandiri: review rutinitas + foto portofolio
+
+### Minggu 2 (Tema: Tubuhku Sehat) — fokus motorik halus + instruksi
+
+Hari 1
+
+- Bahasa: kartu tubuh (mata, hidung, mulut) + instruksi 1 langkah
+- MH: menjiplak lingkaran besar + garis lengkung
+- MK: “Simon Says” versi sederhana (sentuh kepala, lompat)
+- Mandiri: cuci tangan 6 langkah (visual)
+
+Hari 2
+
+- Bahasa: instruksi 2 langkah (ambil… lalu taruh…)
+- MH: menggunting garis lurus tebal (A1: gunting adaptif / sobek)
+- MK: lempar tangkap bola besar 5×
+- SE: bermain berpasangan (bergantian)
+
+Hari 3
+
+- Bahasa: cerita pendek “makan sehat” + pilih gambar (sehat/tidak)
+- MH: meronce besar (sedotan/pasta) 5–10 buah
+- MK: lari–berhenti (kontrol) di tanda
+- Mandiri: rapikan alat makan mainan
+
+Hari 4
+
+- Bahasa: kosakata rasa (manis/asin/asam) lewat gambar
+- MH: kolase “piring sehat” (tempel potongan)
+- MK: lompat 2 kaki di 5 titik
+- SE: menunggu giliran saat tempel kolase
+
+Hari 5
+
+- Bahasa: review kosakata + permainan tebak gambar
+- MH: gambar wajah (mata-hidung-mulut) (A3: tambah telinga/alis)
+- MK: yoga anak 3 pose sederhana
+- Mandiri: checklist “aku bisa” (cuci tangan/rapi)
+
+### Minggu 3 (Tema: Warna & Bentuk) — fokus bahasa + klasifikasi
+
+Hari 1: cari benda warna merah di kelas + tempel lingkaran merah
+
+Hari 2: bentuk (lingkaran/segitiga) pakai playdough
+
+Hari 3: pola sederhana AB (merah-biru) dengan manik besar
+
+Hari 4: halang rintang warna (lompat ke warna yang disebut)
+
+Hari 5: proyek mini “poster warna” (kolase) + presentasi 1 kalimat
+
+### Minggu 4 (Tema: Teman & Emosi) — fokus sosial-emosional + review
+
+Hari 1: kartu emosi (senang/sedih/marah) + menamai emosi
+
+Hari 2: bermain peran “minta tolong” & “berbagi”
+
+Hari 3: permainan bergiliran (board game sederhana)
+
+Hari 4: review rutinitas (mandiri) + observasi ulang indikator fokus
+
+Hari 5: pameran portofolio mini (1 karya) + rapor ringkas
+
+---
+
+## 28) Paket konten pembelajaran (siap pakai) — Kelompok B (5–6 th)
+
+Tujuan: konten 4 minggu yang sedikit lebih menantang untuk B1/B2/B3, tetap berbasis bermain.
+
+### Prinsip diferensiasi
+
+- B1: sederhanakan langkah + lebih banyak latihan dasar
+- B2: standar
+- B3: tambah tantangan (pola lebih kompleks, peran pemimpin kecil, cerita lebih panjang)
+
+### Minggu 1 (Tema: Aku Siap Sekolah) — rutinitas + komunikasi
+
+Hari 1
+
+- Bahasa: cerita 6–8 halaman + anak menjawab 5W1H sederhana (dibantu)
+- MH: menulis/menjiplak nama (2–5 huruf) (B1: huruf putus-putus)
+- MK: permainan aturan “lampu merah–lampu hijau”
+- Mandiri: rutinitas 3 langkah (tas–sepatu–baris)
+
+Hari 2
+
+- Bahasa: menceritakan gambar 3 kalimat (awal–tengah–akhir)
+- MH: gunting garis lengkung sederhana
+- MK: keseimbangan 10 detik + jalan mundur 5 langkah
+- SE: kerja kelompok 3 anak (menyusun balok sesuai contoh)
+
+Hari 3
+
+- Bahasa: kosakata ruang (atas/bawah/depan/belakang) lewat permainan
+- MH: pola garis (lurus–lengkung–zigzag) lebih rapat
+- MK: lempar tangkap bola sedang 10×
+- Mandiri: merapikan area (dengan pembagian tugas)
+
+Hari 4
+
+- Bahasa: permainan rima/awal huruf (bunyi awal sederhana)
+- MH: kolase bentuk (lingkaran/segitiga/persegi) rapi
+- MK: halang rintang 4 pos
+- SE: latihan menunggu giliran 2 menit (timer)
+
+Hari 5
+
+- Bahasa: “show and tell” 30–60 detik (benda favorit)
+- MH: menulis 3 kata sederhana (opsional) atau meniru kata pada kartu
+- MK: permainan tim (estafet)
+- Mandiri: review minggu + portofolio
+
+### Minggu 2 (Tema: Cerita & Bahasa) — pra-literasi (tanpa tekanan)
+
+Hari 1: urutkan 3 gambar cerita (sequence)
+
+Hari 2: cari huruf di lingkungan (hunt) 5 huruf
+
+Hari 3: permainan suku kata (tepuk) untuk 5 kata
+
+Hari 4: buat buku mini 1 halaman (gambar + 1 kalimat dikte)
+
+Hari 5: presentasi buku mini + refleksi
+
+### Minggu 3 (Tema: Angka & Pola) — pra-numerasi melalui bermain
+
+Hari 1: hitung benda 1–10 + cocokkan kartu angka
+
+Hari 2: pola ABC sederhana (warna/bentuk)
+
+Hari 3: bandingkan banyak–sedikit + lebih besar–lebih kecil (visual)
+
+Hari 4: permainan papan angka (melangkah sesuai dadu)
+
+Hari 5: proyek mini “toko-tokoan” (uang mainan) + peran
+
+### Minggu 4 (Tema: Sains kecil) — observasi + bahasa
+
+Hari 1: benda tenggelam–mengapung (2–3 contoh)
+
+Hari 2: campur warna (primer → sekunder)
+
+Hari 3: tanam biji (kapas) + catat gambar pertumbuhan
+
+Hari 4: review rutinitas + observasi ulang indikator fokus
+
+Hari 5: pameran mini “hasil sains” + rapor ringkas
+
+---
+
+## 29) Lampiran lembar kerja (LK) — template siap cetak (ringkas)
+
+Catatan: LK TK harus sederhana, visual, dan tidak berlebihan.
+
+### LK-1 (Kelompok A): Garis tebal
+
+- Halaman: 1
+- Isi: 6 baris garis lurus + 4 baris zigzag (tebal)
+
+### LK-2 (Kelompok A): Tempel bentuk
+
+- Halaman: 1
+- Isi: tempel 6 lingkaran besar pada titik
+
+### LK-3 (Kelompok B): Urutkan cerita 3 gambar
+
+- Halaman: 1
+- Isi: 3 gambar acak + kotak urutan 1–2–3
+
+### LK-4 (Kelompok B): Pola warna
+
+- Halaman: 1
+- Isi: pola AB dan ABC (kosongkan 6 slot)
+
+---
+
+## 30) Paket konten lanjutan 4 minggu berikutnya (Week-5 s.d. Week-8)
+
+Tujuan: setelah 4 minggu adaptasi awal, sekolah punya **konten 4 minggu lanjutan** yang tetap bisa dipakai untuk leveling A1/A2/A3 dan B1/B2/B3.
+
+### Prinsip
+
+- Week-5 s.d. Week-8 menekankan: konsistensi rutinitas, proyek mini, dan penguatan bahasa-kognitif lewat bermain.
+- Setiap minggu tetap pilih 4 aktivitas/hari (Bahasa, MH, MK, SE/Mandiri).
+
+---
+
+## 31) Konten Week-5 s.d. Week-8 — Kelompok A (4–5 th)
+
+### Week-5 (Tema: Rumah & Keluargaku)
+
+Hari 1: cerita keluarga + sebut 2 anggota keluarga; kolase rumah; permainan “jalan ke kamar”; latihan merapikan sudut main
+
+Hari 2: permainan peran keluarga (roleplay); meronce besar; lompat jejak kaki; berbagi peran
+
+Hari 3: kartu benda rumah (pilih gambar); jiplak bentuk rumah; halang rintang “antar barang”; minta tolong dengan kalimat pendek
+
+Hari 4: nyanyi “keluargaku”; gunting-tempel jendela; lempar bola ke keranjang; tunggu giliran
+
+Hari 5: show-and-tell foto (opsional); gambar rumah 3 bagian; yoga anak; review portofolio
+
+### Week-6 (Tema: Hewan)
+
+Hari 1: tebak suara hewan; tempel bulu/kertas tekstur; jalan seperti hewan; aturan “stop-go”
+
+Hari 2: cerita hewan + pertanyaan apa/di mana; jiplak jejak; lempar tangkap; merapikan alat
+
+Hari 3: pilih hewan favorit + 1 kalimat; kolase hewan; lari zigzag; kerja kelompok 2 anak
+
+Hari 4: kosakata besar-kecil; gunting garis sederhana; halang rintang; menenangkan diri (napas 3×)
+
+Hari 5: pameran mini karya hewan; foto portofolio; permainan tim; refleksi 1 kalimat
+
+### Week-7 (Tema: Transportasi)
+
+Hari 1: cerita kendaraan; tempel roda; permainan “lampu merah–hijau”; antri
+
+Hari 2: instruksi 2 langkah (ambil–taruh) dengan kendaraan mainan; jiplak garis jalan; lompat 5 titik; rapikan area
+
+Hari 3: tebak kendaraan (bunyi); kolase rambu; jalan keseimbangan; minta izin/permisi
+
+Hari 4: nyanyi kendaraan; gunting-tempel tiket; estafet bawa balok; kerja kelompok
+
+Hari 5: proyek mini “kota-kota’an” (karpet); gambar rute; review rutinitas; portofolio
+
+### Week-8 (Tema: Alam & Cuaca) + Review
+
+Hari 1: kartu cuaca; lukis kapas-awan; jalan cepat-lambat; emosi saat hujan/panas
+
+Hari 2: cerita “hari hujan”; tempel payung; lompat genangan (kertas); kemandirian (pakai jaket)
+
+Hari 3: eksperimen sederhana (air-es) (lihat B juga); jiplak tetes hujan; halang rintang; aturan kelas
+
+Hari 4: review tema; karya bebas; observasi ulang indikator fokus; rapor ringkas draft
+
+Hari 5: pameran portofolio 2 karya + rapor ringkas + rekomendasi rumah
+
+---
+
+## 32) Konten Week-5 s.d. Week-8 — Kelompok B (5–6 th)
+
+### Week-5 (Tema: Keluargaku)
+
+Hari 1: cerita + urutkan 3 gambar; tulis nama anggota keluarga (B1: tracing); permainan aturan; tugas mandiri 1 langkah
+
+Hari 2: menceritakan foto 3–4 kalimat; gunting pola sederhana; halang rintang 4 pos; kerja kelompok 3 anak
+
+Hari 3: kosakata profesi; kolase “keluarga”; lempar tangkap 10×; tunggu giliran 2–3 menit
+
+Hari 4: permainan rima nama; pola AB/ABC dengan bentuk; yoga; refleksi “aku bisa …”
+
+Hari 5: show-and-tell + 1 pertanyaan teman; proyek mini poster keluarga; portofolio
+
+### Week-6 (Tema: Hewan & Habitat)
+
+Hari 1: klasifikasi hewan (darat/air/udara); tulis 3 kata hewan; lari zigzag; aturan main
+
+Hari 2: urutkan cerita 4 gambar; gunting-tempel habitat; keseimbangan 10–15 detik; empati (rawat hewan)
+
+Hari 3: bunyi awal huruf dari nama hewan; pola jejak (ABC); estafet; negosiasi saat main
+
+Hari 4: buku mini 1 halaman (gambar + 1 kalimat dikte/meniru); lempar ke target; merapikan
+
+Hari 5: presentasi buku mini; refleksi; portofolio
+
+### Week-7 (Tema: Transportasi & Aturan)
+
+Hari 1: cerita rambu lalu lintas; tracing kata “STOP”; permainan lampu lalu lintas; disiplin antri
+
+Hari 2: peta rute sederhana (rumah–sekolah); gunting bentuk rambu; halang rintang; kerja kelompok
+
+Hari 3: hitung roda (2/4) + cocokkan angka; pola warna rambu; lempar tangkap; tanggung jawab alat
+
+Hari 4: roleplay “naik kendaraan umum”; tulis 1 kalimat; yoga; komunikasi sopan
+
+Hari 5: proyek mini “kota-kota’an” + cerita 3 kalimat; portofolio
+
+### Week-8 (Tema: Sains kecil & Cuaca) + Review
+
+Hari 1: eksperimen air-es (mencair) + gambar perubahan; tulis 1–2 kata; motorik kasar; refleksi
+
+Hari 2: campur warna + prediksi; pola warna; permainan tim; kerja sama
+
+Hari 3: tanam biji + urutkan langkah; catatan gambar; halang rintang; kemandirian
+
+Hari 4: observasi ulang indikator fokus + tes ulang ringkas (lihat Bagian 33)
+
+Hari 5: pameran mini + rapor ringkas + rekomendasi rumah
+
+---
+
+## 33) “Tes ulang ringkas” TK/PAUD (Week-4 dan Week-8) — template
+
+Catatan: TK/PAUD tidak memakai tes akademik; ini **observasi terstruktur 15–20 menit** untuk melihat perubahan.
+
+### Item observasi (pilih 6–8 item)
+
+- SE: berpisah dari orang tua / menunggu giliran
+- Mandiri: merapikan mainan / cuci tangan berurutan
+- Bahasa: mengikuti instruksi 2 langkah / menceritakan gambar
+- MH: gunting garis / meronce
+- MK: lompat 2 kaki / keseimbangan 10 detik
+
+### Skor
+
+- Pakai rubrik 1–4 yang sama (Bagian 16) + catatan objektif 1 kalimat.
+
+---
+
+## 34) Bank aktivitas per domain (siap pilih 10 menit) — untuk A1/B1
+
+Gunakan untuk intervensi mikro 10–15 menit/hari.
+
+### 34.1 Bahasa
+
+- Kotak instruksi 2 langkah (ambil–taruh) 5 kali
+- Cerita gambar: anak sebut 3 benda + 1 aksi
+
+### 34.2 Motorik halus
+
+- Jepit baju: pindahkan 10 jepit
+- Meronce besar: 10 manik
+
+### 34.3 Motorik kasar
+
+- Jalan keseimbangan 3 putaran
+- Lempar bola ke target 5 kali
+
+### 34.4 Sosial-emosional
+
+- Kartu emosi: pilih emosi hari ini + 1 alasan (dibantu)
+- Latihan “minta tolong” (kalimat pendek)
+
+### 34.5 Kemandirian
+
+- Rutinitas 3 langkah (tas–sepatu–baris)
+- Merapikan 2 menit dengan timer

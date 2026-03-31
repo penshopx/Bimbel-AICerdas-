@@ -1,0 +1,1376 @@
+# Implementasi — Leveling Sekolah Dasar (SD) (End-to-End)
+
+<aside>
+🎯
+
+Dokumen ini adalah contoh implementasi lengkap (siap pakai) untuk **Sekolah Dasar (SD)** dengan pola yang sama seperti template utama.
+
+</aside>
+
+## 1) Parameter Jenjang (isi utama)
+
+- Jenjang: SD
+- Satuan pendidikan: (Nama SD)
+- Tahun ajaran: (contoh: 2026/2027)
+- Semester: Ganjil/Genap
+- Kelas yang diterapkan: (mis. Kelas 1–6 atau pilih kelas tertentu)
+- Jumlah rombel: (…)
+- Jumlah peserta per rombel: (…)
+- Durasi per JP: (mis. 35 menit)
+- Jadwal literasi & numerasi: (mis. 4x/minggu)
+- Mode: Tatap muka / blended
+
+### Target akhir semester (ringkas)
+
+- Literasi: kemampuan membaca/pemahaman meningkat sesuai capaian kelas
+- Numerasi: penguasaan bilangan & operasi sesuai capaian kelas
+- Sikap belajar: fokus, disiplin, kemandirian tugas
+
+---
+
+## 2) Model Leveling SD (praktis & aman)
+
+Catatan penting: untuk SD, leveling sebaiknya **tidak mengubah kelas administratif**, tetapi digunakan untuk:
+
+- penentuan **sub-level program** (A/B/C) per kompetensi (literasi/numerasi), dan
+- penentuan **intervensi 4–8 minggu**.
+
+### 2.1 Struktur level
+
+- Level utama: Kelas administratif (1–6)
+- Sub-level per kompetensi (opsional tapi sangat disarankan):
+    - Literasi: L1 (dukungan intensif) / L2 (reguler) / L3 (enrichment)
+    - Numerasi: N1 / N2 / N3
+
+### 2.2 Input leveling (wajib)
+
+- Rapor semester sebelumnya
+- Asesmen diagnostik awal (literasi & numerasi)
+- Observasi guru 1 minggu pertama (sikap belajar)
+
+---
+
+## 3) Asesmen diagnostik awal (instrumen contoh)
+
+Durasi total ideal 30–45 menit/peserta (bisa dibagi 2 sesi).
+
+### 3.1 Literasi (contoh)
+
+- Membaca nyaring 1 menit (untuk kelas rendah) / membaca diam 5 menit (kelas tinggi)
+- 5 soal pemahaman:
+    - 2 literal
+    - 2 inferensi sederhana
+    - 1 kosakata
+- Skor akhir literasi:  ***/***
+
+### 3.2 Numerasi (contoh)
+
+- 10–15 soal campuran sesuai kelas:
+    - 40% operasi bilangan
+    - 30% soal cerita
+    - 20% data/grafik sederhana
+    - 10% geometri/ukur
+- Skor akhir numerasi:  ***/***
+
+### 3.3 Sikap belajar (observasi minggu 1)
+
+Gunakan checklist 1–4:
+
+- Fokus saat instruksi
+- Menyelesaikan tugas
+- Kemandirian (minta bantuan secara tepat)
+
+---
+
+## 4) Rubrik & ambang batas (decision rule)
+
+Sesuaikan ambang dengan kebijakan sekolah, tetapi gunakan pola yang konsisten.
+
+### 4.1 Kategori literasi (contoh)
+
+- L3 (Enrichment): ≥ 85%
+- L2 (Reguler): 60–84%
+- L1 (Dukungan intensif): < 60%
+
+### 4.2 Kategori numerasi (contoh)
+
+- N3 (Enrichment): ≥ 85%
+- N2 (Reguler): 60–84%
+- N1 (Dukungan intensif): < 60%
+
+### 4.3 Aturan prioritas
+
+- Jika L1 atau N1, wajib ada rencana intervensi 4 minggu.
+- Jika sikap belajar rendah (≤ 2), tambahkan intervensi kebiasaan belajar.
+
+---
+
+## 5) Output leveling (wajib)
+
+- Rekap peserta per kelas: kategori L1/L2/L3 dan N1/N2/N3
+- Daftar peserta prioritas (L1 dan/atau N1)
+- Rencana intervensi 4 minggu per peserta/kelompok
+- Tanggal review ulang (minggu ke-4 dan/atau ke-8)
+
+---
+
+## 6) Intervensi 4 minggu (template)
+
+Pilih fokus sedikit tapi konsisten.
+
+### 6.1 Intervensi Literasi (L1) — contoh paket 15 menit/hari
+
+- Fokus: fonik/kelancaran (kelas rendah) atau pemahaman (kelas tinggi)
+- Format:
+    - 5 menit: membaca terpandu
+    - 5 menit: latihan kosakata
+    - 5 menit: tanya-jawab 3 soal
+- Target minggu 4: naik 1 level (dari L1 → L2) atau peningkatan skor ≥ X poin
+
+### 6.2 Intervensi Numerasi (N1) — contoh paket 15 menit/hari
+
+- Fokus: bilangan & operasi dasar
+- Format:
+    - 5 menit: flash card/latihan cepat
+    - 10 menit: soal bertahap + koreksi langsung
+- Target minggu 4: peningkatan akurasi operasi dasar
+
+### 6.3 Intervensi sikap belajar (opsional)
+
+- Rutinitas 3 langkah: dengar instruksi → kerjakan → cek sendiri
+- Reward sederhana berbasis konsistensi (bukan nilai)
+
+---
+
+## 7) Modul ajar contoh (2 modul siap pakai)
+
+### Modul 1 — Literasi: Membaca & Menjawab (45 menit)
+
+- Level: Semua kelas (sesuaikan teks)
+- Tujuan:
+    - Menemukan ide pokok (kelas tinggi) / menjawab pertanyaan literal (kelas rendah)
+- Aktivitas:
+    1. Pemantik (5’): prediksi isi bacaan dari judul
+    2. Membaca (15’): terpandu/mandiri
+    3. Latihan (15’): 5 soal pemahaman
+    4. Refleksi (10’): 1 kalimat ringkasan
+- Diferensiasi:
+    - L1: teks lebih pendek + baca terpandu
+    - L3: tugas ringkasan lebih panjang / inferensi lebih sulit
+
+### Modul 2 — Numerasi: Soal cerita (45 menit)
+
+- Tujuan:
+    - Mengubah soal cerita menjadi operasi matematika yang benar
+- Aktivitas:
+    1. Contoh bersama (10’)
+    2. Latihan bertahap (20’)
+    3. Diskusi jawaban (10’)
+    4. Exit ticket 1 soal (5’)
+- Diferensiasi:
+    - N1: angka kecil + alat bantu
+    - N3: variasi konteks & multi-step
+
+---
+
+## 8) Monitoring mingguan & review ulang
+
+### 8.1 Monitoring mingguan (kelas)
+
+- Kehadiran
+- Progres L1/N1 (berapa sesi intervensi terlaksana)
+- Catatan 5 peserta prioritas
+
+### 8.2 Review minggu ke-4
+
+- Tes ulang ringkas (literasi 10 menit, numerasi 10 menit)
+- Keputusan:
+    - tetap intervensi / naik kategori / enrichment
+
+---
+
+## 9) Template siap-copas — Rekap Leveling (format tabel)
+
+| Nama | Kelas | Skor Lit | Kategori Lit | Skor Num | Kategori Num | Sikap belajar | Rencana 4 minggu | Tgl review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (contoh) Budi | 3 | 55% | L1 | 70% | N2 | 2 | Literasi 15’/hari + kebiasaan belajar | Week-4 |
+
+---
+
+## 10) Komunikasi orang tua (template singkat)
+
+- Ringkasan: (nama) membutuhkan penguatan pada (literasi/numerasi) agar lebih nyaman mengikuti pelajaran.
+- Program 4 minggu: latihan singkat 10–15 menit/hari di sekolah.
+- Dukungan rumah (2 kegiatan):
+    1. Membaca bersama 10 menit + 3 pertanyaan
+    2. Latihan soal cerita 5 menit (angka kecil)
+- Review ulang: minggu ke-4.
+
+---
+
+## 11) Safeguarding & etika (wajib)
+
+- Leveling SD digunakan untuk diferensiasi, bukan memberi label permanen.
+- Komunikasi ke orang tua fokus pada “rencana dukungan” dan progres.
+- Keputusan kategori berbasis bukti (skor + observasi), bukan opini.
+
+---
+
+## 12) Template siap-copas — Lembar Diagnostik (per peserta)
+
+### Identitas
+
+- Nama:
+- Kelas:
+- Rombel:
+- Tanggal:
+- Penguji:
+
+### Skor & catatan
+
+- Literasi:  ***/***  (___%)
+    - Catatan 1 kalimat:
+- Numerasi:  ***/***  (___%)
+    - Catatan 1 kalimat:
+- Sikap belajar (1–4): __
+    - Catatan 1 kalimat:
+
+### Keputusan
+
+- Kategori Literasi: L1 / L2 / L3
+- Kategori Numerasi: N1 / N2 / N3
+- Program 4 minggu: (Remedial literasi / remedial numerasi / kebiasaan belajar / enrichment)
+- Tanggal review ulang:
+
+---
+
+## 13) SOP pelaksanaan leveling SD (H-7 s.d. minggu ke-8)
+
+### Tahap A — Persiapan (H-7 s.d. H-1)
+
+- Finalisasi instrumen diagnostik + kunci/rubrik
+- Susun jadwal tes per kelas
+- Siapkan rekap leveling (Bagian 9)
+
+### Tahap B — Tes diagnostik (Minggu 1)
+
+- Laksanakan tes literasi & numerasi
+- Skor & input rekap
+- Observasi sikap belajar (3 indikator) selama 1 minggu
+
+### Tahap C — Rapat leveling (akhir Minggu 1 / awal Minggu 2)
+
+- Tetapkan kategori L & N
+- Tetapkan daftar prioritas (L1/N1)
+- Tetapkan rencana intervensi 4 minggu + tanggal review
+
+### Tahap D — Intervensi 4 minggu (Minggu 2–5)
+
+- Jalankan intervensi harian 10–15 menit (literasi/numerasi)
+- Catat progres mingguan
+
+### Tahap E — Review ulang (Minggu 6)
+
+- Tes ulang ringkas (20 menit)
+- Keputusan: naik kategori / lanjut intervensi / enrichment
+
+### Tahap F — Konsolidasi (Minggu 7–8)
+
+- Perkuat modul inti
+- PDCA: revisi instrumen, ambang batas, dan strategi
+
+---
+
+## 14) Program 4 minggu (contoh jadwal intervensi L1/N1)
+
+Gunakan sebagai contoh implementasi cepat.
+
+### Minggu 1 — Diagnostik & pemetaan
+
+- Tes diagnostik + rekap
+- Kelompokkan: L1/L2/L3 dan N1/N2/N3
+
+### Minggu 2 — Intervensi dasar
+
+- L1: membaca terpandu + kosakata (15’/hari)
+- N1: operasi dasar + koreksi langsung (15’/hari)
+
+### Minggu 3 — Latihan terstruktur
+
+- L1: pemahaman (siapa/apa/kapan/dimana/mengapa)
+- N1: soal cerita 1 langkah
+
+### Minggu 4 — Aplikasi
+
+- L1: ringkasan 1–2 kalimat (kelas rendah) / paragraf pendek (kelas tinggi)
+- N1: soal cerita 2 langkah (bertahap)
+
+### Minggu 5 — Review & penyesuaian
+
+- Tes ulang ringkas + keputusan
+
+---
+
+## 15) Rubrik ringkas (contoh)
+
+### 15.1 Literasi — Pemahaman bacaan (4 level)
+
+- 4: Menjawab ≥ 80% benar + mampu menjelaskan alasan 1 jawaban
+- 3: Menjawab 60–79% benar
+- 2: Menjawab 40–59% benar, perlu bimbingan
+- 1: Menjawab < 40% benar
+
+### 15.2 Numerasi — Soal cerita (4 level)
+
+- 4: Memilih operasi tepat, langkah jelas, jawaban benar
+- 3: Operasi tepat, ada 1 kesalahan hitung kecil
+- 2: Bingung memilih operasi, perlu contoh/pemandu
+- 1: Tidak dapat memulai / jawaban acak
+
+---
+
+## 16) KPI minimum SD (monitoring sekolah)
+
+- Cakupan diagnostik: % peserta yang sudah tes minggu 1
+- Cakupan intervensi: % peserta L1/N1 yang menjalani ≥ 3 sesi/minggu
+- Dampak minggu 4/6: % peserta L1→L2 dan/atau N1→N2
+- Kehadiran: rata-rata kehadiran peserta prioritas
+
+---
+
+## 17) Risk register (risiko umum + mitigasi) — SD
+
+1. Risiko: Tes diagnostik terlalu sulit/mudah
+    - Mitigasi: pilot 10 peserta, perbaiki tingkat kesulitan
+2. Risiko: Guru kesulitan menjalankan intervensi harian
+    - Mitigasi: 10–15 menit saja, fokus 1 skill per minggu
+3. Risiko: Orang tua merasa anak “dicap”
+    - Mitigasi: gunakan bahasa “program penguatan 4 minggu” dan tunjukkan bukti progres
+
+---
+
+## 18) Blueprint sistem Notion (opsional) — versi SD
+
+Jika ingin dibuat sistem, gunakan 4 database inti (mirip template utama):
+
+- Peserta SD (kelas, kategori L/N, tanggal review)
+- Asesmen (diagnostik, formatif, sumatif)
+- Hasil Asesmen (per peserta)
+- Modul Ajar (unit/intervensi)
+
+---
+
+## 19) Paket artefak/bukti belajar (minimum) — SD
+
+Tujuan: ada bukti konkret untuk komunikasi orang tua dan evaluasi dampak intervensi.
+
+### Minimum per 4 minggu (untuk peserta L1/N1)
+
+- Bukti 1 (Literasi): lembar jawaban pemahaman (minggu 2) + skor
+- Bukti 2 (Literasi): ringkasan/cerita pendek (minggu 4) + rubrik
+- Bukti 3 (Numerasi): lembar latihan operasi (minggu 2) + akurasi
+- Bukti 4 (Numerasi): soal cerita bertahap (minggu 4) + rubrik
+
+### Format label bukti (standar)
+
+- Nama:
+- Kelas:
+- Kompetensi: Literasi / Numerasi
+- Minggu ke-:
+- Skor/rubrik:
+- Catatan 1 kalimat:
+
+---
+
+## 20) Template monitoring mingguan (siap copas)
+
+### Monitoring Minggu ke- ***(Kelas*** )
+
+- Target minggu ini (literasi/numerasi):
+- Sesi intervensi terlaksana:
+    - Literasi: __ kali
+    - Numerasi: __ kali
+- 5 peserta prioritas (nama + progres 1 kalimat):
+    1. 
+    2. 
+    3. 
+    4. 
+    5. 
+- Masalah utama minggu ini:
+- Rencana perbaikan minggu depan:
+
+---
+
+## 21) PDCA bulanan (template)
+
+### PDCA — (bulan) — (kelas/level)
+
+- Data ringkas:
+    - Jumlah peserta L1:
+    - Jumlah peserta N1:
+    - % sesi intervensi terlaksana:
+    - % L1→L2 dan/atau N1→N2:
+- Yang berjalan baik (2 poin):
+    1. 
+    2. 
+- Hambatan utama (akar masalah singkat):
+- Perbaikan yang diputuskan:
+    - Perbaikan instrumen diagnostik:
+    - Perbaikan strategi intervensi:
+    - Perbaikan jadwal/operasional:
+- PIC & deadline:
+- Bukti implementasi:
+
+---
+
+## 22) Checklist harian guru (operasional 10 menit)
+
+### Setiap hari (pilih 5 peserta fokus)
+
+- [ ]  Cek kehadiran & kesiapan belajar
+- [ ]  Catat 1 bukti literasi/numerasi (skor latihan cepat / catatan 1 kalimat)
+- [ ]  Beri intervensi mikro 10–15 menit (jika jadwal)
+
+### Akhir minggu
+
+- [ ]  Update monitoring mingguan (Bagian 20)
+- [ ]  Pilih 1 strategi yang efektif & 1 yang perlu diubah
+- [ ]  Tentukan fokus minggu depan
+
+---
+
+## 23) Paket pelatihan singkat untuk guru (60 menit)
+
+Tujuan: menyamakan standar, menurunkan bias, dan mempercepat implementasi.
+
+1. (10’) Prinsip leveling SD (diferensiasi, bukan label)
+2. (15’) Cara memberi skor diagnostik + ambang L/N
+3. (15’) Latihan kalibrasi rubrik (2 contoh jawaban literasi + 2 numerasi)
+4. (10’) Menulis catatan objektif (1 kalimat) + contoh
+5. (10’) SOP Minggu 1–6 + komunikasi orang tua
+
+---
+
+## 24) Template rapat leveling (30 menit)
+
+### Agenda
+
+1. Ringkasan hasil diagnostik (5’)
+2. Tetapkan daftar prioritas (L1/N1) (10’)
+3. Tetapkan rencana intervensi 4 minggu (10’)
+4. Tetapkan tanggal review & pesan orang tua (5’)
+
+### Output
+
+- Rekap final kategori L/N
+- Daftar prioritas + jadwal intervensi
+- Tanggal review ulang
+
+---
+
+## 25) Lampiran — contoh paket instrumen diagnostik (skeleton siap pakai)
+
+Catatan: ini kerangka agar sekolah tidak mulai dari nol. Sesuaikan dengan capaian kurikulum kelas masing-masing.
+
+### 25.1 Paket Literasi Kelas 1–2 (15 menit)
+
+- Bagian A (membaca nyaring, 1 menit)
+    - Skor kelancaran: jumlah kata benar/menit
+    - Skor akurasi: salah baca/skip
+- Bagian B (pemahaman, 5 soal)
+    1. Siapa tokoh utama?
+    2. Apa yang terjadi di awal cerita?
+    3. Di mana kejadian berlangsung?
+    4. Mengapa tokoh melakukan itu? (pilih 1 alasan)
+    5. Kosakata: arti kata (pilih 1)
+
+### 25.2 Paket Literasi Kelas 3–4 (20 menit)
+
+- Baca teks 250–350 kata
+- 8 soal pemahaman:
+    - 3 literal
+    - 3 inferensi sederhana
+    - 2 kosakata/ide pokok
+
+### 25.3 Paket Literasi Kelas 5–6 (20 menit)
+
+- Baca teks 400–600 kata
+- 10 soal pemahaman:
+    - 3 literal
+    - 4 inferensi
+    - 2 ide pokok/simpulan
+    - 1 opini vs fakta
+
+---
+
+### 25.4 Paket Numerasi Kelas 1–2 (15 menit)
+
+- 10 soal operasi sederhana (penjumlahan/pengurangan)
+- 2 soal cerita 1 langkah
+- 3 soal pola/bentuk sederhana
+
+### 25.5 Paket Numerasi Kelas 3–4 (20 menit)
+
+- 6 soal operasi (tambah/kurang/kali/bagi dasar)
+- 4 soal cerita 1 langkah
+- 3 soal pecahan sederhana (mengenal)
+- 2 soal data/grafik sederhana
+
+### 25.6 Paket Numerasi Kelas 5–6 (20 menit)
+
+- 6 soal operasi campuran
+- 4 soal cerita 2 langkah
+- 3 soal pecahan/desimal/persen (dasar)
+- 2 soal interpretasi data
+
+---
+
+## 26) Paket komunikasi orang tua (3 versi pesan)
+
+Gunakan sesuai kebutuhan agar tidak menimbulkan kesan “pelabelan”.
+
+### 26.1 Pesan untuk L1/N1 (butuh penguatan)
+
+- Ringkasan: (nama) memerlukan program penguatan terarah 4 minggu pada (literasi/numerasi).
+- Tujuan: supaya lebih nyaman mengikuti pembelajaran reguler.
+- Pola: 10–15 menit/hari di sekolah + 2 kegiatan rumah sederhana.
+- Review: (tanggal minggu ke-4).
+
+### 26.2 Pesan untuk L2/N2 (reguler)
+
+- Ringkasan: (nama) berada di jalur reguler.
+- Fokus: menjaga konsistensi dan kebiasaan belajar.
+- Review: (tanggal).
+
+### 26.3 Pesan untuk L3/N3 (enrichment)
+
+- Ringkasan: (nama) siap tantangan tambahan (enrichment).
+- Bentuk: proyek mini/soal HOTS bertahap (tanpa membebani).
+- Review: (tanggal).
+
+---
+
+## 27) Template rapor ringkas (per 4 minggu)
+
+### Rapor Ringkas — (Nama) — Kelas ___
+
+- Status program: L__ / N__
+- Ringkasan progres (2–3 kalimat):
+- Bukti utama:
+    - Literasi: (tautan/lembar)
+    - Numerasi: (tautan/lembar)
+- Rekomendasi 2 minggu ke depan:
+    1. 
+    2. 
+- Jadwal review berikutnya:
+
+---
+
+## 28) Bank intervensi cepat (siap pilih) — SD
+
+Tujuan: guru tinggal memilih sesuai kebutuhan, tanpa merancang dari nol.
+
+### 28.1 Bank Literasi (L1)
+
+1. Kelancaran membaca (kelas 1–2)
+    - 5’ membaca nyaring terpandu (teks pendek)
+    - 5’ pengulangan kata sulit
+    - 5’ baca ulang (target lebih lancar)
+2. Kosakata tematik (kelas 1–6)
+    - 5 kata baru/minggu → gunakan dalam 3 kalimat
+3. Pemahaman bacaan (kelas 3–6)
+    - Latihan 5W1H (siapa/apa/kapan/dimana/mengapa/bagaimana)
+    - Ringkasan 1–3 kalimat
+
+### 28.2 Bank Numerasi (N1)
+
+1. Operasi dasar akurasi (kelas 1–4)
+    - 10 soal cepat/hari + koreksi langsung
+2. Soal cerita 1 langkah (kelas 2–6)
+    - Identifikasi kata kunci → pilih operasi → hitung
+3. Pecahan/desimal dasar (kelas 4–6)
+    - Representasi gambar → konversi sederhana
+
+### 28.3 Bank kebiasaan belajar (untuk sikap belajar ≤ 2)
+
+1. Rutinitas 3 langkah (dengar → kerjakan → cek)
+2. Time box 10 menit (tugas kecil, selesai cepat)
+3. Checklist tugas harian (1 lembar)
+
+---
+
+## 29) Paket enrichment (L3/N3) — contoh tanpa membebani
+
+Tujuan: memberi tantangan, bukan menambah PR.
+
+### 29.1 Enrichment literasi
+
+- Proyek mini “Ringkas & presentasi” (1 minggu)
+    - Pilih 1 bacaan → buat ringkasan 1 paragraf → presentasi 2 menit
+- Tantangan kosakata: 10 kata baru + contoh kalimat
+
+### 29.2 Enrichment numerasi
+
+- Proyek mini “Matematika di kehidupan” (1 minggu)
+    - Survey kecil (mis. pengeluaran jajan/transport) → buat grafik sederhana → simpulan
+- Tantangan multi-step: 3 soal cerita bertingkat
+
+---
+
+## 30) Dashboard ringkas (untuk kepala sekolah/kurikulum)
+
+Gunakan ini sebagai tampilan 1 halaman.
+
+### 30.1 Angka yang ditampilkan (mingguan)
+
+- Total peserta per kelas
+- Jumlah & % L1, N1
+- % sesi intervensi terlaksana (target minimal 75%)
+- Tren hasil tes ulang (minggu 4/6)
+
+### 30.2 Keputusan manajemen (berdasarkan data)
+
+- Tambah jam intervensi jika % sesi terlaksana < 60%
+- Perbaiki instrumen jika > 50% peserta masuk L1/N1 secara tidak wajar
+- Fokus pelatihan guru jika variasi skor antar guru terlalu tinggi
+
+---
+
+## 31) Safeguarding & etika tambahan (khusus SD)
+
+- Hindari publikasi kategori L/N di kelas (privat untuk guru & manajemen).
+- Jangan jadikan kategori sebagai hukuman; fokus pada strategi dukungan.
+- Pastikan ada jalur bagi siswa dengan kebutuhan khusus (rujuk SOP sekolah).
+
+---
+
+## 32) Paket konten pembelajaran SD (siap pakai) — 8 minggu
+
+Tujuan: ini adalah **konten sesi penguatan** (bukan hanya administrasi) untuk peserta L1 (literasi) dan N1 (numerasi), plus opsi enrichment L3/N3.
+
+### Format yang disarankan (praktis)
+
+- Frekuensi: 4×/minggu (2 sesi literasi + 2 sesi numerasi)
+- Durasi: 30–35 menit/sesi
+- Peserta: kelompok kecil 6–12 anak (atau rotasi)
+- Struktur sesi literasi (30–35’):
+    
+    1) (5’) pemanasan fonik/kelancaran/kosakata
+    
+    2) (15’) baca terpandu/mandiri (teks pendek)
+    
+    3) (10’) pemahaman (5W1H/ringkasan)
+    
+- Struktur sesi numerasi (30–35’):
+    
+    1) (5’) pemanasan fakta/operasi cepat
+    
+    2) (20’) latihan bertahap (konsep minggu ini)
+    
+    3) (5–10’) exit ticket + koreksi cepat
+    
+
+---
+
+## 33) Kurikulum penguatan 8 minggu — Kelas 1–2 (kelas rendah)
+
+### Literasi L1 (2×/minggu)
+
+Week-1: fonik dasar + kelancaran (membaca suku kata & kata sering muncul)
+
+Week-2: kelancaran + kosakata (kata benda/kerja sederhana)
+
+Week-3: pemahaman literal (siapa/apa/di mana) dari teks 2–4 kalimat
+
+Week-4: urutan cerita (awal–tengah–akhir) + 1 kalimat ringkasan
+
+Week-5: pemahaman (kapan/mengapa sederhana) + kosakata konteks
+
+Week-6: latihan membaca nyaring 1 menit + cek akurasi
+
+Week-7: cerita pendek + menjawab 5 pertanyaan campuran
+
+Week-8: tes ulang ringkas + portofolio (1 bacaan + 1 ringkasan)
+
+### Numerasi N1 (2×/minggu)
+
+Week-1: bilangan 1–20 (urut, bandingkan, lebih besar/kecil)
+
+Week-2: penjumlahan/pengurangan tanpa menyimpan (angka kecil)
+
+Week-3: penjumlahan/pengurangan dengan menyimpan (bertahap)
+
+Week-4: soal cerita 1 langkah (model gambar/garis bilangan)
+
+Week-5: nilai tempat (puluhan–satuan) + strategi hitung
+
+Week-6: pengukuran sederhana (panjang/berat) lewat benda nyata
+
+Week-7: data sederhana (piktogram/tabel) + 3 pertanyaan
+
+Week-8: tes ulang ringkas + portofolio (1 lembar soal cerita)
+
+---
+
+## 34) Kurikulum penguatan 8 minggu — Kelas 3–4 (kelas tengah)
+
+### Literasi L1 (2×/minggu)
+
+Week-1: kelancaran membaca + kosakata (5 kata/minggu)
+
+Week-2: ide pokok paragraf (teks 1–2 paragraf)
+
+Week-3: 5W1H (siapa/apa/kapan/di mana) + bukti dari teks
+
+Week-4: inferensi sederhana (mengapa/bagaimana) + ringkasan 2 kalimat
+
+Week-5: kosakata (makna kata dari konteks) + sinonim sederhana
+
+Week-6: struktur teks (awal–masalah–solusi) untuk narasi
+
+Week-7: latihan 8 soal pemahaman campuran
+
+Week-8: tes ulang ringkas + portofolio (1 bacaan + 1 ringkasan)
+
+### Numerasi N1 (2×/minggu)
+
+Week-1: operasi dasar akurasi (tambah/kurang/kali/bagi dasar)
+
+Week-2: soal cerita 1 langkah (pilih operasi)
+
+Week-3: soal cerita 2 langkah (bertahap)
+
+Week-4: pecahan dasar (1/2, 1/3, 1/4) dengan gambar
+
+Week-5: pecahan sederhana (bandingkan) + konversi gambar
+
+Week-6: pengukuran (waktu & panjang) + soal konteks
+
+Week-7: data/grafik sederhana + inferensi 1 langkah
+
+Week-8: tes ulang ringkas + portofolio (1 set soal cerita)
+
+---
+
+## 35) Kurikulum penguatan 8 minggu — Kelas 5–6 (kelas tinggi)
+
+### Literasi L1 (2×/minggu)
+
+Week-1: kelancaran + kosakata akademik ringan (5–7 kata/minggu)
+
+Week-2: ide pokok + simpulan (teks 2–3 paragraf)
+
+Week-3: inferensi + bukti (kutip kalimat pendukung)
+
+Week-4: ringkasan 1 paragraf pendek (4–6 kalimat)
+
+Week-5: opini vs fakta + alasan (teks informatif)
+
+Week-6: struktur teks eksposisi sederhana (klaim–alasan)
+
+Week-7: latihan 10 soal pemahaman campuran
+
+Week-8: tes ulang ringkas + portofolio (1 bacaan + 1 ringkasan)
+
+### Numerasi N1 (2×/minggu)
+
+Week-1: operasi campuran akurasi (termasuk tanda kurung sederhana)
+
+Week-2: pecahan/desimal/persen (dasar) + representasi
+
+Week-3: soal cerita pecahan/persen (1 langkah)
+
+Week-4: soal cerita 2 langkah (campuran)
+
+Week-5: rasio/perbandingan sederhana (konteks)
+
+Week-6: data/grafik (mean/median dasar) + interpretasi
+
+Week-7: geometri/ukur (keliling/luas dasar) + soal konteks
+
+Week-8: tes ulang ringkas + portofolio (1 set soal cerita)
+
+---
+
+## 36) Template materi sesi (copas) — Literasi
+
+### Template teks pendek (guru isi)
+
+- Judul:
+- Teks (5–12 kalimat, sesuai kelas):
+- 5 pertanyaan:
+    1. 
+    2. 
+    3. 
+    4. 
+    5. 
+- Tugas ringkasan:
+    - Kelas 1–2: 1 kalimat
+    - Kelas 3–4: 2 kalimat
+    - Kelas 5–6: 1 paragraf
+
+### Bank pertanyaan pemahaman (pilih 5)
+
+- Literal: siapa/apa/di mana/kapan
+- Inferensi: mengapa/bagaimana
+- Kosakata: arti kata … (dari konteks)
+- Ide pokok: apa inti paragraf ini?
+- Simpulan: apa kesimpulan bacaan?
+
+---
+
+## 37) Template materi sesi (copas) — Numerasi
+
+### Template latihan bertahap (guru isi)
+
+- Konsep minggu ini:
+- Contoh bersama (1 soal):
+- Latihan 1 langkah (3 soal):
+- Latihan 2 langkah (2 soal):
+- Exit ticket (1 soal):
+
+### Bank “soal cerita 1 langkah” (template kalimat)
+
+- (Konteks kelas) ***_ memiliki** . Ia mendapat/kehilangan _*__. Berapa sekarang?
+- (Belanja) Harga ***_ adalah** . Ibu membeli _*__. Totalnya berapa?
+
+### Bank “soal cerita 2 langkah” (template kalimat)
+
+- ***_ memiliki** . Ia membagi menjadi _*__ bagian sama. Lalu  bagian diberikan. Sisa berapa?
+- Di kelas ada ***_ siswa.*** _ siswa ikut kegiatan A dan  ikut kegiatan B. Berapa yang tidak ikut?
+
+---
+
+## 38) Paket enrichment (konten) — L3/N3 (opsi 1×/minggu)
+
+### Literasi L3
+
+- Proyek mini 1 minggu: pilih 1 bacaan → buat ringkasan + 3 pertanyaan untuk teman
+
+### Numerasi N3
+
+- Proyek mini 1 minggu: kumpulkan data kelas (mis. hobi) → buat tabel/grafik → 3 simpulan
+
+---
+
+## 39) Contoh materi siap pakai — Literasi (teks + soal)
+
+Catatan: contoh ini bisa langsung dipakai untuk sesi penguatan; guru boleh menyesuaikan nama tokoh/konteks lokal.
+
+### 39.1 Kelas 1–2 (teks pendek 5–7 kalimat)
+
+Judul: “Ke Perpustakaan”
+
+Teks:
+
+1) Pagi ini Sari pergi ke perpustakaan sekolah.
+
+2) Sari membawa kartu anggota.
+
+3) Di rak buku, Sari melihat buku tentang hewan.
+
+4) Sari memilih buku kucing.
+
+5) Sari membaca pelan di kursi.
+
+6) Setelah selesai, Sari mengembalikan buku ke petugas.
+
+Pertanyaan (pilih 5):
+
+1. Siapa yang pergi ke perpustakaan?
+2. Sari membawa apa?
+3. Sari memilih buku tentang apa?
+4. Sari membaca di mana?
+5. Setelah selesai, Sari melakukan apa?
+
+Tugas ringkasan (1 kalimat):
+
+- Sari pergi ke perpustakaan.
+
+### 39.2 Kelas 3–4 (teks 2 paragraf)
+
+Judul: “Jadwal Piket Kelas”
+
+Teks:
+
+Paragraf 1: Di kelas 4, ada jadwal piket setiap hari. Piket bertugas menyapu lantai, merapikan meja, dan membuang sampah. Guru meminta semua siswa bekerja sama agar kelas nyaman.
+
+Paragraf 2: Hari Senin, Raka dan Dini mendapat tugas menyapu. Hari Selasa, Beni dan Sinta merapikan meja. Jika ada teman yang sakit, teman lain boleh membantu menggantikan.
+
+Pertanyaan:
+
+1. Apa tujuan ada jadwal piket?
+2. Sebutkan 2 tugas piket.
+3. Siapa yang menyapu pada hari Senin?
+4. Siapa yang merapikan meja pada hari Selasa?
+5. Apa yang dilakukan jika ada teman yang sakit?
+
+Tugas ringkasan (2 kalimat):
+
+- Di kelas 4 ada jadwal piket setiap hari. Jadwal piket membuat kelas tetap bersih dan nyaman.
+
+### 39.3 Kelas 5–6 (teks informatif 3 paragraf)
+
+Judul: “Mengurangi Sampah Plastik”
+
+Teks:
+
+Paragraf 1: Sampah plastik sulit terurai dan dapat mencemari sungai. Ketika plastik terbawa air, hewan di sungai bisa memakannya karena dikira makanan.
+
+Paragraf 2: Kita bisa mengurangi sampah plastik dengan membawa botol minum sendiri dan memakai tas kain. Di sekolah, siswa juga dapat memilah sampah organik dan anorganik.
+
+Paragraf 3: Jika kita melakukan kebiasaan kecil ini setiap hari, lingkungan akan lebih bersih. Selain itu, sekolah bisa menghemat biaya kebersihan karena sampah berkurang.
+
+Pertanyaan:
+
+1. Mengapa sampah plastik berbahaya bagi sungai?
+2. Sebutkan 2 cara mengurangi sampah plastik.
+3. Apa manfaat memilah sampah di sekolah?
+4. Tuliskan 1 simpulan dari bacaan.
+5. Menurut bacaan, mengapa sekolah bisa menghemat biaya?
+
+Tugas ringkasan (1 paragraf 4–6 kalimat):
+
+- Sampah plastik sulit terurai dan dapat mencemari sungai, sehingga berbahaya bagi hewan. Kita dapat mengurangi sampah plastik dengan membawa botol minum sendiri dan memakai tas kain. Di sekolah, sampah dapat dipilah menjadi organik dan anorganik. Jika kebiasaan kecil ini dilakukan setiap hari, lingkungan menjadi lebih bersih. Sampah yang berkurang juga dapat membantu sekolah menghemat biaya kebersihan.
+
+## 40) Contoh materi siap pakai — Numerasi (latihan bertahap)
+
+### 40.1 Kelas 1–2 (penjumlahan/pengurangan)
+
+Pemanasan (5 menit):
+
+- 8+2=__
+- 10-3=__
+- 6+4=__
+
+Latihan (pilih 6):
+
+1. 12+5=__
+2. 14-6=__
+3. 9+7=__
+4. 18-9=__
+5. 13+4=__
+6. 16-8=__
+
+Soal cerita (1 langkah):
+
+- Rani punya 12 kelereng. Rani diberi 5 kelereng lagi. Jumlah kelereng Rani sekarang __.
+
+Exit ticket:
+
+- 15-7=__
+
+### 40.2 Kelas 3–4 (soal cerita 1–2 langkah)
+
+Pemanasan:
+
+- 7×4=__
+- 36÷6=__
+
+Latihan 1 langkah:
+
+1. Ani punya 24 permen. Ani membagi sama banyak kepada 6 teman. Setiap teman mendapat __ permen.
+2. Di kelas ada 18 siswa. Datang 7 siswa lagi. Jumlah siswa menjadi __.
+
+Latihan 2 langkah:
+
+1. Pak Budi membeli 3 buku seharga Rp8.000 per buku. Pak Budi membayar Rp30.000. Kembalian Pak Budi __.
+2. Ada 40 pensil. 12 pensil dipakai. Sisanya dibagi ke 4 kotak sama banyak. Setiap kotak berisi __ pensil.
+
+Exit ticket:
+
+- 45÷5=__
+
+### 40.3 Kelas 5–6 (pecahan/persen + 2 langkah)
+
+Pemanasan:
+
+- 1/2 dari 20 = __
+- 25% dari 80 = __
+
+Latihan:
+
+1. Siti punya 3/4 meter pita. Siti memakai 1/4 meter. Sisa pita __ meter.
+2. Harga tas Rp120.000 didiskon 25%. Harga setelah diskon Rp__.
+
+Soal cerita 2 langkah:
+
+1. Di kelas ada 32 siswa. 3/8 siswa ikut lomba. Berapa siswa yang ikut lomba? Berapa siswa yang tidak ikut?
+
+Exit ticket:
+
+- 10% dari 250 = __
+
+---
+
+## 41) Rencana mingguan detail (contoh) — 1 minggu penuh (4 sesi)
+
+Gunakan format ini agar sekolah bisa copy untuk minggu-minggu berikutnya.
+
+### Minggu contoh (Week-2) — Kelas 3–4
+
+Sesi 1 (Literasi): Ide pokok
+
+- Teks: (pakai Bagian 39.2)
+- Fokus: temukan ide pokok paragraf 1 dan 2
+- Output: 2 kalimat ringkasan
+
+Sesi 2 (Numerasi): Soal cerita 1 langkah
+
+- Fokus: memilih operasi tepat
+- Output: 4 soal latihan + 1 exit ticket
+
+Sesi 3 (Literasi): 5W1H
+
+- Fokus: siapa/apa/kapan/di mana + bukti dari teks
+- Output: jawab 5 pertanyaan
+
+Sesi 4 (Numerasi): Soal cerita 2 langkah
+
+- Fokus: pecah menjadi 2 langkah
+- Output: 2 soal 2 langkah + 1 exit ticket
+
+---
+
+## 42) Paket mingguan siap-copy (Week-3 s.d. Week-6) — pola 4 sesi
+
+Catatan: ini contoh “isi” mingguan yang lebih konkret. Sekolah bisa mengganti angka/cerita agar kontekstual.
+
+### 42.1 Kelas 1–2
+
+Week-3
+
+- Lit-1: membaca nyaring 1 menit (teks 3–5 kalimat) + 3 pertanyaan siapa/apa/di mana
+- Num-1: penjumlahan dengan menyimpan (latihan 8 soal)
+- Lit-2: urutkan 3 gambar cerita + 1 kalimat ringkasan (dibantu)
+- Num-2: soal cerita 1 langkah (gambar) 4 soal
+
+Week-4
+
+- Lit-1: kosakata tematik (5 kata) + pakai dalam 3 kalimat lisan
+- Num-1: pengurangan dengan meminjam (latihan 8 soal)
+- Lit-2: pemahaman “kapan” (2 soal) + “mengapa” sederhana (1 soal)
+- Num-2: nilai tempat puluhan-satuan (susun bilangan) 10 soal
+
+Week-5
+
+- Lit-1: membaca terpandu + cek akurasi (kata sulit 10 kata)
+- Num-1: pengukuran panjang (pakai penggaris) 6 soal
+- Lit-2: ringkasan 1 kalimat + gambar
+- Num-2: data sederhana (tabel) 3 pertanyaan
+
+Week-6
+
+- Lit-1: tes ulang ringkas literasi (10’) + catatan objektif
+- Num-1: tes ulang ringkas numerasi (10’)
+- Lit-2: perbaikan kesalahan umum (2 teks pendek)
+- Num-2: perbaikan kesalahan umum (operasi/soal cerita)
+
+### 42.2 Kelas 3–4
+
+Week-3
+
+- Lit-1: 5W1H (siapa/apa/kapan/di mana) + bukti kalimat
+- Num-1: soal cerita 1 langkah (4 soal) + exit ticket
+- Lit-2: inferensi sederhana (mengapa/bagaimana) 5 soal
+- Num-2: soal cerita 2 langkah (2 soal) + koreksi bersama
+
+Week-4
+
+- Lit-1: ide pokok paragraf + 2 kosakata konteks
+- Num-1: pecahan dasar (gambar) 8 soal
+- Lit-2: ringkasan 2 kalimat + 1 simpulan
+- Num-2: pengukuran waktu (jam/menit) 6 soal
+
+Week-5
+
+- Lit-1: struktur narasi (awal–masalah–solusi) dari teks 2 paragraf
+- Num-1: data/grafik sederhana + 4 pertanyaan
+- Lit-2: latihan 8 soal campuran (literal+inferensi)
+- Num-2: latihan campuran (operasi + 2 soal cerita)
+
+Week-6
+
+- Lit-1: tes ulang ringkas + bandingkan pre/post
+- Num-1: tes ulang ringkas + bandingkan pre/post
+- Lit-2: remidi terarah dari item yang salah
+- Num-2: remidi terarah dari item yang salah
+
+### 42.3 Kelas 5–6
+
+Week-3
+
+- Lit-1: inferensi + bukti (kutip 1 kalimat pendukung)
+- Num-1: persen (dasar) 8 soal
+- Lit-2: opini vs fakta (5 item) + alasan
+- Num-2: soal cerita 2 langkah (2 soal) + exit ticket
+
+Week-4
+
+- Lit-1: ringkasan paragraf (4–6 kalimat) + rubrik sederhana
+- Num-1: pecahan/desimal (konversi dasar) 8 soal
+- Lit-2: struktur eksposisi (klaim–alasan) dari teks informatif
+- Num-2: data (mean/median sederhana) 5 soal
+
+Week-5
+
+- Lit-1: latihan 10 soal campuran
+- Num-1: geometri ukur (keliling/luas dasar) 6 soal
+- Lit-2: menulis 1 paragraf opini singkat (opsional untuk L3)
+- Num-2: latihan campuran (operasi + 2 soal cerita)
+
+Week-6
+
+- Lit-1: tes ulang ringkas + analisis salah terbanyak
+- Num-1: tes ulang ringkas + analisis salah terbanyak
+- Lit-2: remidi terarah
+- Num-2: remidi terarah
+
+---
+
+## 43) Tes ulang ringkas SD (Week-4/Week-6/Week-8) — contoh paket
+
+### Literasi (10 menit)
+
+- 1 teks pendek sesuai kelas
+- 5 soal (2 literal, 2 inferensi sederhana, 1 kosakata/ide pokok)
+
+### Numerasi (10 menit)
+
+- 6 soal: 3 operasi, 2 soal cerita, 1 data/ukur
+
+### Skor & keputusan
+
+- Jika naik ≥ 15 poin atau berpindah kategori: pertimbangkan naik level
+- Jika stagnan: ganti fokus (mis. dari kosakata → ide pokok; dari operasi → soal cerita)
+
+---
+
+## 44) Rubrik ringkas untuk ringkasan (praktis)
+
+Skor 0–3
+
+- 3: ide utama tepat + detail penting ada + kalimat jelas
+- 2: ide utama cukup tepat + detail kurang lengkap
+- 1: ide utama kurang tepat/terlalu sedikit
+- 0: tidak menjawab
+
+---
+
+## 45) Bank teks tematik (judul saja) — untuk variasi bacaan
+
+Guru dapat menulis teks 5–12 kalimat sesuai tingkat kelas.
+
+- Sekolahku Bersih
+- Pasar Pagi
+- Menanam Pohon
+- Hemat Air
+- Perjalanan ke Rumah Nenek
+- Olahraga Pagi
+
+---
+
+## 46) Paket mingguan siap-copy (Week-7 s.d. Week-8) — penutup siklus
+
+Fokus: konsolidasi, tes ulang final, dan tindak lanjut (naik level / lanjut penguatan / enrichment).
+
+### 46.1 Week-7 (Konsolidasi)
+
+- Lit-1: latihan pemahaman campuran (5 soal) + perbaikan 2 soal tersulit
+- Num-1: latihan campuran (operasi + 1 soal cerita + 1 data/ukur)
+- Lit-2: ringkasan (sesuai level kelas) + dinilai pakai rubrik (Bagian 44)
+- Num-2: soal cerita bertahap (1 langkah → 2 langkah)
+
+### 46.2 Week-8 (Tes ulang final + portofolio)
+
+- Lit-1: tes ulang ringkas literasi (Bagian 43)
+- Num-1: tes ulang ringkas numerasi (Bagian 43)
+- Lit-2: tugas portofolio: 1 bacaan + ringkasan final
+- Num-2: tugas portofolio: 1 set soal cerita (3–5 soal)
+
+Output: rapor ringkas (Bagian 27) + keputusan tindak lanjut.
+
+---
+
+## 47) Bank teks siap pakai (tambahan) — 6 teks pendek
+
+Gunakan untuk literasi L1/L2; L3 dapat diberi tugas tambahan (simpulan/opini).
+
+### Teks A (Kelas 1–2)
+
+Judul: “Bersih Itu Sehat”
+
+Teks:
+
+1) Pagi hari, Edo menyapu halaman.
+
+2) Edo mengumpulkan daun kering.
+
+3) Ibu berkata, “Halaman bersih membuat kita sehat.”
+
+4) Edo senang karena rumahnya rapi.
+
+Pertanyaan:
+
+1. Siapa yang menyapu halaman?
+2. Edo mengumpulkan apa?
+3. Mengapa halaman harus bersih?
+
+### Teks B (Kelas 1–2)
+
+Judul: “Hujan”
+
+Teks:
+
+1) Siang ini hujan turun.
+
+2) Rani memakai payung.
+
+3) Jalan menjadi basah.
+
+4) Rani berjalan pelan agar tidak terpeleset.
+
+Pertanyaan:
+
+1. Apa yang terjadi siang ini?
+2. Rani memakai apa?
+3. Mengapa Rani berjalan pelan?
+
+### Teks C (Kelas 3–4)
+
+Judul: “Menabung”
+
+Teks:
+
+Paragraf 1: Setiap hari Jumat, siswa kelas 3 menabung di sekolah. Menabung membantu siswa belajar mengatur uang.
+
+Paragraf 2: Uang tabungan disimpan oleh guru. Jika sudah cukup, siswa bisa menggunakannya untuk membeli buku atau alat tulis.
+
+Pertanyaan:
+
+1. Kapan siswa menabung?
+2. Apa manfaat menabung?
+3. Untuk apa tabungan bisa digunakan?
+
+### Teks D (Kelas 3–4)
+
+Judul: “Antri Itu Tertib”
+
+Teks:
+
+Paragraf 1: Saat membeli makanan di kantin, siswa harus antri. Antri membuat semua siswa mendapat giliran.
+
+Paragraf 2: Jika tidak antri, suasana bisa kacau dan ada teman yang terdorong.
+
+Pertanyaan:
+
+1. Mengapa kita harus antri?
+2. Apa yang terjadi jika tidak antri?
+3. Di mana contoh antri pada bacaan?
+
+### Teks E (Kelas 5–6)
+
+Judul: “Air Bersih”
+
+Teks:
+
+Paragraf 1: Air bersih diperlukan untuk minum, memasak, dan mandi. Jika air kotor, kita bisa sakit.
+
+Paragraf 2: Kita harus menjaga kebersihan sungai dengan tidak membuang sampah. Selain itu, kita dapat menghemat air dengan menutup keran saat tidak dipakai.
+
+Pertanyaan:
+
+1. Sebutkan 2 kebutuhan air bersih.
+2. Mengapa air kotor berbahaya?
+3. Sebutkan 2 cara menjaga air tetap bersih.
+
+### Teks F (Kelas 5–6)
+
+Judul: “Sarapan Pagi”
+
+Teks:
+
+Paragraf 1: Sarapan memberi energi sebelum belajar. Dengan sarapan, siswa lebih fokus di kelas.
+
+Paragraf 2: Sarapan tidak harus mahal. Contohnya roti, telur, atau buah.
+
+Paragraf 3: Jika sering tidak sarapan, tubuh bisa lemas dan sulit berkonsentrasi.
+
+Pertanyaan:
+
+1. Apa manfaat sarapan?
+2. Beri 2 contoh sarapan.
+3. Apa akibat sering tidak sarapan?
+
+---
+
+## 48) Bank numerasi siap pakai (tambahan) — 3 set latihan
+
+### Set 1 (Kelas 1–2) — Nilai tempat
+
+1. Tulis nilai puluhan dan satuan dari 47: puluhan __, satuan __
+2. Bilangan mana lebih besar: 52 atau 25?
+3. Susun angka 3, 6, 1 menjadi bilangan terbesar: __
+4. 30 + 8 = __
+5. 58 - 10 = __
+
+### Set 2 (Kelas 3–4) — Pecahan dasar
+
+1. Arsirlah 1/2 bagian (gambar guru sediakan)
+2. Manakah yang lebih besar: 1/4 atau 1/2?
+3. 1/2 + 1/4 = __ (gunakan gambar)
+4. Dalam 1 pizza ada 8 potong. Jika dimakan 2 potong, bagian yang dimakan = __/8
+
+### Set 3 (Kelas 5–6) — Persen & data
+
+1. 20% dari 50 = __
+2. 15% dari 200 = __
+3. Data nilai: 60, 70, 80, 90, 100. Rata-rata = __
+4. Jika median dari 5 data adalah 12, data ke-3 adalah __
+
+---
+
+## 49) Panduan diferensiasi konten (praktis) — L1/L2/L3 dan N1/N2/N3
+
+Tujuan: guru bisa memakai materi yang sama, tetapi dengan tingkat dukungan yang berbeda.
+
+### 49.1 Diferensiasi Literasi
+
+- L1 (dukungan):
+    - Teks lebih pendek (5–7 kalimat) dan baca terpandu
+    - Pertanyaan dibatasi 3–5, dominan literal
+    - Ringkasan: 1 kalimat (kelas rendah) / 2 kalimat (kelas tengah) / 1 paragraf pendek (kelas tinggi)
+- L2 (reguler):
+    - Teks standar (8–12 kalimat / 2–3 paragraf)
+    - Tambahkan 1 soal inferensi
+- L3 (enrichment):
+    - Tambahkan tugas: “buat 2 pertanyaan untuk teman” atau “beri 1 opini + alasan”
+
+### 49.2 Diferensiasi Numerasi
+
+- N1 (dukungan):
+    - Angka lebih kecil, gunakan gambar/alat bantu
+    - Pecah soal cerita menjadi: diketahui–ditanya–operasi
+- N2 (reguler):
+    - Angka standar, 1 soal cerita 2 langkah per sesi
+- N3 (enrichment):
+    - Tambah variasi konteks, minta siswa menjelaskan alasan memilih operasi
+
+---
+
+## 50) PR rumah yang realistis (opsional) — 10 menit/hari
+
+Tujuan: mendukung penguatan tanpa membebani.
+
+### Literasi
+
+- Membaca bersama 10 menit
+- Orang tua tanya 3 pertanyaan: siapa/apa/mengapa
+
+### Numerasi
+
+- 5 soal operasi cepat atau 1 soal cerita sederhana
+
+### Catatan
+
+- Jika tidak memungkinkan PR, fokus pada konsistensi sesi sekolah.

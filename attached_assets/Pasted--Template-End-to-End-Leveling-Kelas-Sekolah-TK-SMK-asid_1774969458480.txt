@@ -1,0 +1,620 @@
+# Template End-to-End — Leveling Kelas/Sekolah (TK–SMK)
+
+<aside>
+📌
+
+Tujuan: menyediakan pola *end-to-end* yang bisa dipakai berulang untuk membuat program/kelas berdasarkan jenjang (TK, SD, SMP, SMA, SMK), lengkap dari desain → pelaksanaan → evaluasi → perbaikan.
+
+</aside>
+
+## 0) Cara pakai (ringkas)
+
+- Duplikasi struktur ini untuk setiap sekolah/jenjang.
+- Isi bagian “Parameter Jenjang” terlebih dahulu (akan mengunci keputusan di bagian lain).
+- Setiap modul/kelas mengikuti pola yang sama: Tujuan → Materi → Aktivitas → Asesmen → Bukti.
+
+---
+
+## 1) Ruang lingkup & definisi
+
+- Leveling = proses menetapkan tingkat/kelas peserta didik (mis. TK A/TK B; SD Kelas 1–6; dst) berdasarkan standar kompetensi + hasil asesmen.
+- Output akhir yang wajib ada:
+    - Peta jenjang & level (struktur kelas/tingkat)
+    - Kurikulum/ATP atau silabus per level
+    - Modul ajar per topik/pertemuan
+    - Sistem asesmen + rubrik
+    - Dashboard monitoring + rapor ringkas
+
+---
+
+## 2) Parameter Jenjang (isi dulu)
+
+Isi sekali untuk setiap implementasi.
+
+- Jenjang: TK / SD / SMP / SMA / SMK
+- Satuan pendidikan: (nama sekolah)
+- Tahun ajaran: (contoh: 2026/2027)
+- Semester: Ganjil/Genap
+- Mapel/Area: (mis. Literasi, Numerasi, IPA; atau TK: motorik, sosial-emosional)
+- Target akhir jenjang:
+    - Kompetensi inti (3–7 butir)
+    - Karakter/profil lulusan (3–6 butir)
+- Batasan:
+    - Durasi per sesi: (mis. 35/40/45/90 menit)
+    - Frekuensi per minggu: (x per minggu)
+    - Rasio guru: (1:x)
+    - Mode: Tatap muka / blended / online
+
+---
+
+## 3) Model Leveling (kerangka yang sama untuk semua jenjang)
+
+### 3.1 Struktur Level
+
+- Level = Tingkat/Kelas (mis. SD Kelas 1)
+- Sub-level (opsional) = Kelompok kemampuan (A/B/C) di dalam level
+
+### 3.2 Input untuk penentuan level
+
+- Data administrasi: usia, riwayat kelas, rapor sebelumnya
+- Asesmen diagnostik awal:
+    - Literasi (membaca/pemahaman)
+    - Numerasi (bilangan/operasi)
+    - (opsional) minat & gaya belajar
+- Observasi guru (terstruktur)
+
+### 3.3 Aturan keputusan (decision rule)
+
+Gunakan format standar ini:
+
+- Jika skor diagnostik ≥ ambang X dan rapor sebelumnya “tuntas”, maka: Level normal
+- Jika skor diagnostik < ambang X, maka: Level normal + program penguatan (remedial)
+- Jika skor diagnostik sangat tinggi, maka: enrichment/akselerasi terbatas (bukan loncat level kecuali kebijakan sekolah mengizinkan)
+
+### 3.4 Output leveling
+
+- Daftar peserta per level
+- Catatan kebutuhan belajar per peserta
+- Rencana intervensi 4–8 minggu pertama
+
+---
+
+## 4) Peta Kurikulum per Level (template)
+
+Buat 1 bagian untuk setiap level.
+
+### Level: (contoh: SD Kelas 3)
+
+- Tujuan level (3–6 butir)
+- Capaian/kompetensi kunci (5–12 butir)
+- Topik besar (unit) per semester (4–8 unit)
+- Alokasi waktu (minggu/JPL)
+- Sumber belajar utama (buku, modul, video, lingkungan)
+- Kriteria tuntas level
+- Checklist validasi peta kurikulum
+    - [ ]  Konsisten dengan target akhir jenjang
+    - [ ]  Topik mengalir (prasyarat → lanjutan)
+    - [ ]  Kriteria tuntas terukur
+    - [ ]  Ada ruang remedial & enrichment
+
+---
+
+## 5) Modul Ajar (template 1 modul)
+
+Gunakan format sama untuk semua jenjang dan semua mapel.
+
+### Modul: (Judul modul)
+
+- Identitas
+    - Level: (mis. SMP Kelas 8)
+    - Durasi: (mis. 2 × 40 menit)
+    - Prasyarat: (apa yang harus sudah bisa)
+- Tujuan pembelajaran (3–5)
+- Materi inti (ringkas)
+- Aktivitas pembelajaran (alur)
+    1. Pembuka (5–10 menit): apersepsi, tujuan, pemantik
+    2. Inti (60–70%): eksplorasi → latihan → diskusi
+    3. Penutup (10–15 menit): refleksi, rangkuman, tugas
+- Diferensiasi
+    - Remedial: (strategi + latihan)
+    - Reguler: (strategi)
+    - Enrichment: (tantangan tambahan)
+- Media & sumber (tautan/buku/alat)
+- Asesmen
+    - Diagnostik (opsional): 3–5 soal cepat
+    - Formatif: rubrik/observasi/kuis
+    - Sumatif: tugas/proyek/tes
+- Bukti belajar yang disimpan (artefak)
+    - Foto karya / lembar kerja / rekaman presentasi / nilai kuis
+- Catatan guru (evaluasi pelaksanaan)
+
+---
+
+## 6) Bank Asesmen & Rubrik (template)
+
+### 6.1 Blueprint asesmen
+
+- Kompetensi yang diukur: (daftar)
+- Bentuk: pilihan ganda / uraian / praktik / proyek
+- Bobot: (mis. 30% formatif, 70% sumatif)
+
+### 6.2 Rubrik (format standar)
+
+- Kriteria 1: (deskripsi)
+    - Level 4 (Sangat baik): ...
+    - Level 3 (Baik): ...
+    - Level 2 (Cukup): ...
+    - Level 1 (Perlu bimbingan): ...
+- Kriteria 2: ...
+
+---
+
+## 7) Monitoring (template mingguan/bulanan)
+
+### 7.1 Monitoring mingguan (kelas)
+
+- Kehadiran
+- Capaian tujuan minggu ini
+- Daftar peserta perlu dukungan
+- Intervensi yang dilakukan
+- Catatan komunikasi dengan orang tua/wali (jika relevan)
+
+### 7.2 Monitoring bulanan (level)
+
+- Progres ketuntasan per kompetensi
+- Persentase remedial & hasilnya
+- Persentase enrichment & hasilnya
+- Isu operasional (jadwal, sarpras)
+
+---
+
+## 8) Rapor Ringkas (template output)
+
+### Rapor: (Nama peserta) — (Level)
+
+- Ringkasan capaian (3–6 poin)
+- Kompetensi tuntas: (daftar)
+- Kompetensi perlu penguatan: (daftar)
+- Rekomendasi 4 minggu ke depan
+- Bukti pendukung utama (tautan/artefak)
+
+---
+
+## 9) SOP End-to-End (alur kerja dari awal sampai akhir)
+
+1. Siapkan parameter jenjang (Bagian 2)
+2. Susun peta kurikulum per level (Bagian 4)
+3. Siapkan asesmen diagnostik awal + rubrik (Bagian 6)
+4. Lakukan asesmen awal & proses leveling (Bagian 3)
+5. Jalankan pembelajaran dengan modul ajar (Bagian 5)
+6. Monitoring mingguan & bulanan (Bagian 7)
+7. Evaluasi sumatif + rapor ringkas (Bagian 8)
+8. Rapat perbaikan (PDCA): revisi modul, intervensi, atau aturan leveling
+
+---
+
+## 10) Contoh instansiasi cepat (contoh isi)
+
+Gunakan ini sebagai contoh pengisian singkat.
+
+### Contoh 1 — SD (Literasi)
+
+- Jenjang: SD
+- Level: Kelas 2
+- Durasi sesi: 40 menit, 4x/minggu
+- Diagnostik: membaca nyaring 1 menit + 5 pertanyaan pemahaman
+- Keputusan:
+    - Skor pemahaman ≥ 4/5 → reguler
+    - Skor 2–3/5 → reguler + penguatan 15 menit/hari
+    - Skor 0–1/5 → intervensi intensif 4 minggu + monitoring ketat
+
+### Contoh 2 — SMK (Produktif)
+
+- Jenjang: SMK
+- Level: Kelas 11
+- Mapel: Produktif (mis. instalasi listrik dasar)
+- Diagnostik: praktik keselamatan kerja + pengukuran multimeter
+- Keputusan:
+    - Lulus K3 dasar + praktik benar → boleh lanjut modul praktik
+    - Belum lulus → wajib modul penguatan K3 + pendampingan
+
+---
+
+## 11) Paket Template per Jenjang (preset siap pakai)
+
+Bagian ini membantu supaya TK–SMK bisa memakai pola yang sama, tetapi dengan parameter yang “pas” untuk jenjangnya.
+
+### 11.1 TK (Kelompok A/B)
+
+- Fokus kemampuan: bahasa, motorik, sosial-emosional, kemandirian, nilai/agama (sesuai kebijakan sekolah)
+- Asesmen awal (observasi terstruktur):
+    - Bahasa: mengikuti instruksi 1–2 langkah, menceritakan gambar
+    - Motorik halus: memegang pensil, menggunting, meronce
+    - Motorik kasar: lompat, keseimbangan, koordinasi
+    - Sosial-emosional: giliran, bekerja kelompok kecil, regulasi emosi
+- Aturan leveling contoh:
+    - Usia + kesiapan (observasi) → Kelompok A/B
+    - Jika butuh dukungan, berikan program penguatan 4 minggu (motorik/bahasa)
+
+### 11.2 SD (Kelas 1–6)
+
+- Fokus kemampuan: literasi, numerasi, karakter belajar (kemandirian, disiplin)
+- Asesmen diagnostik awal (contoh 20–30 menit):
+    - Membaca nyaring 1 menit (akurasi & kelancaran)
+    - Pemahaman 5 soal (literal & inferensial sederhana)
+    - Numerasi 10 soal (bilangan & operasi sesuai kelas sebelumnya)
+- Aturan leveling contoh:
+    - Tetap di kelas sesuai usia/administrasi, tetapi sub-level A/B/C untuk diferensiasi
+    - Intervensi 4–8 minggu untuk sub-level C (penguatan dasar)
+
+### 11.3 SMP (Kelas 7–9)
+
+- Fokus kemampuan: literasi informasi, numerasi terapan, keterampilan proses (problem solving)
+- Asesmen awal (contoh 45 menit):
+    - Literasi: ringkasan teks + 8 soal pemahaman
+    - Numerasi: 12 soal (pecahan, rasio, persamaan dasar, data)
+    - (opsional) kebiasaan belajar: kuesioner singkat 10 item
+- Aturan leveling contoh:
+    - Sub-level A/B/C per mapel (tidak harus sama untuk semua mapel)
+    - Remedial terstruktur: 2x/minggu selama 6 minggu + evaluasi ulang
+
+### 11.4 SMA (Kelas 10–12)
+
+- Fokus kemampuan: literasi akademik, numerasi/analitik, penalaran ilmiah/sosial
+- Asesmen awal (contoh 60 menit):
+    - Literasi: analisis bacaan + 10 soal (argumentasi)
+    - Numerasi/analitik: 15 soal (fungsi, probabilitas dasar, interpretasi data)
+    - (opsional) minat & rencana studi (untuk peminatan/kelas tambahan)
+- Aturan leveling contoh:
+    - Kelas tetap per administrasi, tetapi paket penguatan/enrichment per kompetensi
+    - Enrichment: proyek mini 2–3 minggu untuk peserta yang sangat kuat
+
+### 11.5 SMK (Kelas 10–12)
+
+- Fokus kemampuan: K3 dasar, kompetensi kejuruan (praktik), literasi-numerasi terapan
+- Asesmen awal (contoh 60–90 menit):
+    - K3: kuis 10–15 soal + observasi APD & SOP sederhana
+    - Praktik dasar: 1–2 tugas praktik (sesuai jurusan)
+    - Numerasi terapan: 8 soal (pengukuran, satuan, estimasi)
+- Aturan leveling contoh:
+    - Prasyarat K3 wajib lulus sebelum masuk praktik berisiko
+    - Jika belum lulus: modul penguatan + uji ulang (maks 2x) sebelum praktik
+
+---
+
+## 12) Paket Dokumen Minimum (yang harus ada) — 1 siklus semester
+
+Gunakan daftar ini untuk memastikan template benar-benar *end-to-end* dan bisa jadi contoh.
+
+- Dokumen 1: Parameter Jenjang (Bagian 2) — 1 lembar
+- Dokumen 2: Peta Kurikulum per Level (Bagian 4) — per level
+- Dokumen 3: Asesmen Diagnostik + Rubrik (Bagian 6) — per jenjang/mapel
+- Dokumen 4: Rekap Hasil Leveling (Bagian 3.4) — daftar peserta + catatan
+- Dokumen 5: Modul Ajar (Bagian 5) — per unit/topik
+- Dokumen 6: Monitoring Mingguan/Bulanan (Bagian 7)
+- Dokumen 7: Rapor Ringkas (Bagian 8)
+- Dokumen 8: Notulen PDCA & Revisi (Bagian 9 langkah 8)
+
+---
+
+## 13) Struktur Folder/Notion (pola duplikasi yang rapi)
+
+Contoh struktur agar tiap sekolah/jenjang konsisten:
+
+- 01_Parameter Jenjang
+- 02_Asesmen Diagnostik
+- 03_Leveling Output (Daftar peserta + intervensi 4–8 minggu)
+- 04_Peta Kurikulum per Level
+- 05_Modul Ajar
+- 06_Bank Soal & Rubrik
+- 07_Monitoring
+- 08_Rapor
+- 09_PDCA (Evaluasi & Revisi)
+
+---
+
+## 14) Template siap-copas (format dokumen operasional)
+
+Bagian ini berisi format yang bisa langsung dicopas menjadi lembar kerja.
+
+### 14.1 Lembar Asesmen Diagnostik (ringkas)
+
+- Identitas
+    - Nama peserta:
+    - NIS/NISN (opsional):
+    - Jenjang/Level:
+    - Tanggal asesmen:
+    - Penguji/guru:
+- Instrumen
+    - Literasi: (nama instrumen)
+    - Numerasi: (nama instrumen)
+    - K3/praktik (SMK, opsional): (nama instrumen)
+- Hasil
+    - Skor literasi:  ***/***
+    - Skor numerasi:  ***/***
+    - Skor praktik/K3:  ***/***
+- Rangkuman temuan (3 poin)
+    1. 
+    2. 
+    3. 
+- Rekomendasi awal
+    - Level/Sub-level:
+    - Program: Reguler / Remedial / Enrichment
+    - Catatan:
+
+### 14.2 Rekap Hasil Leveling (format tabel)
+
+Salin lalu isi sebagai tabel (atau database).
+
+| Nama | Level | Sub-level | Skor Lit | Skor Num | Catatan kebutuhan | Intervensi 4–8 minggu | Tanggal review ulang |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| (contoh) Andi | SD 2 | B | 3/5 | 7/10 | Kelancaran membaca | Latihan 15 menit/hari | Week-4 |
+
+### 14.3 Rencana Intervensi 4 Minggu (template)
+
+- Peserta/kelompok: (nama)
+- Target 4 minggu: (1–3 target yang terukur)
+- Strategi:
+    - Minggu 1:
+    - Minggu 2:
+    - Minggu 3:
+    - Minggu 4:
+- Alat ukur kemajuan: (tes ulang singkat/observasi/rubrik)
+- Keputusan akhir minggu 4: lanjut remedial / kembali reguler / enrichment
+
+### 14.4 Log Monitoring Mingguan (template)
+
+- Minggu ke-:
+- Tujuan minggu ini:
+- Ringkasan pelaksanaan (3 poin):
+    1. 
+    2. 
+    3. 
+- Peserta perlu dukungan (nama + alasan):
+- Tindak lanjut minggu depan:
+
+---
+
+## 15) SOP pelaksanaan leveling (detail per tahap)
+
+Gunakan ini jika butuh urutan kerja yang lebih operasional.
+
+### Tahap A — Persiapan (H-14 s.d. H-7)
+
+- Finalisasi Parameter Jenjang (Bagian 2)
+- Finalisasi instrumen diagnostik + rubrik (Bagian 6)
+- Susun jadwal asesmen awal per kelas
+- Siapkan format rekap (Bagian 14.2)
+
+### Tahap B — Asesmen awal (H-7 s.d. H-1)
+
+- Laksanakan asesmen diagnostik
+- Input hasil ke rekap
+- Validasi anomali (mis. peserta absen / data ekstrem)
+
+### Tahap C — Rapat leveling (H0)
+
+- Agenda rapat:
+    1. Paparan ringkas hasil diagnostik
+    2. Terapkan aturan keputusan (Bagian 3.3)
+    3. Tetapkan level/sub-level + rencana intervensi 4 minggu
+    4. Tentukan tanggal review ulang
+- Output rapat:
+    - Rekap leveling final
+    - Daftar peserta intervensi + rencana 4 minggu
+
+### Tahap D — Implementasi 4–8 minggu pertama (H+1 s.d. H+56)
+
+- Jalankan modul ajar (Bagian 5) dengan diferensiasi
+- Monitoring mingguan (Bagian 14.4)
+- Update intervensi bila diperlukan
+
+### Tahap E — Review ulang & penyesuaian (akhir minggu 4 / 8)
+
+- Tes ulang singkat / observasi rubrik
+- Keputusan: lanjut / naik sub-level / perlu intervensi lanjutan
+
+---
+
+## 16) PDCA (template rapat perbaikan)
+
+### Notulen PDCA — (bulan/pekan)
+
+- Apa yang berjalan baik (3 poin):
+    1. 
+    2. 
+    3. 
+- Masalah utama (akar masalah singkat):
+- Perbaikan yang diputuskan:
+    - Perbaikan modul ajar:
+    - Perbaikan asesmen/rubrik:
+    - Perbaikan aturan leveling:
+- PIC & deadline:
+- Bukti implementasi perbaikan (tautan/dokumen):
+
+---
+
+## 17) Blueprint Database Notion (opsional, kalau mau dibuat jadi sistem)
+
+Jika ingin template ini menjadi sistem yang konsisten (bukan sekadar dokumen), gunakan 4 database inti berikut. (Boleh mulai dari 1 dulu.)
+
+### 17.1 Database A — Peserta Didik
+
+- Title: Nama Peserta
+- Jenjang (Select): TK/SD/SMP/SMA/SMK
+- Level (Text atau Select): contoh “SD 2”, “SMP 8”, “TK A”
+- Sub-level (Select): A/B/C (opsional)
+- Tahun Ajaran (Text)
+- Status Program (Status): Reguler / Remedial / Enrichment
+- Catatan Kebutuhan (Text)
+- Tanggal Review Ulang (Date)
+
+### 17.2 Database B — Asesmen (Diagnostik/Formative/Sumatif)
+
+- Title: Nama Asesmen
+- Jenjang (Select)
+- Level (Text/Select)
+- Tipe (Select): Diagnostik / Formatif / Sumatif
+- Kompetensi (Multi-select)
+- Tanggal (Date)
+- Bobot (Number, opsional)
+- Lampiran Instrumen (Files/URL)
+
+### 17.3 Database C — Hasil Asesmen (per peserta)
+
+- Title: (otomatis) “Nama Peserta — Nama Asesmen”
+- Relasi ke Peserta Didik (Relation)
+- Relasi ke Asesmen (Relation)
+- Skor (Number)
+- Kategori (Select): Tuntas / Perlu penguatan / Unggul
+- Catatan (Text)
+
+### 17.4 Database D — Modul Ajar / Unit
+
+- Title: Judul Modul
+- Jenjang (Select)
+- Level (Text/Select)
+- Durasi (Text)
+- Kompetensi (Multi-select)
+- Mode (Select): Tatap muka / blended / online
+- Link Materi (URL)
+- Rubrik (URL/Files)
+- Contoh relasi yang disarankan
+    - Peserta Didik ↔ Hasil Asesmen (1 peserta punya banyak hasil)
+    - Asesmen ↔ Hasil Asesmen (1 asesmen punya banyak hasil)
+    - Modul Ajar ↔ Asesmen (opsional: modul terkait asesmen)
+
+---
+
+## 18) Dashboard & KPI minimum (untuk kepala sekolah/kurikulum)
+
+Gunakan indikator ini untuk memastikan leveling benar-benar berdampak.
+
+### 18.1 KPI proses (minggu 1–4)
+
+- Cakupan asesmen diagnostik: % peserta yang sudah asesmen
+- Ketepatan waktu rapat leveling: terlaksana ≤ H+0/H+3
+- Cakupan intervensi: % peserta kategori “perlu penguatan” yang mendapat rencana 4 minggu
+
+### 18.2 KPI hasil (minggu 4–8)
+
+- Perbaikan skor ulang: % peserta remedial yang naik kategori
+- Ketuntasan kompetensi kunci: % tuntas per kompetensi
+- Kehadiran: rata-rata kehadiran per level
+
+### 18.3 KPI kualitas implementasi
+
+- Konsistensi penggunaan rubrik: % tugas yang dinilai dengan rubrik
+- Kepatuhan diferensiasi: bukti remedial & enrichment tersedia
+
+---
+
+## 19) Template komunikasi orang tua/wali (opsional)
+
+### Pesan ringkas hasil leveling
+
+- Salam pembuka
+- Ringkasan kondisi belajar (bahasa sederhana, tidak menghakimi)
+- Keputusan program: Reguler/Remedial/Enrichment (jelaskan tujuannya)
+- Rencana 4 minggu: 2–3 kegiatan rumah yang realistis
+- Jadwal review ulang
+- Kontak guru/PIC
+
+---
+
+## 20) Roadmap implementasi (cara menerapkan template ini dalam 2–4 minggu)
+
+### Opsi A — Cepat (2 minggu, minimal viable)
+
+1. Minggu 1
+    - Isi Parameter Jenjang (Bagian 2)
+    - Siapkan asesmen diagnostik ringkas + rubrik (Bagian 6 & 14.1)
+    - Jalankan asesmen awal
+2. Minggu 2
+    - Rapat leveling (Bagian 15 Tahap C)
+    - Jalankan intervensi 4 minggu untuk peserta yang perlu penguatan
+    - Mulai 3–5 modul ajar prioritas (Bagian 5)
+
+### Opsi B — Rapi (4 minggu, siap jadi sistem)
+
+1. Minggu 1: desain peta kurikulum per level (Bagian 4) + modul ajar inti
+2. Minggu 2: asesmen diagnostik + leveling + rencana intervensi
+3. Minggu 3: monitoring & perbaikan modul (PDCA kecil)
+4. Minggu 4: review ulang + finalisasi dokumen minimum (Bagian 12)
+
+---
+
+## 21) Standar mutu dokumen (quality gate) sebelum dipakai
+
+Gunakan sebagai “gate” agar setiap sekolah/jenjang punya kualitas yang seragam.
+
+### Gate 1 — Parameter Jenjang lengkap
+
+- [ ]  Jenjang/level jelas
+- [ ]  Durasi & frekuensi realistis
+- [ ]  Target akhir jenjang ditulis (kompetensi + profil)
+
+### Gate 2 — Aturan leveling jelas & adil
+
+- [ ]  Ada instrumen diagnostik + rubrik
+- [ ]  Ambang batas & keputusan terdokumentasi
+- [ ]  Ada jalur remedial & enrichment
+
+### Gate 3 — Modul ajar siap dipakai
+
+- [ ]  Tujuan terukur
+- [ ]  Aktivitas lengkap (pembuka–inti–penutup)
+- [ ]  Asesmen & bukti belajar jelas
+
+### Gate 4 — Monitoring & PDCA berjalan
+
+- [ ]  Monitoring mingguan terisi
+- [ ]  Ada keputusan tindak lanjut
+
+---
+
+## 22) FAQ singkat (agar mudah dipakai berbagai sekolah)
+
+### Apakah leveling berarti “naik/turun kelas”?
+
+Tidak harus. Secara aman, leveling dipakai untuk menentukan sub-level program (A/B/C) dan kebutuhan intervensi, sambil mempertahankan kelas administratif.
+
+### Boleh sub-level beda antar mapel?
+
+Boleh, dan sering lebih akurat (contoh: peserta kuat di numerasi, tetapi perlu penguatan literasi).
+
+### Apa yang wajib disiapkan dulu kalau waktu mepet?
+
+Parameter Jenjang (Bagian 2) + asesmen diagnostik ringkas (Bagian 14.1) + rekap leveling (Bagian 14.2) + rencana intervensi 4 minggu (Bagian 14.3).
+
+---
+
+## 23) Lampiran — contoh instrumen diagnostik (skeleton)
+
+Catatan: ini hanya kerangka, silakan sesuaikan kurikulum sekolah.
+
+### 23.1 Literasi (contoh)
+
+- Membaca nyaring 1 menit (akurasi & kelancaran)
+- 5 soal pemahaman (2 literal, 2 inferensi sederhana, 1 kosakata)
+
+### 23.2 Numerasi (contoh)
+
+- 10–15 soal campuran:
+    - 30% operasi bilangan
+    - 30% pemahaman soal cerita
+    - 20% data/grafik sederhana
+    - 20% geometri/ukur sederhana
+
+### 23.3 Praktik/K3 SMK (contoh)
+
+- Checklist APD & SOP (lulus/tidak)
+- 1 tugas praktik dasar (rubrik 4 level)
+
+[Implementasi — Leveling Sekolah TK/PAUD (End-to-End)](https://www.notion.so/Implementasi-Leveling-Sekolah-TK-PAUD-End-to-End-dd963cf5a90f47fcaec454f892a233be?pvs=21)
+
+[Implementasi — Leveling Sekolah Dasar (SD) (End-to-End)](https://www.notion.so/Implementasi-Leveling-Sekolah-Dasar-SD-End-to-End-ec75786a0d3748e0941102a948ea0b07?pvs=21)
+
+[Implementasi — Leveling Sekolah Menengah Pertama (SMP) (End-to-End)](https://www.notion.so/Implementasi-Leveling-Sekolah-Menengah-Pertama-SMP-End-to-End-ab1150fc0b2344caa36232fc218db76d?pvs=21)
+
+[Implementasi — Leveling Sekolah Menengah Atas (SMA) (End-to-End)](https://www.notion.so/Implementasi-Leveling-Sekolah-Menengah-Atas-SMA-End-to-End-90138688f9084264926c68a12518956b?pvs=21)
