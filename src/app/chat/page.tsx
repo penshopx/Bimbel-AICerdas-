@@ -4,13 +4,28 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { ThemeToggleInline } from "@/components/ThemeToggle";
 import {
-  JenjangChat, StudentProfile, ChatMessage, ChatStep, SessionMode,
+  JenjangChat, StudentProfile, ChatMessage, ChatStep,
   createBotMessage, createStudentMessage, processOnboardingStep,
-  generateStepByStep, generateOptions, generateKeyAndExplanation,
   generateTryoutQuestions, evaluateTryoutResult,
-  getOrchestratorName, getMapelOptions, getTujuanOptions,
+  getOrchestratorName,
   AGENT_NAMES, TryoutQuestion, TryoutConfig,
 } from "@/agents/chatbot-engine";
+
+interface AiMsg { role: "user" | "assistant"; content: string; }
+
+async function callChatAI(history: AiMsg[], ctx: Record<string, string | undefined>): Promise<string> {
+  try {
+    const res = await fetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ messages: history, context: ctx }),
+    });
+    const data = await res.json();
+    return data.reply || "Maaf, ada masalah. Coba kirim lagi!";
+  } catch {
+    return "Koneksi bermasalah. Coba lagi!";
+  }
+}
 
 const JENJANG_CONFIG_UI: Record<JenjangChat, { label: string; icon: string; color: string; subjects: string[]; grade: string }> = {
   TK: { label: "TK / PAUD", icon: "🧒", color: "from-pink-600 to-rose-600", subjects: ["Literasi", "Numerasi", "Motorik", "Sosial"], grade: "TK-A / TK-B" },
@@ -35,13 +50,14 @@ export default function ChatPage() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [step, setStep] = useState<ChatStep>("onboarding");
-  const [currentTeachStep, setCurrentTeachStep] = useState(0);
   const [tryoutQuestions, setTryoutQuestions] = useState<TryoutQuestion[]>([]);
   const [tryoutAnswers, setTryoutAnswers] = useState<Record<number, string>>({});
   const [tryoutIndex, setTryoutIndex] = useState(0);
   const [showKey, setShowKey] = useState(false);
   const [sessionStart] = useState<Date>(new Date());
   const [msgCount, setMsgCount] = useState(0);
+  const [aiHistory, setAiHistory] = useState<AiMsg[]>([]);
+  const [isLoading, setIsLoading] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -64,28 +80,70 @@ export default function ChatPage() {
     addBotMessages([welcomeMsg]);
   };
 
-  const handleSend = () => {
-    if (!input.trim() || !jenjang) return;
-    const userMsg = createStudentMessage(input.trim());
-    setMessages((prev) => [...prev, userMsg]);
-    setMsgCount((prev) => prev + 1);
+  const getAiContext = () => ({
+    jenjang: jenjang || undefined,
+    kelas: profile.kelas,
+    mapel: profile.mapel,
+    soal: profile.soal,
+    tujuan: profile.tujuan,
+    ipaChoice: profile.ipaChoice,
+  });
 
-    if (step === "onboarding") {
-      const result = processOnboardingStep(profile, input.trim(), jenjang);
-      setProfile(result.updatedProfile);
-      addBotMessages(result.messages);
-      if (result.complete) setStep("teach");
-    } else if (step === "teach") {
-      handleTeachInteraction(input.trim());
-    } else if (step === "practice") {
-      handlePracticeAnswer(input.trim());
-    } else if (step === "tryout") {
-      handleTryoutAnswer(input.trim());
-    }
-    setInput("");
+  const addAIBotMessage = async (userText: string, updatedHistory: AiMsg[]) => {
+    setIsLoading(true);
+    const reply = await callChatAI(updatedHistory, getAiContext() as Record<string, string | undefined>);
+    setIsLoading(false);
+    const orch = getOrchestratorName(jenjang!);
+    const botMsg = createBotMessage(reply, "text", undefined, orch.ramah);
+    addBotMessages([botMsg]);
+    setAiHistory((prev) => [...prev, { role: "assistant", content: reply }]);
+    setMsgCount((prev) => prev + 1);
   };
 
-  const handleOptionClick = (option: string) => {
+  const handleSend = async () => {
+    if (!input.trim() || !jenjang || isLoading) return;
+    const text = input.trim();
+    const userMsg = createStudentMessage(text);
+    setMessages((prev) => [...prev, userMsg]);
+    setMsgCount((prev) => prev + 1);
+    setInput("");
+
+    if (step === "onboarding") {
+      const result = processOnboardingStep(profile, text, jenjang);
+      setProfile(result.updatedProfile);
+      addBotMessages(result.messages);
+      if (result.complete) {
+        setStep("teach");
+        const greeting = `Aku siap belajar ${result.updatedProfile.soal || result.updatedProfile.mapel || "materi yang diminta"}.`;
+        const newHistory: AiMsg[] = [{ role: "user", content: greeting }];
+        setAiHistory(newHistory);
+        setIsLoading(true);
+        const ctx = {
+          jenjang: result.updatedProfile.jenjang,
+          kelas: result.updatedProfile.kelas,
+          mapel: result.updatedProfile.mapel,
+          soal: result.updatedProfile.soal,
+          tujuan: result.updatedProfile.tujuan,
+          ipaChoice: result.updatedProfile.ipaChoice,
+        };
+        const reply = await callChatAI(newHistory, ctx as Record<string, string | undefined>);
+        setIsLoading(false);
+        const orch = getOrchestratorName(jenjang);
+        addBotMessages([createBotMessage(reply, "text", undefined, orch.ramah)]);
+        setAiHistory([...newHistory, { role: "assistant", content: reply }]);
+        setMsgCount((prev) => prev + 1);
+      }
+    } else if (step === "teach" || step === "practice") {
+      const newHistory: AiMsg[] = [...aiHistory, { role: "user", content: text }];
+      setAiHistory(newHistory);
+      await addAIBotMessage(text, newHistory);
+    } else if (step === "tryout") {
+      handleTryoutAnswer(text);
+    }
+  };
+
+  const handleOptionClick = async (option: string) => {
+    if (isLoading) return;
     const userMsg = createStudentMessage(option);
     setMessages((prev) => [...prev, userMsg]);
     setMsgCount((prev) => prev + 1);
@@ -94,78 +152,33 @@ export default function ChatPage() {
       const result = processOnboardingStep(profile, option, jenjang!);
       setProfile(result.updatedProfile);
       addBotMessages(result.messages);
-      if (result.complete) setStep("teach");
+      if (result.complete) {
+        setStep("teach");
+        const greeting = `Aku siap belajar ${result.updatedProfile.soal || result.updatedProfile.mapel}.`;
+        const newHistory: AiMsg[] = [{ role: "user", content: greeting }];
+        setAiHistory(newHistory);
+        setIsLoading(true);
+        const ctx = {
+          jenjang: result.updatedProfile.jenjang,
+          kelas: result.updatedProfile.kelas,
+          mapel: result.updatedProfile.mapel,
+          soal: result.updatedProfile.soal,
+          tujuan: result.updatedProfile.tujuan,
+          ipaChoice: result.updatedProfile.ipaChoice,
+        };
+        const reply = await callChatAI(newHistory, ctx as Record<string, string | undefined>);
+        setIsLoading(false);
+        const orch = getOrchestratorName(jenjang!);
+        addBotMessages([createBotMessage(reply, "text", undefined, orch.ramah)]);
+        setAiHistory([...newHistory, { role: "assistant", content: reply }]);
+        setMsgCount((prev) => prev + 1);
+      }
     } else if (step === "teach" || step === "practice") {
-      handleTeachOption(option);
+      const newHistory: AiMsg[] = [...aiHistory, { role: "user", content: option }];
+      setAiHistory(newHistory);
+      await addAIBotMessage(option, newHistory);
     } else if (step === "tryout") {
       handleTryoutAnswer(option);
-    }
-  };
-
-  const handleTeachInteraction = (userInput: string) => {
-    const topic = profile.soal || "topik yang diminta";
-    const mapel = profile.mapel || "Matematika";
-
-    if (currentTeachStep === 0) {
-      const options = generateOptions(topic, mapel, 1);
-      addBotMessages([createBotMessage(
-        `Oke, sebelum aku bantu, coba pikir dulu:\n\n${options.question}`,
-        "options",
-        options.options
-      )]);
-      setCurrentTeachStep(1);
-    } else {
-      const stepMsg = generateStepByStep(topic, mapel, jenjang!, currentTeachStep);
-      addBotMessages([stepMsg]);
-      if (currentTeachStep <= 5) {
-        setCurrentTeachStep(currentTeachStep + 1);
-      } else {
-        setStep("practice");
-        setShowKey(true);
-      }
-    }
-  };
-
-  const handleTeachOption = (option: string) => {
-    const topic = profile.soal || "topik";
-    const mapel = profile.mapel || "Matematika";
-    const agent = getOrchestratorName(jenjang!);
-
-    if (option === "Sudah paham, lanjut!") {
-      const stepMsg = generateStepByStep(topic, mapel, jenjang!, currentTeachStep);
-      addBotMessages([stepMsg]);
-      setCurrentTeachStep(currentTeachStep + 1);
-    } else if (option === "Belum paham, jelaskan lagi") {
-      addBotMessages([createBotMessage(
-        `Oke, aku jelaskan ulang ya.\n\n${getReExplanation(topic, mapel, currentTeachStep)}\n\nSekarang sudah paham?`,
-        "options",
-        ["Sudah paham, lanjut!", "Masih belum, pakai contoh lain"],
-        agent.ramah
-      )]);
-    } else if (option === "Belum paham, pakai contoh lain" || option === "Masih belum, pakai contoh lain") {
-      addBotMessages([createBotMessage(
-        `Oke, kita pakai contoh yang berbeda:\n\n${getAlternativeExample(topic, mapel)}\n\nSekarang sudah paham?`,
-        "options",
-        ["Sudah paham, lanjut!", "Belum paham, jelaskan lagi"],
-        agent.ramah
-      )]);
-    } else {
-      handleTeachInteraction(option);
-    }
-  };
-
-  const handlePracticeAnswer = (answer: string) => {
-    if (!showKey) {
-      setShowKey(true);
-      addBotMessages([createBotMessage("Oke, jawabanmu sudah aku catat. Sekarang aku kasih kunci dan pembahasan lengkap ya.", "text")]);
-      setTimeout(() => {
-        const keyMsgs = generateKeyAndExplanation(
-          profile.soal || "SPLDV",
-          profile.mapel || "Matematika",
-          jenjang!
-        );
-        addBotMessages(keyMsgs);
-      }, 500);
     }
   };
 
@@ -216,12 +229,13 @@ export default function ChatPage() {
     setMessages([]);
     setInput("");
     setStep("onboarding");
-    setCurrentTeachStep(0);
     setTryoutQuestions([]);
     setTryoutAnswers({});
     setTryoutIndex(0);
     setShowKey(false);
     setMsgCount(0);
+    setAiHistory([]);
+    setIsLoading(false);
   };
 
   const lastBotMsg = messages.filter((m) => m.role === "bot").pop();
@@ -404,6 +418,20 @@ export default function ChatPage() {
                   )}
                 </div>
               ))}
+
+              {/* AI typing indicator */}
+              {isLoading && (
+                <div className="flex justify-start">
+                  <div className="bg-neutral-800/70 border border-neutral-700 rounded-2xl rounded-bl-sm px-4 py-3 flex items-center gap-2">
+                    <span className="text-xs text-neutral-500">AI sedang berpikir</span>
+                    <div className="flex gap-1">
+                      <div className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-bounce" style={{ animationDelay: "0ms" }} />
+                      <div className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-bounce" style={{ animationDelay: "150ms" }} />
+                      <div className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-bounce" style={{ animationDelay: "300ms" }} />
+                    </div>
+                  </div>
+                </div>
+              )}
               <div ref={messagesEndRef} />
             </div>
 
@@ -415,6 +443,21 @@ export default function ChatPage() {
                     key={i}
                     onClick={() => handleOptionClick(opt)}
                     className="bg-indigo-600/20 hover:bg-indigo-600/40 text-indigo-200 border border-indigo-500/30 hover:border-indigo-500/60 px-4 py-2 rounded-xl text-xs font-medium transition-all"
+                  >
+                    {opt}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {/* AI Quick replies for teach/practice step */}
+            {(step === "teach" || step === "practice") && !isLoading && !showOptions && messages.some(m => m.role === "bot") && (
+              <div className="flex flex-wrap gap-2">
+                {["Sudah paham, lanjut!", "Belum paham, jelaskan lagi", "Beri contoh konkret", "Langsung ke soal latihan"].map((opt, i) => (
+                  <button
+                    key={i}
+                    onClick={() => handleOptionClick(opt)}
+                    className="bg-emerald-600/15 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/25 hover:border-emerald-500/50 px-3 py-1.5 rounded-xl text-xs font-medium transition-all"
                   >
                     {opt}
                   </button>
@@ -475,21 +518,22 @@ export default function ChatPage() {
                 onChange={(e) => setInput(e.target.value)}
                 onKeyDown={(e) => e.key === "Enter" && !e.shiftKey && handleSend()}
                 placeholder={
+                  isLoading ? "AI sedang berpikir..." :
                   step === "onboarding" ? "Ketik jawaban atau pilih opsi di atas..." :
                   step === "teach" ? "Ketik pertanyaan atau jawaban kamu..." :
                   step === "practice" ? "Ketik jawaban latihan..." :
                   step === "tryout" ? "Ketik jawaban atau pilih opsi di atas..." :
                   "Sesi selesai. Mulai sesi baru?"
                 }
-                disabled={step === "done"}
+                disabled={step === "done" || isLoading}
                 className="flex-1 bg-neutral-800 border border-neutral-700 rounded-xl px-4 py-3 text-sm text-neutral-200 placeholder:text-neutral-500 focus:outline-none focus:border-indigo-500 focus:bg-neutral-800 transition-colors disabled:opacity-50"
               />
               <button
                 onClick={handleSend}
-                disabled={!input.trim() || step === "done"}
-                className="bg-indigo-600 hover:bg-indigo-500 disabled:bg-neutral-700 disabled:text-neutral-500 text-white px-6 py-3 rounded-xl text-sm font-medium transition-all"
+                disabled={!input.trim() || step === "done" || isLoading}
+                className="bg-indigo-600 hover:bg-indigo-500 disabled:bg-neutral-700 disabled:text-neutral-500 text-white px-6 py-3 rounded-xl text-sm font-medium transition-all min-w-[72px]"
               >
-                Kirim
+                {isLoading ? "⏳" : "Kirim"}
               </button>
             </div>
 
@@ -503,33 +547,3 @@ export default function ChatPage() {
   );
 }
 
-function getReExplanation(topic: string, mapel: string, step: number): string {
-  const topicLow = topic.toLowerCase();
-  if (mapel === "Matematika" && topicLow.includes("spldv")) {
-    return "Bayangkan kamu punya 2 ember (x dan y) dengan jumlah air berbeda. Eliminasi = kita ingin menghilangkan 1 ember supaya bisa tahu isi ember lainnya. Caranya: samakan jumlah ember yang mau dihilangkan, lalu kurangkan kedua persamaan.";
-  }
-  if (mapel === "Fisika" && (topicLow.includes("newton") || topicLow.includes("gaya"))) {
-    return "Ingat: F = m × a. Gaya itu seperti dorongan. Kalau kamu dorong meja (F) dan meja punya berat (m), percepatan geraknya (a) tergantung dari keduanya. FBD = gambar semua gaya yang ada, jangan ada yang ketinggalan!";
-  }
-  if (mapel === "Kimia" && topicLow.includes("mol")) {
-    return "Mol itu seperti 'lusin' tapi untuk molekul. 1 mol = 6,02×10²³ partikel. Kalau kamu punya massa suatu zat, bagi dengan massa molnya (Mr) untuk dapat jumlah mol. Sesederhana itu!";
-  }
-  if (mapel === "Biologi" && topicLow.includes("mendel")) {
-    return "Gamet itu sel reproduksi yang hanya punya 1 alel dari setiap gen. Induk AaBb punya gen A/a dan B/b. Setiap gamet ambil 1 dari masing-masing: bisa AB, Ab, aB, atau ab. Jadi ada 4 kemungkinan gamet.";
-  }
-  return "Coba kita lihat dari sudut yang berbeda. Bayangkan konsep ini dalam kehidupan nyata: apa contoh paling sederhana yang kamu kenal?";
-}
-
-function getAlternativeExample(topic: string, mapel: string): string {
-  const topicLow = topic.toLowerCase();
-  if (mapel === "Matematika" && topicLow.includes("spldv")) {
-    return "Contoh nyata:\nBeli 2 apel + 1 jeruk = Rp15.000\nBeli 2 apel + 3 jeruk = Rp23.000\n\nEliminasi: kurangkan → 2 jeruk = Rp8.000 → 1 jeruk = Rp4.000\nSubstitusi: 2 apel + 4.000 = 15.000 → 2 apel = 11.000 → 1 apel = Rp5.500";
-  }
-  if (mapel === "Fisika" && (topicLow.includes("newton") || topicLow.includes("gaya"))) {
-    return "Contoh: Benda 5 kg ditarik gaya 20 N ke kanan, ada gesekan 5 N ke kiri.\nFBD: → F=20N, ← f=5N\nF_net = 20 - 5 = 15 N\na = F_net/m = 15/5 = 3 m/s²";
-  }
-  if (mapel === "Kimia" && topicLow.includes("mol")) {
-    return "Contoh: Berapa mol 36 gram air (H₂O)?\nMr H₂O = 2(1) + 16 = 18 g/mol\nn = massa/Mr = 36/18 = 2 mol\nArtinya ada 2 × 6,02×10²³ = 1,204×10²⁴ molekul air!";
-  }
-  return "Coba perhatikan contoh dengan angka yang lebih kecil dan sederhana untuk melihat polanya terlebih dahulu, baru naikkan kompleksitasnya...";
-}

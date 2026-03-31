@@ -18,38 +18,44 @@ body {
 }
 
 /* ═══════════════════════════════════════════════════════
-   LIGHT MODE — override Tailwind v4 CSS custom properties
-   so ALL bg-neutral-* / text-neutral-* / border-neutral-*
-   classes automatically flip to light equivalents.
+   LIGHT MODE — Sky Blue kombinasi
+   Page: #e0f2fe (sky-100) · Panel: #ffffff · Card: #f0f9ff
    ═══════════════════════════════════════════════════════ */
 html.light {
   color-scheme: light;
 
-  /* Neutral scale — reversed mapping dark→light */
-  --color-neutral-950: oklch(96.5% 0.004 264);   /* page bg  → near-white */
-  --color-neutral-900: oklch(92%   0.006 264);   /* panel bg → very light */
-  --color-neutral-800: oklch(85%   0.010 264);   /* card bg  → light gray */
-  --color-neutral-700: oklch(74%   0.012 264);   /* border   → medium gray */
-  --color-neutral-600: oklch(60%   0.014 264);   /* muted    → medium */
-  --color-neutral-500: oklch(48%   0.014 264);   /* subtitle → medium dark */
-  --color-neutral-400: oklch(38%   0.012 264);   /* body text→ slate */
-  --color-neutral-300: oklch(28%   0.010 264);   /* text     → dark slate */
-  --color-neutral-200: oklch(20%   0.008 264);   /* heading  → near black */
-  --color-neutral-100: oklch(13%   0.006 264);   /* bold     → near black */
+  /* Background scale: bright sky blue → white */
+  --color-neutral-950: #e0f2fe;   /* page bg  → sky-100   */
+  --color-neutral-900: #ffffff;   /* panel bg → white      */
+  --color-neutral-800: #f0f9ff;   /* card bg  → sky-50     */
+  --color-neutral-700: #bae6fd;   /* border   → sky-200    */
+  --color-neutral-600: #7dd3fc;   /* subtle   → sky-300    */
+
+  /* Text scale: slate gray tones for legibility */
+  --color-neutral-500: #64748b;   /* muted    → slate-500  */
+  --color-neutral-400: #475569;   /* secondary→ slate-600  */
+  --color-neutral-300: #334155;   /* body     → slate-700  */
+  --color-neutral-200: #1e293b;   /* heading  → slate-800  */
+  --color-neutral-100: #0f172a;   /* bold     → slate-900  */
 
   /* white → dark so text-white / bg-white elements flip */
-  --color-white: oklch(13% 0 0);
+  --color-white: #0f172a;
 }
 
 html.light body {
-  background: oklch(96.5% 0.004 264) !important;
-  color: oklch(18% 0.008 264) !important;
+  background: #e0f2fe !important;
+  color: #1e293b !important;
 }
 
 /* Sticky headers and panels need the light bg explicitly */
 html.light header {
-  background-color: oklch(93% 0.006 264) !important;
-  border-color: oklch(83% 0.010 264) !important;
+  background-color: #ffffff !important;
+  border-color: #bae6fd !important;
+}
+
+/* Cards/sections */
+html.light .bg-neutral-900\/80 {
+  background-color: rgba(255, 255, 255, 0.92) !important;
 }
 
 /* ─── SCROLLBAR ─── */
@@ -58,8 +64,8 @@ html.light header {
 ::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: #555; }
 
-html.light ::-webkit-scrollbar-thumb { background: #94a3b8; }
-html.light ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+html.light ::-webkit-scrollbar-thumb { background: #7dd3fc; }
+html.light ::-webkit-scrollbar-thumb:hover { background: #38bdf8; }
 
 /* ─── SELECTION ─── */
 ::selection {
@@ -68,8 +74,8 @@ html.light ::-webkit-scrollbar-thumb:hover { background: #64748b; }
 }
 
 html.light ::selection {
-  background: rgba(99, 102, 241, 0.25);
-  color: #0f172a;
+  background: rgba(14, 165, 233, 0.3);
+  color: #0c4a6e;
 }
 
 /* ─── ANIMATIONS ─── */
