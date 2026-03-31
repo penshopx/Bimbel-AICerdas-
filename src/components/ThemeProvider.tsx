@@ -30,19 +30,19 @@ const DARK_VARS: Record<string, string> = {
 };
 
 const LIGHT_VARS: Record<string, string> = {
-  "--color-neutral-950": "oklch(97% 0.003 264)",
-  "--color-neutral-900": "oklch(93% 0.006 264)",
-  "--color-neutral-800": "oklch(86% 0.010 264)",
-  "--color-neutral-700": "oklch(75% 0.012 264)",
-  "--color-neutral-600": "oklch(62% 0.012 264)",
-  "--color-neutral-500": "oklch(50% 0.012 264)",
-  "--color-neutral-400": "oklch(38% 0.010 264)",
-  "--color-neutral-300": "oklch(28% 0.008 264)",
-  "--color-neutral-200": "oklch(19% 0.006 264)",
-  "--color-neutral-100": "oklch(12% 0.004 264)",
-  "--color-white": "oklch(12% 0 0)",
-  "--body-bg": "#f1f5f9",
-  "--body-color": "#0f172a",
+  "--color-neutral-950": "#f8fafc",   /* page background — very light gray */
+  "--color-neutral-900": "#ffffff",   /* panel/card background — white */
+  "--color-neutral-800": "#f1f5f9",   /* subtle card bg */
+  "--color-neutral-700": "#e2e8f0",   /* border color */
+  "--color-neutral-600": "#cbd5e1",   /* muted border */
+  "--color-neutral-500": "#94a3b8",   /* placeholder / faint text */
+  "--color-neutral-400": "#64748b",   /* body text */
+  "--color-neutral-300": "#475569",   /* secondary text */
+  "--color-neutral-200": "#334155",   /* primary text */
+  "--color-neutral-100": "#1e293b",   /* heading text */
+  "--color-white": "#0f172a",         /* text-white → near black in light mode */
+  "--body-bg": "#f8fafc",
+  "--body-color": "#1e293b",
 };
 
 function applyTheme(t: Theme) {
