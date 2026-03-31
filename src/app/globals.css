@@ -14,82 +14,52 @@ html {
 body {
   background: #0a0a0a;
   color: #ededed;
-  transition: background 0.3s ease, color 0.3s ease;
+  transition: background 0.25s ease, color 0.25s ease;
 }
 
-/* ─── LIGHT MODE OVERRIDES ─── */
+/* ═══════════════════════════════════════════════════════
+   LIGHT MODE — override Tailwind v4 CSS custom properties
+   so ALL bg-neutral-* / text-neutral-* / border-neutral-*
+   classes automatically flip to light equivalents.
+   ═══════════════════════════════════════════════════════ */
 html.light {
   color-scheme: light;
+
+  /* Neutral scale — reversed mapping dark→light */
+  --color-neutral-950: oklch(96.5% 0.004 264);   /* page bg  → near-white */
+  --color-neutral-900: oklch(92%   0.006 264);   /* panel bg → very light */
+  --color-neutral-800: oklch(85%   0.010 264);   /* card bg  → light gray */
+  --color-neutral-700: oklch(74%   0.012 264);   /* border   → medium gray */
+  --color-neutral-600: oklch(60%   0.014 264);   /* muted    → medium */
+  --color-neutral-500: oklch(48%   0.014 264);   /* subtitle → medium dark */
+  --color-neutral-400: oklch(38%   0.012 264);   /* body text→ slate */
+  --color-neutral-300: oklch(28%   0.010 264);   /* text     → dark slate */
+  --color-neutral-200: oklch(20%   0.008 264);   /* heading  → near black */
+  --color-neutral-100: oklch(13%   0.006 264);   /* bold     → near black */
+
+  /* white → dark so text-white / bg-white elements flip */
+  --color-white: oklch(13% 0 0);
 }
 
 html.light body {
-  background: #f1f5f9 !important;
-  color: #0f172a !important;
+  background: oklch(96.5% 0.004 264) !important;
+  color: oklch(18% 0.008 264) !important;
 }
 
-/* Backgrounds */
-html.light .bg-neutral-950  { background-color: #f1f5f9 !important; }
-html.light .bg-neutral-900  { background-color: #e2e8f0 !important; }
-html.light .bg-neutral-800  { background-color: #cbd5e1 !important; }
-html.light .bg-neutral-700  { background-color: #94a3b8 !important; }
-
-/* Opacity variants */
-html.light .bg-neutral-950\/50 { background-color: rgba(241,245,249,0.5) !important; }
-html.light .bg-neutral-900\/80 { background-color: rgba(226,232,240,0.9) !important; }
-html.light .bg-neutral-900\/50 { background-color: rgba(226,232,240,0.5) !important; }
-html.light .bg-neutral-900\/30 { background-color: rgba(226,232,240,0.3) !important; }
-html.light .bg-neutral-800\/50 { background-color: rgba(203,213,225,0.5) !important; }
-html.light .bg-neutral-800\/30 { background-color: rgba(203,213,225,0.3) !important; }
-
-/* Text */
-html.light .text-white        { color: #0f172a !important; }
-html.light .text-neutral-100  { color: #0f172a !important; }
-html.light .text-neutral-200  { color: #1e293b !important; }
-html.light .text-neutral-300  { color: #334155 !important; }
-html.light .text-neutral-400  { color: #475569 !important; }
-html.light .text-neutral-500  { color: #64748b !important; }
-html.light .text-neutral-600  { color: #94a3b8 !important; }
-
-/* Borders */
-html.light .border-neutral-800 { border-color: #cbd5e1 !important; }
-html.light .border-neutral-700 { border-color: #94a3b8 !important; }
-html.light .border-neutral-600 { border-color: #64748b !important; }
-
-/* Hover states */
-html.light .hover\:bg-neutral-800:hover { background-color: #e2e8f0 !important; }
-html.light .hover\:bg-neutral-700:hover { background-color: #cbd5e1 !important; }
-html.light .hover\:text-white:hover     { color: #0f172a !important; }
-
-/* Gradient adjustments */
-html.light .from-neutral-900   { --tw-gradient-from: #e2e8f0 !important; }
-html.light .to-neutral-950     { --tw-gradient-to: #f1f5f9 !important; }
-html.light .via-neutral-900    { --tw-gradient-via: #e8edf4 !important; }
-
-/* Ring */
-html.light .ring-neutral-800   { --tw-ring-color: #cbd5e1 !important; }
-
-/* Scrollbar in light mode */
-html.light ::-webkit-scrollbar-thumb { background: #94a3b8; }
-html.light ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+/* Sticky headers and panels need the light bg explicitly */
+html.light header {
+  background-color: oklch(93% 0.006 264) !important;
+  border-color: oklch(83% 0.010 264) !important;
+}
 
 /* ─── SCROLLBAR ─── */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #555; }
 
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #333;
-  border-radius: 3px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #555;
-}
+html.light ::-webkit-scrollbar-thumb { background: #94a3b8; }
+html.light ::-webkit-scrollbar-thumb:hover { background: #64748b; }
 
 /* ─── SELECTION ─── */
 ::selection {
