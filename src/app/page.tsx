@@ -8,6 +8,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="text-xl font-bold text-indigo-400">🎓 CerdasAI</div>
           <nav className="flex items-center gap-4">
+            <Link href="/chat" className="text-sm text-emerald-400 font-medium hover:text-emerald-300 transition-colors">Chatbot</Link>
             <Link href="/tutor" className="text-sm text-neutral-400 hover:text-white transition-colors">Tutor</Link>
             <Link href="/leveling" className="text-sm text-neutral-400 hover:text-white transition-colors">Diagnostik</Link>
             <Link href="/exam-sprint" className="text-sm text-neutral-400 hover:text-white transition-colors">Exam Sprint</Link>
@@ -39,6 +40,9 @@ export default function Home() {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
+          <Link href="/chat" className="bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-3 rounded-xl text-sm font-bold transition-all shadow-lg shadow-emerald-500/20">
+            Chatbot AI (Interaktif)
+          </Link>
           <Link href="/leveling" className="bg-green-600 hover:bg-green-500 text-white px-8 py-3 rounded-xl text-sm font-medium transition-all shadow-lg shadow-green-500/20">
             Mulai Diagnostik
           </Link>
@@ -48,6 +52,51 @@ export default function Home() {
           <Link href="/dashboard" className="bg-neutral-800 hover:bg-neutral-700 text-neutral-300 px-8 py-3 rounded-xl text-sm font-medium transition-all border border-neutral-700">
             Lihat Progress
           </Link>
+        </div>
+      </section>
+
+      {/* Chatbot Feature Highlight */}
+      <section className="max-w-5xl mx-auto px-4 py-12">
+        <div className="bg-gradient-to-br from-emerald-600/20 to-teal-600/20 border border-emerald-500/30 rounded-2xl p-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+            <div>
+              <div className="text-xs font-semibold text-emerald-400 uppercase tracking-wider mb-2">Fitur Utama</div>
+              <h2 className="text-2xl font-bold mb-3">Chatbot Agentic Interaktif</h2>
+              <p className="text-sm text-neutral-300 mb-4">
+                Bukan sekadar chatbot biasa. Sistem multi-agent dengan pola pembelajaran yang membuat siswa aktif berpikir:
+              </p>
+              <ul className="space-y-2 text-sm text-neutral-400">
+                <li className="flex items-center gap-2"><span className="text-emerald-400">1.</span> Chatbot tanya balik untuk memperjelas</li>
+                <li className="flex items-center gap-2"><span className="text-emerald-400">2.</span> Step-by-step + cek paham tiap langkah</li>
+                <li className="flex items-center gap-2"><span className="text-emerald-400">3.</span> Siswa coba dulu, baru diberi opsi pilihan</li>
+                <li className="flex items-center gap-2"><span className="text-emerald-400">4.</span> Kunci jawaban + pembahasan + referensi</li>
+              </ul>
+            </div>
+            <div className="space-y-3">
+              <div className="bg-neutral-900/50 rounded-xl p-3 border border-neutral-700">
+                <div className="text-xs text-emerald-400 mb-1">Kak Ahli (Orchestrator SMA)</div>
+                <div className="text-sm text-neutral-200">Kamu mau belajar Fisika, Kimia, atau Biologi?</div>
+              </div>
+              <div className="bg-indigo-600/20 rounded-xl p-3 border border-indigo-500/30 ml-8">
+                <div className="text-xs text-indigo-400 mb-1">Siswa</div>
+                <div className="text-sm text-neutral-200">Fisika, topik Hukum Newton</div>
+              </div>
+              <div className="bg-neutral-900/50 rounded-xl p-3 border border-neutral-700">
+                <div className="text-xs text-emerald-400 mb-1">Kak Fisika (Agen Fisika)</div>
+                <div className="text-sm text-neutral-200">Sebelum aku bantu, kamu sudah punya langkah awal? Coba tulis 1 langkah pertama...</div>
+              </div>
+              <div className="flex gap-2 mt-2">
+                <span className="text-xs bg-emerald-500/20 text-emerald-400 px-2 py-1 rounded">Sudah paham</span>
+                <span className="text-xs bg-yellow-500/20 text-yellow-400 px-2 py-1 rounded">Belum paham</span>
+                <span className="text-xs bg-blue-500/20 text-blue-400 px-2 py-1 rounded">Pakai contoh lain</span>
+              </div>
+            </div>
+          </div>
+          <div className="mt-6 text-center">
+            <Link href="/chat" className="inline-block bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-3 rounded-xl text-sm font-bold transition-all">
+              Coba Chatbot Sekarang
+            </Link>
+          </div>
         </div>
       </section>
 

@@ -176,6 +176,10 @@ export default function DashboardPage() {
                 Aksi Cepat
               </h3>
               <div className="grid grid-cols-3 gap-2">
+                <Link href="/chat" className="bg-emerald-500/20 border border-emerald-500/30 rounded-lg p-3 text-center hover:bg-emerald-500/30 transition-all">
+                  <div className="text-lg mb-1">🤖</div>
+                  <div className="text-xs text-emerald-400 font-semibold">Chatbot</div>
+                </Link>
                 <Link href="/leveling" className="bg-green-500/10 border border-green-500/20 rounded-lg p-3 text-center hover:bg-green-500/20 transition-all">
                   <div className="text-lg mb-1">📊</div>
                   <div className="text-xs text-green-400">Diagnostik</div>
