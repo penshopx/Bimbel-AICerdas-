@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { ThemeToggleInline } from "@/components/ThemeToggle";
 
 type Rumpun = "saintek" | "soshum";
 type Durasi = 14 | 30 | 60;
@@ -106,6 +107,7 @@ export default function BimTestPage() {
             <Link href="/chat" className="text-sm text-emerald-400 hover:text-emerald-300 transition-colors hidden sm:block">Chatbot</Link>
             <Link href="/leveling" className="text-sm text-neutral-400 hover:text-white transition-colors hidden sm:block">Diagnostik</Link>
             <Link href="/dashboard" className="text-sm text-neutral-400 hover:text-white transition-colors hidden sm:block">Dashboard</Link>
+            <ThemeToggleInline />
           </nav>
         </div>
       </header>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ThemeToggleInline } from "@/components/ThemeToggle";
 
 const STATS = [
   { value: "7", label: "Agen AI Aktif", icon: "🤖", color: "text-indigo-400" },
@@ -447,6 +448,7 @@ export default function Home() {
             <Link href="/review" className="hidden md:block text-xs sm:text-sm text-neutral-400 hover:text-white transition-colors px-2 py-1.5 rounded-lg hover:bg-neutral-800">Review</Link>
             <Link href="/materi" className="hidden lg:block text-xs sm:text-sm text-neutral-400 hover:text-white transition-colors px-2 py-1.5 rounded-lg hover:bg-neutral-800">Materi</Link>
             <Link href="/dashboard" className="text-xs sm:text-sm bg-indigo-600 hover:bg-indigo-500 text-white px-3 py-1.5 rounded-lg transition-colors font-medium">Dashboard</Link>
+            <ThemeToggleInline />
           </nav>
         </div>
       </header>

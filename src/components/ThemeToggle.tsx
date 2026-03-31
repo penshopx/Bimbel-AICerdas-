@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 
-const LIGHT: Record<string, string> = {
+const LIGHT_VARS: Record<string, string> = {
   "--color-neutral-950": "#f8fafc",
   "--color-neutral-900": "#ffffff",
   "--color-neutral-800": "#f1f5f9",
@@ -16,30 +16,27 @@ const LIGHT: Record<string, string> = {
   "--color-white": "#0f172a",
 };
 
-const DARK_KEYS = Object.keys(LIGHT);
-
 function applyLight() {
   const r = document.documentElement;
-  for (const [k, v] of Object.entries(LIGHT)) r.style.setProperty(k, v);
+  for (const [k, v] of Object.entries(LIGHT_VARS)) r.style.setProperty(k, v);
   document.body.style.background = "#f8fafc";
   document.body.style.color = "#1e293b";
 }
 
 function applyDark() {
   const r = document.documentElement;
-  for (const k of DARK_KEYS) r.style.removeProperty(k);
+  for (const k of Object.keys(LIGHT_VARS)) r.style.removeProperty(k);
   document.body.style.background = "";
   document.body.style.color = "";
 }
 
-export default function ThemeToggle() {
+function useThemeState() {
   const [light, setLight] = useState(false);
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     setMounted(true);
-    const saved = localStorage.getItem("cerdasai-theme");
-    if (saved === "light") {
+    if (localStorage.getItem("cerdasai-theme") === "light") {
       setLight(true);
       applyLight();
     } else {
@@ -55,50 +52,78 @@ export default function ThemeToggle() {
     else applyDark();
   }, [light]);
 
+  return { light, mounted, toggle };
+}
+
+/* ─── Inline variant: untuk di dalam navbar ─── */
+export function ThemeToggleInline() {
+  const { light, mounted, toggle } = useThemeState();
+
+  if (!mounted) {
+    return (
+      <div style={{ width: 32, height: 32, borderRadius: 8, opacity: 0 }} />
+    );
+  }
+
+  return (
+    <button
+      onClick={toggle}
+      title={light ? "Ganti ke Mode Gelap" : "Ganti ke Mode Terang"}
+      aria-label={light ? "Mode Gelap" : "Mode Terang"}
+      style={{
+        width: 32,
+        height: 32,
+        borderRadius: 8,
+        border: "1.5px solid rgba(99,102,241,0.4)",
+        background: light ? "rgba(255,255,255,0.9)" : "rgba(99,102,241,0.15)",
+        color: light ? "#4338ca" : "#a5b4fc",
+        cursor: "pointer",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        flexShrink: 0,
+        transition: "all 0.2s",
+      }}
+    >
+      {light ? "🌙" : "☀️"}
+    </button>
+  );
+}
+
+/* ─── Floating variant: fixed di pojok kanan bawah ─── */
+export default function ThemeToggle() {
+  const { light, mounted, toggle } = useThemeState();
+
   if (!mounted) return null;
 
   return (
     <button
       onClick={toggle}
-      aria-label={light ? "Mode Gelap" : "Mode Terang"}
       title={light ? "Ganti ke Mode Gelap" : "Ganti ke Mode Terang"}
+      aria-label={light ? "Mode Gelap" : "Mode Terang"}
       style={{
         position: "fixed",
-        bottom: "88px",
+        bottom: "96px",
         right: "16px",
         zIndex: 99999,
-        width: "44px",
-        height: "44px",
+        width: "40px",
+        height: "40px",
         borderRadius: "50%",
-        border: light
-          ? "2px solid #6366f1"
-          : "2px solid rgba(99,102,241,0.5)",
-        background: light
-          ? "#6366f1"
-          : "rgba(99,102,241,0.15)",
-        color: light ? "#ffffff" : "#a5b4fc",
+        border: "2px solid rgba(99,102,241,0.5)",
+        background: light ? "#6366f1" : "rgba(30,27,75,0.9)",
+        color: light ? "#fff" : "#a5b4fc",
         cursor: "pointer",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
+        boxShadow: "0 2px 12px rgba(99,102,241,0.4)",
         backdropFilter: "blur(8px)",
-        boxShadow: "0 4px 12px rgba(99,102,241,0.35)",
-        transition: "all 0.25s ease",
-        WebkitTapHighlightColor: "transparent",
+        fontSize: "16px",
+        lineHeight: 1,
+        transition: "all 0.2s",
       }}
     >
-      {light ? (
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-          fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-      ) : (
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-          fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <circle cx="12" cy="12" r="4"/>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-        </svg>
-      )}
+      {light ? "🌙" : "☀️"}
     </button>
   );
 }

@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
+import { ThemeToggleInline } from "@/components/ThemeToggle";
 import {
   JenjangChat, StudentProfile, ChatMessage, ChatStep, SessionMode,
   createBotMessage, createStudentMessage, processOnboardingStep,
@@ -254,6 +255,7 @@ export default function ChatPage() {
             <Link href="/tutor" className="text-sm text-neutral-400 hover:text-white transition-colors hidden sm:block">Tutor</Link>
             <Link href="/review" className="text-sm text-neutral-400 hover:text-white transition-colors hidden sm:block">Review</Link>
             <Link href="/dashboard" className="text-sm text-neutral-400 hover:text-white transition-colors hidden sm:block">Dashboard</Link>
+            <ThemeToggleInline />
           </nav>
         </div>
       </header>

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Jenjang, LevelingOutput, LevelingInput, evaluateLeveling, JENJANG_CONFIG } from "@/types";
+import { ThemeToggleInline } from "@/components/ThemeToggle";
 
 interface DiagnosticQuestion {
   id: string;
@@ -168,6 +169,7 @@ export default function LevelingPage() {
             {step === "diagnostic" && jenjang && (
               <span className="text-xs text-neutral-500">{currentQuestion + 1} / {totalQuestions}</span>
             )}
+            <ThemeToggleInline />
           </div>
         </div>
       </header>
