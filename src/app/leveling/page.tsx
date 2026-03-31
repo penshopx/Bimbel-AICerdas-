@@ -445,6 +445,141 @@ export default function LevelingPage() {
               </div>
             )}
 
+            {/* Per-Level Breakdown */}
+            {(() => {
+              const levels = [1, 2, 3] as const;
+              return (
+                <div className="bg-neutral-800/30 border border-neutral-700 rounded-xl p-4">
+                  <div className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-3">📊 Analisis Per Tingkat Kesulitan</div>
+                  <div className="space-y-2.5">
+                    {levels.map(level => {
+                      const levelQ = questions.filter(q => q.level === level);
+                      const levelCorrect = levelQ.filter(q => answers[q.id] === q.correct).length;
+                      const levelScore = levelQ.length > 0 ? Math.round((levelCorrect / levelQ.length) * 100) : 0;
+                      const levelLabels: Record<number, string> = { 1: "Dasar — Fundamental", 2: "Menengah — Aplikasi", 3: "Lanjut — Analisis" };
+                      const levelColors: Record<number, string> = { 1: "text-green-400 bg-green-400", 2: "text-amber-400 bg-amber-400", 3: "text-red-400 bg-red-400" };
+                      const [tc, bc] = levelColors[level].split(" ");
+                      if (levelQ.length === 0) return null;
+                      return (
+                        <div key={level}>
+                          <div className="flex items-center justify-between mb-1">
+                            <span className={`text-[10px] font-semibold ${tc}`}>Tingkat {level} — {levelLabels[level]}</span>
+                            <span className={`text-[10px] font-bold ${tc}`}>{levelCorrect}/{levelQ.length} benar ({levelScore}%)</span>
+                          </div>
+                          <div className="w-full bg-neutral-700 rounded-full h-2">
+                            <div className={`h-2 rounded-full ${bc}`} style={{ width: `${levelScore}%` }} />
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })()}
+
+            {/* Competency Zone Analysis */}
+            {(() => {
+              const literasiQ = questions.filter(q => q.area === "literasi" || q.area === "observasi");
+              const numerasiQ = questions.filter(q => q.area === "numerasi" || q.area === "logika");
+              const lScore = literasiQ.length > 0 ? Math.round((literasiQ.filter(q => answers[q.id] === q.correct).length / literasiQ.length) * 100) : 0;
+              const nScore = numerasiQ.length > 0 ? Math.round((numerasiQ.filter(q => answers[q.id] === q.correct).length / numerasiQ.length) * 100) : 0;
+              const zones = [
+                { area: "Literasi", score: lScore, strong: lScore >= 70 ? ["Memahami teks eksplisit", "Mengidentifikasi informasi utama"] : [], weak: lScore < 70 ? ["Inferensi & kalimat implisit", "Hubungan antar ide"] : [] },
+                { area: "Numerasi", score: nScore, strong: nScore >= 70 ? ["Operasi bilangan dasar", "Pola & urutan angka"] : [], weak: nScore < 70 ? ["Penalaran kuantitatif", "Aplikasi matematika kontekstual"] : [] },
+              ];
+              return (
+                <div className="bg-neutral-800/30 border border-neutral-700 rounded-xl p-4">
+                  <div className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-3">🎯 Zona Kompetensi</div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    {zones.map(zone => {
+                      const zoneColor = zone.score >= 75 ? "border-green-500/30 bg-green-500/5" : zone.score >= 55 ? "border-amber-500/30 bg-amber-500/5" : "border-red-500/30 bg-red-500/5";
+                      const scoreColor = zone.score >= 75 ? "text-green-400" : zone.score >= 55 ? "text-amber-400" : "text-red-400";
+                      const zoneLabel = zone.score >= 75 ? "Zona Kuat" : zone.score >= 55 ? "Zona Berkembang" : "Zona Perlu Intervensi";
+                      const zoneLabelColor = zone.score >= 75 ? "text-green-400" : zone.score >= 55 ? "text-amber-400" : "text-red-400";
+                      return (
+                        <div key={zone.area} className={`border rounded-xl p-3 ${zoneColor}`}>
+                          <div className="flex items-center justify-between mb-2">
+                            <span className="text-xs font-bold text-neutral-200">{zone.area}</span>
+                            <span className={`text-xs font-bold ${scoreColor}`}>{zone.score}%</span>
+                          </div>
+                          <div className={`text-[10px] font-semibold ${zoneLabelColor} mb-2`}>{zoneLabel}</div>
+                          {zone.strong.length > 0 && (
+                            <div className="mb-1.5">
+                              <div className="text-[9px] text-neutral-500 mb-1">Kekuatan:</div>
+                              {zone.strong.map((s, i) => (
+                                <div key={i} className="text-[10px] text-green-300 flex items-center gap-1">
+                                  <span className="text-green-400">✓</span> {s}
+                                </div>
+                              ))}
+                            </div>
+                          )}
+                          {zone.weak.length > 0 && (
+                            <div>
+                              <div className="text-[9px] text-neutral-500 mb-1">Perlu dikuatkan:</div>
+                              {zone.weak.map((w, i) => (
+                                <div key={i} className="text-[10px] text-amber-300 flex items-center gap-1">
+                                  <span className="text-amber-400">→</span> {w}
+                                </div>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })()}
+
+            {/* Recommended First Topics */}
+            {jenjang && (() => {
+              const topicsMap: Record<string, { topik: string; mapel: string; alasan: string }[]> = {
+                TK: [
+                  { topik: "Mengenal Huruf A-Z", mapel: "Literasi", alasan: "Fondasi membaca — wajib dikuasai sebelum belajar membaca kata" },
+                  { topik: "Berhitung 1-20", mapel: "Numerasi", alasan: "Dasar numerasi — menghitung benda konkret secara langsung" },
+                  { topik: "Mengenal Bentuk & Warna", mapel: "Observasi", alasan: "Kemampuan klasifikasi visual yang mendukung logika" },
+                ],
+                SD: [
+                  { topik: "Membaca Pemahaman — Menemukan Ide Pokok", mapel: "Bahasa Indonesia", alasan: "Keterampilan literasi utama — diuji di semua mata pelajaran" },
+                  { topik: "Operasi Bilangan Bulat & Pecahan", mapel: "Matematika", alasan: "Fondasi numerasi — semua topik matematik berasal dari sini" },
+                  { topik: "Tata Kalimat & Ejaan", mapel: "Bahasa Indonesia", alasan: "Komunikasi tertulis yang baik mendukung semua aspek belajar" },
+                ],
+                SMP: [
+                  { topik: "Persamaan Linear Satu Variabel", mapel: "Matematika", alasan: "Prasyarat SPLDV — wajib dikuasai sebelum lanjut aljabar" },
+                  { topik: "Literasi Teks Argumentasi", mapel: "Bahasa Indonesia", alasan: "Teks argumentasi sering muncul di soal HOTS dan AKM" },
+                  { topik: "Gaya & Gerak (Fisika Dasar)", mapel: "IPA", alasan: "Fondasi IPA — berlanjut ke Hukum Newton dan Energi" },
+                ],
+                SMA: [
+                  { topik: "SPLDV & Sistem Persamaan", mapel: "Matematika", alasan: "Prasyarat Fungsi & Kalkulus — sangat sering di UTBK" },
+                  { topik: "GLB & GLBB — Kinematika", mapel: "Fisika", alasan: "Fondasi Fisika SMA — berlanjut ke Newton, Energi, Momentum" },
+                  { topik: "Konsep Mol & Stoikiometri", mapel: "Kimia", alasan: "Fondasi Kimia — dibutuhkan untuk semua topik kimia lanjut" },
+                ],
+                SMK: [
+                  { topik: "Literasi Bisnis & Memo Dinas", mapel: "Bahasa Indonesia", alasan: "Komunikasi profesional — dibutuhkan langsung di dunia kerja" },
+                  { topik: "Matematika Keuangan Dasar", mapel: "Matematika", alasan: "Bunga, laba/rugi, BEP — aplikasi langsung di bisnis" },
+                  { topik: "K3 & SOP Kerja", mapel: "Vokasi", alasan: "Wajib untuk sertifikasi dan keselamatan kerja" },
+                ],
+              };
+              const topics = topicsMap[jenjang] || [];
+              return (
+                <div className="bg-neutral-800/30 border border-neutral-700 rounded-xl p-4">
+                  <div className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-3">🚀 Topik Pertama yang Direkomendasikan</div>
+                  <div className="space-y-2">
+                    {topics.map((t, i) => (
+                      <div key={i} className="flex items-start gap-3 p-2.5 rounded-lg bg-neutral-800/50 border border-neutral-700">
+                        <div className="w-5 h-5 rounded-full bg-indigo-500/20 border border-indigo-500/30 text-indigo-400 text-[10px] font-bold flex items-center justify-center flex-shrink-0 mt-0.5">{i+1}</div>
+                        <div>
+                          <div className="text-xs font-medium text-neutral-100">{t.topik}</div>
+                          <div className="text-[10px] text-indigo-400 mb-1">{t.mapel}</div>
+                          <div className="text-[10px] text-neutral-500 leading-relaxed">{t.alasan}</div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              );
+            })()}
+
             {/* Review Answers */}
             <div className="bg-neutral-800/30 border border-neutral-700 rounded-xl p-4">
               <div className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-3">Rekap Jawaban</div>

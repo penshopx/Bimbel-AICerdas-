@@ -45,11 +45,13 @@ const WEEKLY_SESSIONS = [
 ];
 
 const ACTIVITY_FEED = [
-  { topic: "SPLDV — Eliminasi", subject: "Matematika", score: 72, time: "1 jam lalu", icon: "📐", trend: "up" },
-  { topic: "Stoikiometri: Pereaksi Pembatas", subject: "Kimia", score: 58, time: "kemarin", icon: "🧪", trend: "up" },
-  { topic: "Hukum Newton II (Percepatan)", subject: "Fisika", score: 44, time: "2 hari lalu", icon: "⚡", trend: "down" },
-  { topic: "Genetika Mendel — Dihibrid", subject: "Biologi", score: 32, time: "3 hari lalu", icon: "🧬", trend: "down" },
-  { topic: "Faktorisasi Aljabar", subject: "Matematika", score: 65, time: "4 hari lalu", icon: "📐", trend: "up" },
+  { topic: "SPLDV — Eliminasi", subject: "Matematika", score: 72, prevScore: 55, time: "1 jam lalu", icon: "📐", trend: "up", duration: "35 mnt", soal: 20, benar: 14 },
+  { topic: "Stoikiometri: Pereaksi Pembatas", subject: "Kimia", score: 58, prevScore: 48, time: "kemarin", icon: "🧪", trend: "up", duration: "28 mnt", soal: 15, benar: 9 },
+  { topic: "Hukum Newton II (Percepatan)", subject: "Fisika", score: 44, prevScore: 50, time: "2 hari lalu", icon: "⚡", trend: "down", duration: "42 mnt", soal: 18, benar: 8 },
+  { topic: "Genetika Mendel — Dihibrid", subject: "Biologi", score: 32, prevScore: 35, time: "3 hari lalu", icon: "🧬", trend: "down", duration: "31 mnt", soal: 20, benar: 6 },
+  { topic: "Faktorisasi Aljabar", subject: "Matematika", score: 65, prevScore: 58, time: "4 hari lalu", icon: "📐", trend: "up", duration: "25 mnt", soal: 12, benar: 8 },
+  { topic: "Konsep Mol & Massa Molar", subject: "Kimia", score: 60, prevScore: 52, time: "5 hari lalu", icon: "🧪", trend: "up", duration: "38 mnt", soal: 15, benar: 9 },
+  { topic: "GLB & GLBB — Kinematika", subject: "Fisika", score: 70, prevScore: 65, time: "6 hari lalu", icon: "⚡", trend: "up", duration: "20 mnt", soal: 10, benar: 7 },
 ];
 
 const SPACED_REVIEW = [
@@ -66,6 +68,88 @@ const RECOMMENDATIONS = [
   { priority: "🟡", label: "Drill & Variasi", topic: "SPLDV Sistem Persamaan", subject: "Matematika", score: 55, action: "Drill", reason: "Sudah paham dasar, perlu percepatan dan soal HOTS" },
   { priority: "🔵", label: "Lanjut Topik", topic: "Reaksi Redoks → Elektrokimia", subject: "Kimia", score: 65, action: "Lanjut", reason: "Skor cukup — siap lanjut ke topik berikutnya" },
 ];
+
+const LEARNING_PATH: Record<string, {
+  chain: { topic: string; status: "done" | "active" | "locked"; score?: number; prerequisite?: string }[];
+  nextRecommended: string;
+  estimatedWeeks: number;
+}> = {
+  Matematika: {
+    chain: [
+      { topic: "Operasi Bilangan & Aljabar Dasar", status: "done", score: 85 },
+      { topic: "Persamaan Linear Satu Variabel", status: "done", score: 72 },
+      { topic: "SPLDV (Eliminasi & Substitusi)", status: "active", score: 55, prerequisite: "Persamaan Linear" },
+      { topic: "Fungsi & Grafik Fungsi", status: "locked", prerequisite: "SPLDV" },
+      { topic: "Persamaan Kuadrat", status: "locked", prerequisite: "Fungsi" },
+      { topic: "Trigonometri", status: "locked", prerequisite: "Persamaan Kuadrat" },
+      { topic: "Turunan & Integral", status: "locked", prerequisite: "Trigonometri" },
+    ],
+    nextRecommended: "SPLDV (Eliminasi & Substitusi)",
+    estimatedWeeks: 6,
+  },
+  Fisika: {
+    chain: [
+      { topic: "Kinematika — GLB", status: "done", score: 70 },
+      { topic: "Kinematika — GLBB", status: "done", score: 70 },
+      { topic: "Gaya & Hukum Newton", status: "active", score: 45, prerequisite: "GLBB" },
+      { topic: "Momentum & Impuls", status: "locked", prerequisite: "Hukum Newton" },
+      { topic: "Energi & Usaha", status: "locked", prerequisite: "Momentum" },
+      { topic: "Gelombang & Bunyi", status: "locked", prerequisite: "Energi" },
+      { topic: "Listrik Statis & Dinamis", status: "locked", prerequisite: "Gelombang" },
+    ],
+    nextRecommended: "Gaya & Hukum Newton",
+    estimatedWeeks: 7,
+  },
+  Kimia: {
+    chain: [
+      { topic: "Konsep Mol & Massa Molar", status: "done", score: 60 },
+      { topic: "Stoikiometri Reaksi", status: "active", score: 48, prerequisite: "Konsep Mol" },
+      { topic: "Pereaksi Pembatas", status: "active", score: 32, prerequisite: "Stoikiometri" },
+      { topic: "Termokimia & Entalpi", status: "locked", prerequisite: "Stoikiometri" },
+      { topic: "Kinetika Kimia", status: "locked", prerequisite: "Termokimia" },
+      { topic: "Redoks & Elektrokimia", status: "locked", prerequisite: "Kinetika" },
+      { topic: "Asam-Basa & Buffer", status: "active", score: 40, prerequisite: "Redoks" },
+    ],
+    nextRecommended: "Pereaksi Pembatas (Remediasi)",
+    estimatedWeeks: 8,
+  },
+  Biologi: {
+    chain: [
+      { topic: "Sel & Organel", status: "done", score: 58 },
+      { topic: "Metabolisme Sel (Fotosintesis & Respirasi)", status: "active", score: 48, prerequisite: "Sel" },
+      { topic: "Mendel Monohibrid", status: "active", score: 48, prerequisite: "Metabolisme" },
+      { topic: "Mendel Dihibrid", status: "active", score: 28, prerequisite: "Monohibrid" },
+      { topic: "DNA, RNA & Sintesis Protein", status: "locked", prerequisite: "Genetika" },
+      { topic: "Mutasi & Evolusi", status: "locked", prerequisite: "DNA/RNA" },
+      { topic: "Ekologi & Ekosistem", status: "locked", prerequisite: "Evolusi" },
+    ],
+    nextRecommended: "Mendel Dihibrid (Remediasi Intensif)",
+    estimatedWeeks: 9,
+  },
+};
+
+const ERROR_PATTERNS: Record<string, { error: string; frekuensi: number; topik: string; solusi: string }[]> = {
+  Matematika: [
+    { error: "Salah tanda saat eliminasi SPLDV", frekuensi: 8, topik: "SPLDV", solusi: "Selalu cek tanda + atau - sebelum mengurangkan persamaan" },
+    { error: "Tidak mengecek diskriminan persamaan kuadrat", frekuensi: 5, topik: "Persamaan Kuadrat", solusi: "Hitung D = b²-4ac terlebih dahulu sebelum mencari akar" },
+    { error: "Lupa menyamakan penyebut saat operasi pecahan", frekuensi: 6, topik: "Pecahan", solusi: "Tulis KPK penyebut dulu, ubah semua ke penyebut sama" },
+  ],
+  Fisika: [
+    { error: "Tidak menggambar FBD sebelum menyusun persamaan", frekuensi: 9, topik: "Hukum Newton", solusi: "Wajib gambar FBD terlebih dahulu, baru tulis ΣF = ma" },
+    { error: "Salah menentukan arah percepatan pada GLBB", frekuensi: 7, topik: "GLBB", solusi: "Percepatan (+) searah gerak, (-) berlawanan arah gerak" },
+    { error: "Mengabaikan tanda kecepatan pada tumbukan", frekuensi: 6, topik: "Momentum", solusi: "Kecepatan adalah vektor — tentukan arah positif dan konsisten" },
+  ],
+  Kimia: [
+    { error: "Langsung pakai massa tanpa ubah ke mol", frekuensi: 10, topik: "Stoikiometri", solusi: "Ubah dulu: n = m/Mr, baru gunakan rasio koefisien" },
+    { error: "Tidak menyetarakan reaksi terlebih dahulu", frekuensi: 8, topik: "Pereaksi Pembatas", solusi: "Selalu setarakan persamaan reaksi sebelum hitung apapun" },
+    { error: "Salah menentukan oksidator dan reduktor", frekuensi: 7, topik: "Redoks", solusi: "Oksidator = biloks turun (mengalami reduksi), ingat LEO GER" },
+  ],
+  Biologi: [
+    { error: "Hanya menulis 2 gamet untuk dihibrid (seharusnya 4)", frekuensi: 9, topik: "Mendel Dihibrid", solusi: "AaBb → 4 gamet: AB, Ab, aB, ab (hukum asortasi bebas)" },
+    { error: "Mengira O₂ fotosintesis berasal dari CO₂", frekuensi: 7, topik: "Fotosintesis", solusi: "O₂ dilepas dari fotolisis H₂O, bukan CO₂ (isotop O-18)" },
+    { error: "Mencampurkan kodon mRNA dengan antikodon tRNA", frekuensi: 6, topik: "Sintesis Protein", solusi: "Kodon di mRNA, antikodon di tRNA — keduanya komplementer" },
+  ],
+};
 
 function getMasteryColor(score: number) {
   if (score >= 80) return { text: "text-green-400", bg: "bg-green-400", label: "Mastered", badge: "bg-green-500/15 text-green-400 border-green-500/30" };
@@ -86,7 +170,7 @@ function calculateSubjectStats(subject: string) {
 
 export default function DashboardPage() {
   const [activeSubject, setActiveSubject] = useState<Subject>("Matematika");
-  const [activeTab, setActiveTab] = useState<"skillgraph" | "review" | "activity">("skillgraph");
+  const [activeTab, setActiveTab] = useState<"skillgraph" | "review" | "activity" | "learningpath">("skillgraph");
 
   const subjectKeys = Object.keys(SUBJECTS_META) as Subject[];
   const subjectStats = Object.fromEntries(subjectKeys.map((s) => [s, calculateSubjectStats(s)]));
@@ -179,13 +263,14 @@ export default function DashboardPage() {
             <div className="flex gap-1 bg-neutral-800/50 border border-neutral-700 rounded-xl p-1">
               {[
                 { key: "skillgraph", label: "🧠 Skill Graph" },
-                { key: "review", label: "🔄 Spaced Review" },
+                { key: "learningpath", label: "🗺️ Learning Path" },
+                { key: "review", label: "🔄 Review" },
                 { key: "activity", label: "📋 Aktivitas" },
               ].map((tab) => (
                 <button
                   key={tab.key}
                   onClick={() => setActiveTab(tab.key as typeof activeTab)}
-                  className={`flex-1 text-xs font-medium py-2 rounded-lg transition-all ${
+                  className={`flex-1 text-[10px] sm:text-xs font-medium py-2 rounded-lg transition-all ${
                     activeTab === tab.key
                       ? "bg-indigo-600 text-white"
                       : "text-neutral-400 hover:text-neutral-200"
@@ -249,6 +334,119 @@ export default function DashboardPage() {
               </div>
             )}
 
+            {/* LEARNING PATH TAB */}
+            {activeTab === "learningpath" && (() => {
+              const path = LEARNING_PATH[activeSubject];
+              if (!path) return null;
+              const doneCount = path.chain.filter(n => n.status === "done").length;
+              const activeCount = path.chain.filter(n => n.status === "active").length;
+              const lockedCount = path.chain.filter(n => n.status === "locked").length;
+              return (
+                <div className="bg-neutral-800/40 border border-neutral-700 rounded-xl p-4 space-y-4">
+                  <div>
+                    <div className="flex items-center justify-between mb-1">
+                      <div className="text-sm font-bold text-neutral-100">🗺️ Learning Path — {activeSubject}</div>
+                      <span className="text-[10px] text-neutral-500">{path.estimatedWeeks} minggu tersisa</span>
+                    </div>
+                    <div className="text-xs text-neutral-500 mb-3">Rantai prasyarat — buka topik baru setelah menguasai yang sebelumnya</div>
+
+                    {/* Progress summary */}
+                    <div className="grid grid-cols-3 gap-2 mb-4">
+                      {[
+                        { label: "Selesai", count: doneCount, color: "text-green-400", bg: "bg-green-500/10 border-green-500/20" },
+                        { label: "Sedang", count: activeCount, color: "text-amber-400", bg: "bg-amber-500/10 border-amber-500/20" },
+                        { label: "Terkunci", count: lockedCount, color: "text-neutral-400", bg: "bg-neutral-700/30 border-neutral-700" },
+                      ].map(s => (
+                        <div key={s.label} className={`${s.bg} border rounded-lg p-2 text-center`}>
+                          <div className={`text-xl font-bold ${s.color}`}>{s.count}</div>
+                          <div className="text-[9px] text-neutral-500">{s.label}</div>
+                        </div>
+                      ))}
+                    </div>
+
+                    {/* Chain visual */}
+                    <div className="space-y-2">
+                      {path.chain.map((node, idx) => {
+                        const statusConfig = {
+                          done: { icon: "✅", dot: "bg-green-500", border: "border-green-500/40 bg-green-500/5", text: "text-green-300", badge: "bg-green-500/20 text-green-400 border-green-500/30", badgeLabel: "Selesai" },
+                          active: { icon: "⚡", dot: "bg-amber-400 animate-pulse", border: "border-amber-500/40 bg-amber-500/5", text: "text-amber-200", badge: "bg-amber-500/20 text-amber-400 border-amber-500/30", badgeLabel: "Sedang Dipelajari" },
+                          locked: { icon: "🔒", dot: "bg-neutral-600", border: "border-neutral-700 bg-neutral-800/30", text: "text-neutral-500", badge: "bg-neutral-700/50 text-neutral-500 border-neutral-600", badgeLabel: "Terkunci" },
+                        }[node.status];
+                        return (
+                          <div key={idx} className="flex items-start gap-3">
+                            {/* Connector line */}
+                            <div className="flex flex-col items-center flex-shrink-0">
+                              <div className={`w-3 h-3 rounded-full ${statusConfig.dot} flex-shrink-0`} />
+                              {idx < path.chain.length - 1 && (
+                                <div className={`w-0.5 h-6 ${node.status === "done" ? "bg-green-500/40" : "bg-neutral-700"} mt-1`} />
+                              )}
+                            </div>
+                            <div className={`flex-1 border rounded-lg p-2.5 mb-1 ${statusConfig.border}`}>
+                              <div className="flex items-center justify-between gap-2">
+                                <div className="min-w-0">
+                                  <div className={`text-xs font-medium ${statusConfig.text} truncate`}>{node.topic}</div>
+                                  {node.prerequisite && (
+                                    <div className="text-[9px] text-neutral-600 mt-0.5">Prasyarat: {node.prerequisite}</div>
+                                  )}
+                                </div>
+                                <div className="flex items-center gap-2 flex-shrink-0">
+                                  {node.score !== undefined && (
+                                    <span className={`text-[9px] font-bold ${getMasteryColor(node.score).text}`}>{node.score}%</span>
+                                  )}
+                                  <span className={`text-[9px] border px-1.5 py-0.5 rounded-full ${statusConfig.badge}`}>{statusConfig.badgeLabel}</span>
+                                  {node.status !== "locked" && (
+                                    <Link href="/chat" className="text-[9px] text-indigo-400 hover:text-indigo-300 bg-indigo-500/10 border border-indigo-500/20 px-1.5 py-0.5 rounded-lg transition-colors">Latih</Link>
+                                  )}
+                                </div>
+                              </div>
+                              {node.status === "active" && node.score !== undefined && (
+                                <div className="mt-2">
+                                  <div className="w-full bg-neutral-700 rounded-full h-1">
+                                    <div className={`h-1 rounded-full ${getMasteryColor(node.score).bg}`} style={{ width: `${node.score}%` }} />
+                                  </div>
+                                </div>
+                              )}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  {/* Next Recommended */}
+                  <div className="bg-indigo-500/10 border border-indigo-500/30 rounded-xl p-3">
+                    <div className="text-[10px] font-bold text-indigo-400 uppercase tracking-wider mb-1">Rekomendasi Berikutnya</div>
+                    <div className="text-xs font-medium text-indigo-200 mb-2">{path.nextRecommended}</div>
+                    <Link href="/chat" className="text-[10px] bg-indigo-600 hover:bg-indigo-500 text-white px-3 py-1.5 rounded-lg transition-colors font-medium inline-block">
+                      Mulai Sekarang →
+                    </Link>
+                  </div>
+
+                  {/* Error Patterns */}
+                  <div>
+                    <div className="text-xs font-semibold text-neutral-400 uppercase tracking-wider mb-3">⚠️ Pola Kesalahan Terdeteksi</div>
+                    <div className="space-y-2">
+                      {(ERROR_PATTERNS[activeSubject] || []).map((ep, i) => (
+                        <div key={i} className="bg-red-500/5 border border-red-500/20 rounded-lg p-3">
+                          <div className="flex items-start justify-between gap-2 mb-1.5">
+                            <div className="text-[10px] font-medium text-red-300 leading-relaxed">{ep.error}</div>
+                            <div className="flex-shrink-0 flex items-center gap-1">
+                              <span className="text-[9px] text-neutral-500">×{ep.frekuensi}</span>
+                              <span className="text-[9px] text-neutral-500 bg-neutral-700 px-1.5 py-0.5 rounded-full">{ep.topik}</span>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-1.5">
+                            <span className="text-green-400 text-[10px] flex-shrink-0 mt-0.5">✓</span>
+                            <div className="text-[10px] text-green-300/80 leading-relaxed">{ep.solusi}</div>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              );
+            })()}
+
             {/* SPACED REVIEW TAB */}
             {activeTab === "review" && (
               <div className="bg-neutral-800/40 border border-neutral-700 rounded-xl p-4">
@@ -287,23 +485,58 @@ export default function DashboardPage() {
             {/* ACTIVITY TAB */}
             {activeTab === "activity" && (
               <div className="bg-neutral-800/40 border border-neutral-700 rounded-xl p-4">
-                <div className="text-sm font-bold text-neutral-100 mb-1">📋 Aktivitas Belajar Terakhir</div>
-                <div className="text-xs text-neutral-500 mb-4">Sesi dan hasil belajar terbaru</div>
+                <div className="flex items-center justify-between mb-1">
+                  <div className="text-sm font-bold text-neutral-100">📋 Aktivitas Belajar Terakhir</div>
+                  <div className="text-[10px] text-neutral-500">{ACTIVITY_FEED.length} sesi terakhir</div>
+                </div>
+                <div className="text-xs text-neutral-500 mb-4">Sesi, durasi, dan perubahan skor per topik</div>
+
+                {/* Weekly stats bar */}
+                <div className="grid grid-cols-3 gap-2 mb-4">
+                  {[
+                    { label: "Total Sesi", value: ACTIVITY_FEED.length.toString(), color: "text-indigo-400" },
+                    { label: "Total Waktu", value: `${ACTIVITY_FEED.reduce((s, a) => s + parseInt(a.duration), 0)} mnt`, color: "text-emerald-400" },
+                    { label: "Naik", value: `${ACTIVITY_FEED.filter(a => a.trend === "up").length}/${ACTIVITY_FEED.length}`, color: "text-green-400" },
+                  ].map(stat => (
+                    <div key={stat.label} className="bg-neutral-800/60 border border-neutral-700 rounded-lg p-2 text-center">
+                      <div className={`text-base font-bold ${stat.color}`}>{stat.value}</div>
+                      <div className="text-[9px] text-neutral-600">{stat.label}</div>
+                    </div>
+                  ))}
+                </div>
+
                 <div className="space-y-2.5">
                   {ACTIVITY_FEED.map((act, i) => {
                     const mc = getMasteryColor(act.score);
+                    const delta = act.score - act.prevScore;
                     return (
-                      <div key={i} className="flex items-center gap-3 p-3 rounded-xl bg-neutral-800/50 border border-neutral-700">
-                        <div className="text-xl flex-shrink-0">{act.icon}</div>
-                        <div className="flex-1 min-w-0">
-                          <div className="text-xs font-medium text-neutral-100 truncate">{act.topic}</div>
-                          <div className="text-[10px] text-neutral-500">{act.subject} · {act.time}</div>
+                      <div key={i} className="p-3 rounded-xl bg-neutral-800/50 border border-neutral-700">
+                        <div className="flex items-start gap-3">
+                          <div className="text-xl flex-shrink-0 mt-0.5">{act.icon}</div>
+                          <div className="flex-1 min-w-0">
+                            <div className="text-xs font-medium text-neutral-100 truncate">{act.topic}</div>
+                            <div className="flex items-center gap-2 mt-0.5 flex-wrap">
+                              <span className="text-[10px] text-neutral-500">{act.subject}</span>
+                              <span className="text-[10px] text-neutral-600">·</span>
+                              <span className="text-[10px] text-neutral-500">{act.time}</span>
+                              <span className="text-[10px] text-neutral-600">·</span>
+                              <span className="text-[10px] text-neutral-500">⏱ {act.duration}</span>
+                              <span className="text-[10px] text-neutral-500">{act.benar}/{act.soal} benar</span>
+                            </div>
+                          </div>
+                          <div className="flex flex-col items-end flex-shrink-0 gap-0.5">
+                            <span className={`text-sm font-bold ${mc.text}`}>{act.score}%</span>
+                            <span className={`text-[10px] font-medium ${delta >= 0 ? "text-green-400" : "text-red-400"}`}>
+                              {delta >= 0 ? "▲" : "▼"} {Math.abs(delta)}pts
+                            </span>
+                          </div>
                         </div>
-                        <div className="flex items-center gap-2 flex-shrink-0">
-                          <span className={`text-sm font-bold ${mc.text}`}>{act.score}%</span>
-                          <span className={`text-sm ${act.trend === "up" ? "text-green-400" : "text-red-400"}`}>
-                            {act.trend === "up" ? "↑" : "↓"}
-                          </span>
+                        {/* Mini progress bar */}
+                        <div className="mt-2 flex items-center gap-2">
+                          <div className="flex-1 bg-neutral-700 rounded-full h-1">
+                            <div className={`h-1 rounded-full ${mc.bg}`} style={{ width: `${act.score}%` }} />
+                          </div>
+                          <span className={`text-[9px] border px-1.5 py-0.5 rounded-full ${mc.badge}`}>{mc.label}</span>
                         </div>
                       </div>
                     );

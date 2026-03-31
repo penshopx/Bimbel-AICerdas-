@@ -470,6 +470,275 @@ function getStepsForTopic(topic: string, mapel: string, jenjang: JenjangChat): s
     ];
   }
 
+  // === FISIKA: KINEMATIKA / GLB / GLBB ===
+  if ((mapel === "Fisika" || mapel === "IPA") && (topicLower.includes("kinematika") || topicLower.includes("glb") || topicLower.includes("gerak lurus"))) {
+    if (topicLower.includes("glbb") || topicLower.includes("berubah beraturan")) {
+      return [
+        "Identifikasi besaran yang diketahui: v₀, v, a, t, s",
+        "Gunakan rumus GLBB: v = v₀ + at",
+        "Gunakan: s = v₀t + ½at² untuk jarak",
+        "Gunakan: v² = v₀² + 2as jika waktu tidak diketahui",
+        "Perhatikan tanda: percepatan searah gerakan (+), berlawanan (-)",
+        "Cek satuan dan kewajaran jawaban (s ≥ 0, v dalam m/s)",
+      ];
+    }
+    return [
+      "Bedakan GLB (kecepatan tetap, a=0) dan GLBB (percepatan tetap, a≠0)",
+      "Untuk GLB: s = v × t (lurus, sederhana)",
+      "Untuk GLBB: gunakan 4 persamaan kinematika (v, s, t, a)",
+      "Gambar diagram perjalanan atau grafik v-t jika perlu",
+      "Identifikasi titik awal dan arah positif koordinat",
+      "Cek: dimensi persamaan harus konsisten (satuan m, s, m/s, m/s²)",
+    ];
+  }
+
+  // === FISIKA: MOMENTUM & IMPULS ===
+  if ((mapel === "Fisika") && (topicLower.includes("momentum") || topicLower.includes("impuls") || topicLower.includes("tumbukan"))) {
+    return [
+      "Tulis: p = m × v (momentum = massa × kecepatan)",
+      "Impuls: J = F × Δt = Δp (perubahan momentum)",
+      "Untuk tumbukan: identifikasi jenis (elastik sempurna / tidak elastik / lenting sebagian)",
+      "Gunakan hukum kekekalan momentum: p_awal = p_akhir → m₁v₁ + m₂v₂ = m₁v₁' + m₂v₂'",
+      "Untuk tumbukan tidak elastik sempurna: benda menyatu → (m₁+m₂)v'",
+      "Cek: kecepatan dengan tanda (+/-) sesuai arah, satuan kg·m/s",
+    ];
+  }
+
+  // === FISIKA: ENERGI MEKANIK ===
+  if ((mapel === "Fisika" || mapel === "IPA") && (topicLower.includes("energi mekanik") || topicLower.includes("energi kinetik") || topicLower.includes("energi potensial"))) {
+    return [
+      "Energi Kinetik: Ek = ½mv² (bergantung kecepatan)",
+      "Energi Potensial Gravitasi: Ep = mgh (bergantung ketinggian)",
+      "Energi Mekanik total: Em = Ek + Ep",
+      "Hukum Kekekalan Energi Mekanik (tanpa gesekan): Em awal = Em akhir",
+      "Dengan gesekan: Ek + Ep berkurang oleh kerja gesekan (W_gesek = f × s)",
+      "Cek: h diukur dari titik referensi yang sama, satuan Joule",
+    ];
+  }
+
+  // === FISIKA: GELOMBANG & BUNYI ===
+  if ((mapel === "Fisika") && (topicLower.includes("gelombang") || topicLower.includes("bunyi") || topicLower.includes("frekuensi"))) {
+    return [
+      "Identifikasi jenis gelombang: transversal atau longitudinal",
+      "Rumus dasar: v = λ × f (v=cepat rambat, λ=panjang gelombang, f=frekuensi)",
+      "Periode: T = 1/f",
+      "Untuk bunyi: intensitas berbanding terbalik dengan kuadrat jarak (I ∝ 1/r²)",
+      "Efek Doppler: f' = f × (v ± v_pendengar)/(v ∓ v_sumber)",
+      "Cek satuan: f dalam Hz, λ dalam m, v dalam m/s",
+    ];
+  }
+
+  // === MATEMATIKA: TRIGONOMETRI ===
+  if (mapel === "Matematika" && (topicLower.includes("trigonometri") || topicLower.includes("sin") || topicLower.includes("cos") || topicLower.includes("tan"))) {
+    return [
+      "Hafalkan nilai sin/cos/tan untuk sudut istimewa: 0°, 30°, 45°, 60°, 90°",
+      "Ingat relasi kuadran: ASTC (All, Sin, Tan, Cos positif di kuadran I, II, III, IV)",
+      "Gunakan identitas Pythagoras: sin²θ + cos²θ = 1",
+      "Untuk aturan sinus: a/sin A = b/sin B = c/sin C",
+      "Untuk aturan cosinus: a² = b² + c² - 2bc·cos A",
+      "Cek sudut ada di kuadran berapa untuk menentukan tanda (+/-)",
+    ];
+  }
+
+  // === MATEMATIKA: LOGARITMA ===
+  if (mapel === "Matematika" && (topicLower.includes("logaritma") || topicLower.includes("log"))) {
+    return [
+      "Definisi: alog b = c artinya aᶜ = b",
+      "Sifat 1 — penjumlahan: alog(m×n) = alog m + alog n",
+      "Sifat 2 — pengurangan: alog(m/n) = alog m - alog n",
+      "Sifat 3 — pangkat: alog mⁿ = n × alog m",
+      "Perpindahan basis: alog b = log b / log a",
+      "Cek: basis harus positif dan ≠1, argumen harus positif",
+    ];
+  }
+
+  // === MATEMATIKA: TURUNAN (DIFERENSIAL) ===
+  if (mapel === "Matematika" && (topicLower.includes("turunan") || topicLower.includes("diferensial") || topicLower.includes("derivatif"))) {
+    return [
+      "Aturan dasar: d/dx (xⁿ) = n·xⁿ⁻¹",
+      "Turunan konstanta = 0, turunan fungsi linear f(x)=ax → f'(x)=a",
+      "Aturan rantai: d/dx [f(g(x))] = f'(g(x)) × g'(x)",
+      "Aturan kali: d/dx [u·v] = u'v + uv'",
+      "Aturan bagi: d/dx [u/v] = (u'v - uv')/v²",
+      "Aplikasi: nilai stasioner (f'(x)=0), uji naik/turun, nilai maks/min",
+    ];
+  }
+
+  // === MATEMATIKA: INTEGRAL ===
+  if (mapel === "Matematika" && (topicLower.includes("integral") || topicLower.includes("antiturunan"))) {
+    return [
+      "Integral tak tentu: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C (n ≠ -1)",
+      "Selalu tambahkan konstanta C pada integral tak tentu",
+      "Integral tentu: ∫[a,b] f(x) dx = F(b) - F(a) (teorema FTC)",
+      "Teknik substitusi: u = g(x), ubah dx → du = g'(x) dx",
+      "Luas daerah: |∫[a,b] f(x) dx| — perhatikan tanda jika kurva di bawah sumbu x",
+      "Cek jawaban dengan menurunkan hasil (harusnya kembali ke fungsi asal)",
+    ];
+  }
+
+  // === MATEMATIKA: BARISAN & DERET ===
+  if (mapel === "Matematika" && (topicLower.includes("barisan") || topicLower.includes("deret") || topicLower.includes("aritmatika") || topicLower.includes("geometri"))) {
+    if (topicLower.includes("geometri")) {
+      return [
+        "Barisan Geometri: rasio tetap r = U₂/U₁ = U₃/U₂",
+        "Suku ke-n: Uₙ = a × rⁿ⁻¹ (a = suku pertama)",
+        "Deret geometri: Sₙ = a(rⁿ-1)/(r-1) untuk r ≠ 1",
+        "Deret geometri tak hingga (|r|<1): S∞ = a/(1-r)",
+        "Cek apakah r konsisten di antara semua suku",
+      ];
+    }
+    return [
+      "Barisan Aritmatika: beda tetap b = U₂-U₁ = U₃-U₂",
+      "Suku ke-n: Uₙ = a + (n-1)b (a = suku pertama)",
+      "Deret aritmatika: Sₙ = n/2 × (2a + (n-1)b) = n/2 × (U₁ + Uₙ)",
+      "Jika soal beri Sₙ, cari Uₙ = Sₙ - Sₙ₋₁",
+      "Cek tanda beda: b > 0 naik, b < 0 turun",
+    ];
+  }
+
+  // === MATEMATIKA: FUNGSI & KOMPOSISI ===
+  if (mapel === "Matematika" && (topicLower.includes("fungsi") || topicLower.includes("komposisi") || topicLower.includes("invers"))) {
+    return [
+      "Fungsi: setiap x di domain dipetakan ke tepat satu y di kodomain",
+      "Komposisi (f∘g)(x) = f(g(x)) — substitusi g(x) ke dalam f",
+      "Invers: tukar posisi x dan y, lalu selesaikan untuk y baru",
+      "Domain invers = Range fungsi asal",
+      "Cek: (f∘f⁻¹)(x) = x sebagai verifikasi",
+    ];
+  }
+
+  // === KIMIA: STOIKIOMETRI ===
+  if ((mapel === "Kimia") && (topicLower.includes("stoikiometri") || topicLower.includes("rumus kimia") || topicLower.includes("massa molar"))) {
+    return [
+      "Setarakan persamaan reaksi (jumlah atom kiri = kanan)",
+      "Ubah semua ke mol: n = massa/Mr atau n = V/22,4 (STP)",
+      "Gunakan koefisien untuk menentukan perbandingan mol",
+      "Hitung mol produk dari mol pereaksi pembatas",
+      "Ubah mol produk ke satuan yang diminta (gram/liter/partikel)",
+      "Cek: Mr harus pakai massa atom relatif (tabel periodik)",
+    ];
+  }
+
+  // === KIMIA: TERMOKIMIA ===
+  if ((mapel === "Kimia") && (topicLower.includes("termokimia") || topicLower.includes("entalpi") || topicLower.includes("kalor reaksi"))) {
+    return [
+      "Pahami tanda: ΔH < 0 = eksoterm (panas dilepas), ΔH > 0 = endoterm (panas diserap)",
+      "Hukum Hess: ΔH total = jumlah ΔH langkah-langkah (jalur tidak penting, hanya kondisi awal-akhir)",
+      "Dari data energi ikatan: ΔH = Σ Eirk diputus - Σ Eikatan terbentuk",
+      "Dari data pembentukan standar: ΔH° = ΣΔHf°(produk) - ΣΔHf°(reaktan)",
+      "Kalorimeter: q = m × c × ΔT (q = kalor, c = kalor jenis)",
+      "Perhatikan koefisien reaksi — jika mol gandakan, ΔH pun gandakan",
+    ];
+  }
+
+  // === KIMIA: REDOKS ===
+  if ((mapel === "Kimia") && (topicLower.includes("redoks") || topicLower.includes("oksidasi") || topicLower.includes("reduksi") || topicLower.includes("bilangan oksidasi"))) {
+    return [
+      "Aturan bilangan oksidasi: unsur bebas = 0, ion monoatom = muatannya",
+      "Dalam senyawa: H = +1 (kecuali hidrida logam = -1), O = -2 (kecuali peroksida = -1)",
+      "Jumlah biloks × koefisien dalam senyawa = muatan ion/molekul",
+      "Oksidasi = biloks naik (melepas elektron), Reduksi = biloks turun (menangkap elektron)",
+      "Oksidator = zat yang biloksnya turun (mengalami reduksi)",
+      "Setarakan dengan metode setengah reaksi atau metode biloks",
+    ];
+  }
+
+  // === KIMIA: LARUTAN & KESETIMBANGAN ===
+  if ((mapel === "Kimia") && (topicLower.includes("larutan buffer") || topicLower.includes("kesetimbangan") || topicLower.includes("ksp") || topicLower.includes("hidrolisis"))) {
+    return [
+      "Buffer = campuran asam lemah + garamnya (atau basa lemah + garamnya)",
+      "pH buffer asam: pH = pKa + log([garam]/[asam])",
+      "Kesetimbangan: Kc = [produk]ᵖ/[reaktan]ʳ (hanya larutan/gas, bukan padat/cair murni)",
+      "Ksp = hasil kali kelarutan — senyawa mengendap jika Qc > Ksp",
+      "Hidrolisis garam: tentukan ion mana yang bereaksi dengan air",
+      "Cek: satuan konsentrasi dalam M (mol/L)",
+    ];
+  }
+
+  // === BIOLOGI: FOTOSINTESIS ===
+  if ((mapel === "Biologi" || mapel === "IPA") && (topicLower.includes("fotosintesis"))) {
+    return [
+      "Reaksi terang: di tilakoid — menyerap cahaya → ATP + NADPH + O₂",
+      "Reaksi gelap (Siklus Calvin): di stroma — menggunakan ATP+NADPH → glukosa",
+      "Input fotosintesis: 6CO₂ + 6H₂O + cahaya → C₆H₁₂O₆ + 6O₂",
+      "Faktor yang mempengaruhi: intensitas cahaya, konsentrasi CO₂, suhu",
+      "Pigmen: klorofil a (hijau) dan klorofil b, karotenoid (oranye/kuning)",
+      "Cek: O₂ dihasilkan dari fotolisis air, bukan dari CO₂",
+    ];
+  }
+
+  // === BIOLOGI: RESPIRASI SEL ===
+  if ((mapel === "Biologi" || mapel === "IPA") && (topicLower.includes("respirasi") || topicLower.includes("glikolisis") || topicLower.includes("atp"))) {
+    return [
+      "Tahap 1 — Glikolisis: di sitoplasma, 1 glukosa → 2 piruvat + 2 ATP + 2 NADH",
+      "Tahap 2 — Siklus Krebs: di matriks mitokondria, piruvat → CO₂ + ATP + NADH + FADH₂",
+      "Tahap 3 — Rantai Transpor Elektron: di membran dalam mitokondria, NADH+FADH₂ → ~34 ATP",
+      "Total: 1 glukosa → ±38 ATP (aerob) vs 2 ATP (anaerob)",
+      "Respirasi anaerob: fermentasi alkohol (ragi) atau asam laktat (otot)",
+      "Cek: CO₂ dihasilkan di dekarboksilasi piruvat + Siklus Krebs",
+    ];
+  }
+
+  // === BIOLOGI: DNA, RNA, SINTESIS PROTEIN ===
+  if ((mapel === "Biologi") && (topicLower.includes("dna") || topicLower.includes("rna") || topicLower.includes("sintesis protein") || topicLower.includes("transkripsi") || topicLower.includes("translasi"))) {
+    return [
+      "DNA: double helix, basa A-T, G-C. RNA: single strand, basa A-U, G-C",
+      "Transkripsi: DNA → mRNA (di inti), menggunakan enzim RNA polimerase",
+      "Processing mRNA: intron dibuang, ekson disambung (splicing) sebelum ke ribosom",
+      "Translasi: mRNA + tRNA + ribosom → rantai polipeptida (di sitoplasma)",
+      "Kodon = triplet basa di mRNA, antikodon = triplet basa di tRNA",
+      "Perhatikan tabel kodon: 4³ = 64 kodon untuk 20 asam amino + kodon stop",
+    ];
+  }
+
+  // === BIOLOGI: SISTEM PENCERNAAN ===
+  if ((mapel === "Biologi") && (topicLower.includes("pencernaan") || topicLower.includes("enzim pencernaan") || topicLower.includes("usus"))) {
+    return [
+      "Mulut: amilase (ptialin) memecah pati → maltosa",
+      "Lambung: pepsin memecah protein → pepton, HCl membunuh kuman",
+      "Pankreas: amilase, lipase, tripsin, kimotripsin (semua enzim utama)",
+      "Usus halus: absorpsi nutrisi — vili & mikrovili memperluas permukaan",
+      "Usus besar: absorpsi air, garam mineral, pembentukan feses",
+      "Hati: empedu memecah lemak (emulsifikasi), bukan enzim tapi membantu lipase",
+    ];
+  }
+
+  // === BIOLOGI: SISTEM SIRKULASI ===
+  if ((mapel === "Biologi") && (topicLower.includes("sirkulasi") || topicLower.includes("jantung") || topicLower.includes("darah") || topicLower.includes("kardiovaskular"))) {
+    return [
+      "Jantung 4 ruang: 2 atrium (atas) + 2 ventrikel (bawah)",
+      "Sirkulasi kecil (paru): ventrikel kanan → paru-paru (tukar O₂/CO₂) → atrium kiri",
+      "Sirkulasi besar (sistemik): ventrikel kiri → seluruh tubuh → atrium kanan",
+      "Komponen darah: eritrosit (O₂), leukosit (imun), trombosit (pembekuan), plasma",
+      "Golongan darah ABO dan Rh: donor/resipien didasarkan antigen-antibodi",
+      "Tekanan darah: sistolik (saat jantung memompa) / diastolik (saat relaksasi)",
+    ];
+  }
+
+  // === MATEMATIKA: STATISTIKA ===
+  if (mapel === "Matematika" && (topicLower.includes("statistika") || topicLower.includes("mean") || topicLower.includes("median") || topicLower.includes("modus"))) {
+    return [
+      "Mean (rata-rata): Σx / n. Untuk data berkelompok: Σ(fi × xi) / Σfi",
+      "Median: nilai tengah setelah data diurutkan (n ganjil: datum ke (n+1)/2)",
+      "Modus: nilai yang paling sering muncul",
+      "Quartil: Q1, Q2 (=median), Q3 membagi data menjadi 4 bagian sama",
+      "Simpangan baku: ukuran sebaran data dari mean",
+      "Baca tabel distribusi frekuensi dengan hati-hati (tepi kelas, titik tengah)",
+    ];
+  }
+
+  // === MATEMATIKA: PELUANG ===
+  if (mapel === "Matematika" && (topicLower.includes("peluang") || topicLower.includes("probabilitas") || topicLower.includes("kombinasi") || topicLower.includes("permutasi"))) {
+    return [
+      "Peluang = jumlah kejadian yang diinginkan / total kemungkinan",
+      "0 ≤ P(A) ≤ 1; P(kejadian pasti) = 1; P(mustahil) = 0",
+      "Permutasi (urutan penting): P(n,r) = n!/(n-r)!",
+      "Kombinasi (urutan tidak penting): C(n,r) = n!/(r!(n-r)!)",
+      "Peluang gabungan: P(A∪B) = P(A) + P(B) - P(A∩B)",
+      "Kejadian saling bebas: P(A∩B) = P(A) × P(B)",
+    ];
+  }
+
   // Default fallback
   return [
     "Pahami dulu konsep inti dari topik ini",
@@ -724,13 +993,224 @@ export function generateKeyAndExplanation(
       ],
       practice: "AaBb × AaBb. Berapa peluang aabb (resesif kedua sifat)?",
     },
+    "kinematika": {
+      key: "GLB: s = v·t (a=0). GLBB: v = v₀+at; s = v₀t+½at²; v² = v₀²+2as. Gunakan yang sesuai besaran yang diketahui.",
+      steps: [
+        "Identifikasi besaran: v₀, v, a, t, s",
+        "Tentukan GLB atau GLBB",
+        "Pilih persamaan yang paling sedikit variabel tidak diketahui",
+        "Substitusi dan selesaikan",
+        "Cek satuan dan kewajaran",
+      ],
+      mistakes: [
+        "Salah menentukan mana v₀ dan mana v",
+        "Tanda percepatan: + searah gerak, - berlawanan gerak",
+        "GLBB: s bukan v×t (itu hanya GLB)",
+      ],
+      practice: "Mobil dari diam dipercepat 2 m/s². Berapa kecepatan setelah 8 detik dan jarak yang ditempuh?",
+    },
+    "glbb": {
+      key: "Empat persamaan GLBB: (1) v = v₀+at, (2) s = v₀t+½at², (3) v² = v₀²+2as, (4) s = ½(v₀+v)·t",
+      steps: [
+        "Tulis semua besaran diketahui dan yang ditanya",
+        "Pilih persamaan yang tidak mengandung variabel tidak diketahui yang tidak perlu",
+        "Substitusi nilai, hati-hati dengan tanda",
+        "Selesaikan secara aljabar",
+        "Cek: a searah gerak (+), berlawanan (-), benda berhenti jika v=0",
+      ],
+      mistakes: [
+        "Lupa bahwa s bisa negatif (benda balik arah)",
+        "Percepatan gravitasi g ≈ 10 m/s² ke bawah",
+        "Pada gerak vertikal: a = -g jika ke atas positif",
+      ],
+      practice: "Bola dilempar ke atas dengan v₀=20 m/s. Berapa tinggi maksimum dan waktu mencapainya? (g=10)",
+    },
+    "momentum": {
+      key: "p = mv (kg·m/s). Hukum Kekekalan Momentum: Σp sebelum = Σp sesudah (sistem terisolasi).",
+      steps: [
+        "Tentukan sistem benda (mana yang terlibat tumbukan)",
+        "Hitung p₁ = m₁v₁ dan p₂ = m₂v₂ sebelum tumbukan",
+        "Identifikasi jenis tumbukan: elastik (Ek lestari) / tidak elastik",
+        "Tumbukan tidak elastik sempurna: benda menyatu, v' = (m₁v₁+m₂v₂)/(m₁+m₂)",
+        "Tumbukan elastik: gunakan kekekalan p dan Ek bersamaan",
+      ],
+      mistakes: [
+        "Kecepatan punya tanda (+/-) sesuai arah — jangan abaikan",
+        "Pada tumbukan tidak elastik, Ek tidak lestari (berkurang)",
+        "Impuls ≠ momentum — Impuls = perubahan momentum",
+      ],
+      practice: "Bola 2 kg (v=5 m/s ke kanan) bertumbukan dengan bola 3 kg diam. Kecepatan setelah tumbukan tidak elastik sempurna?",
+    },
+    "energi": {
+      key: "Ek = ½mv². Ep = mgh. Em = Ek + Ep = konstan (tanpa gesekan). Dengan gesekan: Em berkurang sebesar W_gesek.",
+      steps: [
+        "Identifikasi kondisi awal dan akhir",
+        "Tulis Em awal = Ek₁ + Ep₁",
+        "Tulis Em akhir = Ek₂ + Ep₂",
+        "Jika tanpa gesekan: Em₁ = Em₂",
+        "Jika ada gesekan: Em₁ = Em₂ + W_gesek (W_gesek = f × s)",
+        "Selesaikan untuk variabel yang ditanya",
+      ],
+      mistakes: [
+        "h diukur dari titik referensi yang sama",
+        "Jangan lupa ½ pada Ek",
+        "Satuan: semua dalam SI (kg, m, m/s, Joule)",
+      ],
+      practice: "Bola 2 kg jatuh dari h=5 m. Hitung kecepatan saat menyentuh tanah (g=10, tanpa gesekan).",
+    },
+    "trigonometri": {
+      key: "sin, cos, tan untuk sudut di segitiga dan lingkaran satuan. Aturan sinus & cosinus untuk segitiga sembarang.",
+      steps: [
+        "Untuk segitiga siku-siku: sin=lawan/miring, cos=samping/miring, tan=lawan/samping",
+        "Hafalkan sudut istimewa: 30°, 45°, 60°, 90°",
+        "Nilai negatif di kuadran tertentu (ASTC)",
+        "Aturan sinus: a/sinA = b/sinB = c/sinC",
+        "Aturan cosinus: c² = a² + b² - 2ab·cosC",
+        "Identitas Pythagoras: sin²θ + cos²θ = 1",
+      ],
+      mistakes: [
+        "Tanda salah karena kuadran — perhatikan di mana sudutnya",
+        "sin 2x ≠ 2 sin x (gunakan identitas: sin 2x = 2 sin x cos x)",
+        "Aturan cosinus: bedakan mana sisi yang mau dicari",
+      ],
+      practice: "Segitiga dengan a=7, b=5, C=60°. Hitung panjang c menggunakan aturan cosinus.",
+    },
+    "logaritma": {
+      key: "alog b = c ⟺ aᶜ = b. Sifat: alog(mn) = alog m + alog n; alog(m/n) = alog m - alog n; alog mⁿ = n·alog m",
+      steps: [
+        "Ubah bentuk logaritma ke bentuk eksponen jika perlu",
+        "Gunakan sifat penjumlahan, pengurangan, atau perkalian sesuai soal",
+        "Perpindahan basis: alog b = log b/log a",
+        "Persamaan log: samakan basis atau ubah ke bentuk eksponen",
+        "Cek: basis > 0, basis ≠ 1, dan argumen > 0",
+      ],
+      mistakes: [
+        "log(a+b) ≠ log a + log b",
+        "log(a×b) = log a + log b (bukan ×)",
+        "Basis ditulis di kiri atas (kecil), bukan angka biasa",
+      ],
+      practice: "Sederhanakan: 2log 8 + 2log 4 - 2log 16",
+    },
+    "turunan": {
+      key: "f'(x) = lim[h→0] (f(x+h)-f(x))/h. Praktis: d/dx (xⁿ) = n·xⁿ⁻¹. Aturan rantai, kali, bagi.",
+      steps: [
+        "Turunan dasar: d/dx(xⁿ) = nxⁿ⁻¹, d/dx(konstanta) = 0",
+        "Turunan penjumlahan: d/dx(f+g) = f' + g'",
+        "Aturan rantai: d/dx f(g(x)) = f'(g(x)) × g'(x)",
+        "Aturan perkalian: (uv)' = u'v + uv'",
+        "Titik stasioner: f'(x) = 0, uji f''(x) untuk maks/min",
+        "Persamaan garis singgung: y - y₀ = f'(x₀)(x - x₀)",
+      ],
+      mistakes: [
+        "d/dx(x²) = 2x, bukan x (turunkan pangkat, kalikan)",
+        "Aturan rantai sering dilupakan untuk fungsi komposit",
+        "Titik stasioner belum tentu maks/min (bisa infleksi)",
+      ],
+      practice: "Tentukan f'(x) dari f(x) = 3x³ - 6x² + 4x - 1. Cari nilai x saat titik stasioner.",
+    },
+    "integral": {
+      key: "Kebalikan turunan. ∫xⁿ dx = xⁿ⁺¹/(n+1) + C. Integral tentu: ∫[a,b]f(x)dx = F(b) - F(a).",
+      steps: [
+        "Integral tak tentu: naikan pangkat, bagi dengan pangkat baru, tambah +C",
+        "Integral fungsi linear: ∫(ax+b)dx = ax²/2 + bx + C",
+        "Substitusi: u = g(x), du = g'(x) dx, ubah batas jika integral tentu",
+        "Integral tentu: hitung F(b) - F(a) setelah integrasi",
+        "Luas: jika f(x) < 0 di [a,b], hasilnya negatif — ambil nilai mutlaknya",
+      ],
+      mistakes: [
+        "Selalu tambah C (konstanta) pada integral tak tentu",
+        "∫1/x dx = ln|x| + C (bukan x⁰/(0) yang undefined)",
+        "Luas dua kurva: ∫[a,b] |f(x) - g(x)| dx — selalu atas - bawah",
+      ],
+      practice: "Hitung ∫₀² (3x² - 2x + 1) dx.",
+    },
+    "stoikiometri": {
+      key: "Setarakan reaksi → ubah ke mol → pakai koefisien untuk perbandingan mol → ubah ke satuan yang diminta.",
+      steps: [
+        "Setarakan persamaan reaksi kimia",
+        "Ubah semua reaktan ke mol (n = m/Mr atau n = V/22,4 di STP)",
+        "Tentukan pereaksi pembatas jika ada lebih dari satu reaktan",
+        "Hitung mol produk dari pereaksi pembatas × (koefisien produk/koefisien pembatas)",
+        "Ubah mol produk ke satuan yang diminta (gram, L, atau partikel)",
+      ],
+      mistakes: [
+        "Reaksi harus setara dulu sebelum menghitung",
+        "Jangan pakai massa langsung — harus ubah ke mol",
+        "Volume gas 22,4 L/mol hanya berlaku di STP (0°C, 1 atm)",
+      ],
+      practice: "2H₂ + O₂ → 2H₂O. Jika 4 g H₂ direaksikan dengan 32 g O₂, berapa gram H₂O terbentuk? (Mr H=1, O=16)",
+    },
+    "redoks": {
+      key: "Oksidasi = biloks naik = melepas elektron. Reduksi = biloks turun = menangkap elektron. Oksidator mengalami reduksi.",
+      steps: [
+        "Tentukan bilangan oksidasi semua atom sebelum dan sesudah reaksi",
+        "Identifikasi atom yang biloksnya naik (dioksidasi) dan turun (direduksi)",
+        "Tentukan oksidator (biloks turun) dan reduktor (biloks naik)",
+        "Setarakan dengan metode setengah reaksi atau metode perubahan biloks",
+        "Cek: muatan kiri = muatan kanan setelah disetarakan",
+      ],
+      mistakes: [
+        "Biloks O biasanya -2, tapi dalam peroksida = -1",
+        "Biloks H biasanya +1, tapi dalam hidrida logam = -1",
+        "Oksidator ≠ yang biloksnya naik — justru biloksnya turun",
+      ],
+      practice: "Tentukan bilangan oksidasi Mn dalam KMnO₄ dan Cr dalam K₂Cr₂O₇.",
+    },
+    "fotosintesis": {
+      key: "6CO₂ + 6H₂O + cahaya → C₆H₁₂O₆ + 6O₂. Reaksi terang (tilakoid): ATP+NADPH. Reaksi gelap (stroma): glukosa.",
+      steps: [
+        "Reaksi terang: klorofil menyerap cahaya → fotolisis H₂O → O₂ + H⁺ + e⁻",
+        "Elektron masuk ke sistem transpor → ATP dan NADPH terbentuk",
+        "Siklus Calvin: CO₂ diikat oleh RuBP → 3-fosfogliserat → G3P → glukosa",
+        "Faktor pembatas: cahaya, CO₂, suhu (enzim Rubisco optimal 25-35°C)",
+        "O₂ dilepas dari fotolisis air, bukan dari CO₂",
+      ],
+      mistakes: [
+        "O₂ berasal dari H₂O bukan CO₂ (dibuktikan dengan isotop O-18)",
+        "Reaksi gelap tetap butuh produk reaksi terang (ATP dan NADPH)",
+        "Fotosintesis dan respirasi berbeda — fotosintesis menyimpan energi",
+      ],
+      practice: "Mengapa fotosintesis melambat saat suhu terlalu tinggi meskipun cahaya cukup?",
+    },
+    "respirasi": {
+      key: "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38 ATP (aerob). Glikolisis → Krebs → Transport Elektron.",
+      steps: [
+        "Glikolisis (sitoplasma): 1 glukosa → 2 piruvat + 2 ATP + 2 NADH",
+        "Dekarboksilasi piruvat: 2 piruvat → 2 Asetil-CoA + 2 CO₂ + 2 NADH",
+        "Siklus Krebs (matriks mitokondria): 2 Asetil-CoA → 6CO₂ + 6NADH + 2FADH₂ + 2ATP",
+        "Transport Elektron (membran dalam): NADH+FADH₂ → ~34 ATP + H₂O",
+        "Anaerob: hanya glikolisis → 2 ATP + (asam laktat atau etanol)",
+      ],
+      mistakes: [
+        "Glikolisis menghasilkan 2 ATP, bukan 38",
+        "O₂ hanya dibutuhkan di tahap transport elektron",
+        "Fermentasi laktat pada otot — bukan ragi (yang menghasilkan etanol)",
+      ],
+      practice: "Berapa total ATP dari respirasi aerob 1 mol glukosa? Sebutkan kontribusi tiap tahap.",
+    },
+    "dna": {
+      key: "DNA→mRNA (Transkripsi, di inti). mRNA+tRNA+ribosom→protein (Translasi, di sitoplasma). Kodon = triplet basa mRNA.",
+      steps: [
+        "Transkripsi: DNA sense menjadi cetakan, RNA polimerase buat mRNA (A→U, T→A, G→C, C→G)",
+        "mRNA processing: intron dibuang (splicing), tambah 5'-cap dan 3'-poli-A",
+        "mRNA keluar ke sitoplasma, menuju ribosom",
+        "Translasi: ribosom baca kodon mRNA, tRNA bawa asam amino yang sesuai",
+        "Polipeptida terbentuk → folding → protein fungsional",
+      ],
+      mistakes: [
+        "DNA template dibaca 3'→5', mRNA disintesis 5'→3'",
+        "Kodon ada di mRNA, antikodon ada di tRNA",
+        "Satu asam amino bisa dikode lebih dari 1 kodon (degenerasi kode)",
+      ],
+      practice: "Jika template DNA: 3'-TAC-CGT-ATC-5', tuliskan urutan mRNA dan asam amino yang dikodekan.",
+    },
   };
 
   // Topic matching
   const topicLower = topic.toLowerCase();
   let keyData: { key: string; steps: string[]; mistakes: string[]; practice: string };
 
-  if (topicLower.includes("spldv") || topicLower.includes("eliminasi")) {
+  if (topicLower.includes("spldv") || topicLower.includes("eliminasi") || topicLower.includes("substitusi")) {
     keyData = keys["spldv"];
   } else if (topicLower.includes("kuadrat")) {
     keyData = keys["kuadrat"];
@@ -738,12 +1218,38 @@ export function generateKeyAndExplanation(
     keyData = keys["pecahan"];
   } else if (topicLower.includes("pythagoras")) {
     keyData = keys["pythagoras"];
-  } else if (topicLower.includes("newton") || topicLower.includes("dinamika")) {
+  } else if (topicLower.includes("newton") || topicLower.includes("dinamika") || topicLower.includes("fbd")) {
     keyData = keys["newton"];
   } else if (topicLower.includes("pereaksi") || topicLower.includes("limiting")) {
     keyData = keys["pereaksi"];
   } else if (topicLower.includes("mendel") || topicLower.includes("genetika")) {
     keyData = keys["mendel"];
+  } else if (topicLower.includes("glbb") || topicLower.includes("berubah beraturan")) {
+    keyData = keys["glbb"];
+  } else if (topicLower.includes("kinematika") || topicLower.includes("glb") || topicLower.includes("gerak lurus")) {
+    keyData = keys["kinematika"];
+  } else if (topicLower.includes("momentum") || topicLower.includes("impuls") || topicLower.includes("tumbukan")) {
+    keyData = keys["momentum"];
+  } else if (topicLower.includes("energi")) {
+    keyData = keys["energi"];
+  } else if (topicLower.includes("trigonometri") || topicLower.includes("sinus") || topicLower.includes("cosinus")) {
+    keyData = keys["trigonometri"];
+  } else if (topicLower.includes("logaritma") || topicLower.includes("log")) {
+    keyData = keys["logaritma"];
+  } else if (topicLower.includes("turunan") || topicLower.includes("diferensial")) {
+    keyData = keys["turunan"];
+  } else if (topicLower.includes("integral")) {
+    keyData = keys["integral"];
+  } else if (topicLower.includes("stoikiometri")) {
+    keyData = keys["stoikiometri"];
+  } else if (topicLower.includes("redoks") || topicLower.includes("oksidasi") || topicLower.includes("bilangan oksidasi")) {
+    keyData = keys["redoks"];
+  } else if (topicLower.includes("fotosintesis")) {
+    keyData = keys["fotosintesis"];
+  } else if (topicLower.includes("respirasi") || topicLower.includes("glikolisis")) {
+    keyData = keys["respirasi"];
+  } else if (topicLower.includes("dna") || topicLower.includes("rna") || topicLower.includes("sintesis protein")) {
+    keyData = keys["dna"];
   } else {
     keyData = {
       key: `Konsep inti ${topic} sesuai kurikulum ${jenjang}`,
@@ -828,18 +1334,110 @@ function getUraianTopics(mapel: string, kelas: number): string[] {
   return ["Analisis", "Penjelasan"];
 }
 
+const REAL_PG_QUESTIONS: Record<string, { pertanyaan: string; opsi: { A: string; B: string; C: string; D: string }; jawaban: string; pembahasan: string; tingkat: "dasar" | "sedang" | "sulit" }[]> = {
+  "Aljabar": [
+    { pertanyaan: "Nilai x yang memenuhi 3x - 7 = 14 adalah...", opsi: { A: "5", B: "6", C: "7", D: "8" }, jawaban: "C", pembahasan: "3x = 14 + 7 = 21, x = 21/3 = 7.", tingkat: "dasar" },
+    { pertanyaan: "Bentuk sederhana dari 6x² - 4x + 2x² adalah...", opsi: { A: "8x² - 4x", B: "4x² - 4x", C: "8x - 4x", D: "4x + 8x²" }, jawaban: "A", pembahasan: "6x² + 2x² = 8x², jadi 8x² - 4x.", tingkat: "dasar" },
+  ],
+  "SPLDV": [
+    { pertanyaan: "Dari sistem 2x + y = 10 dan x - y = 2, nilai x adalah...", opsi: { A: "3", B: "4", C: "5", D: "6" }, jawaban: "B", pembahasan: "Eliminasi y: (2x+y)+(x-y)=10+2 → 3x=12 → x=4.", tingkat: "sedang" },
+    { pertanyaan: "Harga 3 buku + 2 pensil = Rp17.000. Harga 2 buku + 5 pensil = Rp19.000. Harga 1 buku adalah...", opsi: { A: "Rp3.000", B: "Rp4.000", C: "Rp5.000", D: "Rp6.000" }, jawaban: "C", pembahasan: "3b+2p=17.000 dan 2b+5p=19.000. Eliminasi → b=5.000.", tingkat: "sedang" },
+  ],
+  "Persamaan Linear": [
+    { pertanyaan: "Solusi dari 5x + 3 = 23 adalah...", opsi: { A: "x = 3", B: "x = 4", C: "x = 5", D: "x = 6" }, jawaban: "B", pembahasan: "5x = 23-3 = 20, x = 4.", tingkat: "dasar" },
+    { pertanyaan: "Jika 2(x - 3) = x + 1, maka x = ...", opsi: { A: "5", B: "6", C: "7", D: "8" }, jawaban: "C", pembahasan: "2x - 6 = x + 1, x = 7.", tingkat: "dasar" },
+  ],
+  "Pythagoras": [
+    { pertanyaan: "Segitiga siku-siku dengan sisi tegak 6 dan 8 cm. Sisi miringnya...", opsi: { A: "10 cm", B: "12 cm", C: "14 cm", D: "16 cm" }, jawaban: "A", pembahasan: "c = √(6²+8²) = √(36+64) = √100 = 10 cm.", tingkat: "dasar" },
+    { pertanyaan: "Diagonal sebuah persegi dengan sisi 5 cm adalah...", opsi: { A: "5√2 cm", B: "5√3 cm", C: "10 cm", D: "25 cm" }, jawaban: "A", pembahasan: "Diagonal = √(5²+5²) = √50 = 5√2 cm.", tingkat: "sedang" },
+  ],
+  "Fungsi": [
+    { pertanyaan: "Jika f(x) = 2x + 3, maka f(4) = ...", opsi: { A: "9", B: "10", C: "11", D: "12" }, jawaban: "C", pembahasan: "f(4) = 2(4) + 3 = 8 + 3 = 11.", tingkat: "dasar" },
+    { pertanyaan: "Invers dari f(x) = 3x - 6 adalah...", opsi: { A: "f⁻¹(x) = (x+6)/3", B: "f⁻¹(x) = (x-6)/3", C: "f⁻¹(x) = 3x+6", D: "f⁻¹(x) = x/3" }, jawaban: "A", pembahasan: "y = 3x-6 → 3x = y+6 → x = (y+6)/3.", tingkat: "sedang" },
+  ],
+  "Trigonometri": [
+    { pertanyaan: "Nilai sin 30° adalah...", opsi: { A: "1/2", B: "√2/2", C: "√3/2", D: "1" }, jawaban: "A", pembahasan: "sin 30° = 1/2 (sudut istimewa).", tingkat: "dasar" },
+    { pertanyaan: "Pada segitiga, diketahui sudut A = 45°, a = 5√2. Nilai b jika sudut B = 90° adalah...", opsi: { A: "5", B: "10", C: "5√2", D: "10√2" }, jawaban: "B", pembahasan: "Menggunakan aturan sinus: b/sin90° = a/sinA → b/1 = 5√2/(√2/2) = 10.", tingkat: "sulit" },
+  ],
+  "Logaritma": [
+    { pertanyaan: "Nilai dari ²log 8 adalah...", opsi: { A: "2", B: "3", C: "4", D: "8" }, jawaban: "B", pembahasan: "²log 8 = ²log 2³ = 3.", tingkat: "dasar" },
+    { pertanyaan: "Nilai dari log 100 + log 10 = ...", opsi: { A: "2", B: "3", C: "10", D: "1000" }, jawaban: "B", pembahasan: "log 100 = 2, log 10 = 1, jadi 2 + 1 = 3.", tingkat: "dasar" },
+  ],
+  "Turunan": [
+    { pertanyaan: "Turunan dari f(x) = 4x³ - 3x + 2 adalah...", opsi: { A: "12x² - 3", B: "12x² + 3", C: "4x² - 3", D: "12x - 3" }, jawaban: "A", pembahasan: "f'(x) = 12x² - 3 (turunkan pangkat).", tingkat: "sedang" },
+    { pertanyaan: "Persamaan garis singgung kurva y = x² di titik (2, 4) adalah...", opsi: { A: "y = 4x - 4", B: "y = 2x + 4", C: "y = 4x + 4", D: "y = 2x - 4" }, jawaban: "A", pembahasan: "y' = 2x → m = 4. Garis: y-4 = 4(x-2) → y = 4x - 4.", tingkat: "sulit" },
+  ],
+  "GLB/GLBB": [
+    { pertanyaan: "Mobil bergerak dari diam dengan percepatan 3 m/s². Kecepatan setelah 5 detik adalah...", opsi: { A: "10 m/s", B: "12 m/s", C: "15 m/s", D: "18 m/s" }, jawaban: "C", pembahasan: "v = v₀ + at = 0 + 3×5 = 15 m/s.", tingkat: "dasar" },
+    { pertanyaan: "Bola dilempar ke atas dengan v₀ = 30 m/s, g = 10 m/s². Tinggi maksimum yang dicapai...", opsi: { A: "30 m", B: "45 m", C: "60 m", D: "90 m" }, jawaban: "B", pembahasan: "h_max = v₀²/(2g) = 900/20 = 45 m.", tingkat: "sedang" },
+  ],
+  "Newton": [
+    { pertanyaan: "Benda bermassa 5 kg didorong dengan gaya 20 N. Percepatannya adalah...", opsi: { A: "2 m/s²", B: "4 m/s²", C: "5 m/s²", D: "10 m/s²" }, jawaban: "B", pembahasan: "F = ma → a = F/m = 20/5 = 4 m/s².", tingkat: "dasar" },
+    { pertanyaan: "Benda 4 kg di atas meja, ditarik 24 N, koefisien gesek μk = 0,2, g=10. Percepatan benda...", opsi: { A: "2 m/s²", B: "4 m/s²", C: "6 m/s²", D: "8 m/s²" }, jawaban: "B", pembahasan: "f = μk×N = 0,2×40 = 8 N. F_net = 24-8 = 16 N. a = 16/4 = 4 m/s².", tingkat: "sulit" },
+  ],
+  "Penjumlahan": [
+    { pertanyaan: "Berapakah 247 + 358?", opsi: { A: "595", B: "605", C: "585", D: "615" }, jawaban: "B", pembahasan: "247 + 358 = 605.", tingkat: "dasar" },
+  ],
+  "Pecahan": [
+    { pertanyaan: "Hasil dari 3/4 + 1/3 adalah...", opsi: { A: "4/7", B: "13/12", C: "4/12", D: "7/12" }, jawaban: "B", pembahasan: "KPK 4 dan 3 = 12. 9/12 + 4/12 = 13/12.", tingkat: "sedang" },
+    { pertanyaan: "Nilai dari 2/3 × 3/4 adalah...", opsi: { A: "1/2", B: "5/7", C: "6/12", D: "8/9" }, jawaban: "A", pembahasan: "2/3 × 3/4 = 6/12 = 1/2.", tingkat: "dasar" },
+  ],
+  "Statistika": [
+    { pertanyaan: "Rata-rata dari data 4, 6, 8, 10, 12 adalah...", opsi: { A: "7", B: "8", C: "9", D: "10" }, jawaban: "B", pembahasan: "Rata-rata = (4+6+8+10+12)/5 = 40/5 = 8.", tingkat: "dasar" },
+    { pertanyaan: "Median dari data 3, 5, 7, 8, 9, 11 adalah...", opsi: { A: "7", B: "7,5", C: "8", D: "8,5" }, jawaban: "B", pembahasan: "Data genap: median = (7+8)/2 = 7,5.", tingkat: "sedang" },
+  ],
+  "Mol": [
+    { pertanyaan: "Jumlah mol dari 36 g air (Mr H₂O = 18) adalah...", opsi: { A: "1 mol", B: "2 mol", C: "3 mol", D: "4 mol" }, jawaban: "B", pembahasan: "n = m/Mr = 36/18 = 2 mol.", tingkat: "dasar" },
+    { pertanyaan: "Massa dari 0,5 mol NaCl (Mr = 58,5) adalah...", opsi: { A: "29,25 g", B: "58,5 g", C: "117 g", D: "14,625 g" }, jawaban: "A", pembahasan: "m = n × Mr = 0,5 × 58,5 = 29,25 g.", tingkat: "dasar" },
+  ],
+  "Asam-Basa": [
+    { pertanyaan: "pH larutan dengan [H⁺] = 10⁻³ M adalah...", opsi: { A: "1", B: "2", C: "3", D: "4" }, jawaban: "C", pembahasan: "pH = -log[H⁺] = -log(10⁻³) = 3.", tingkat: "dasar" },
+    { pertanyaan: "Larutan dengan pH = 9 bersifat...", opsi: { A: "asam", B: "netral", C: "basa", D: "basa lemah saja" }, jawaban: "C", pembahasan: "pH > 7 = basa.", tingkat: "dasar" },
+  ],
+  "Makhluk Hidup": [
+    { pertanyaan: "Ciri makhluk hidup yang membedakannya dari benda mati adalah...", opsi: { A: "Mengalami cuaca", B: "Bergerak karena angin", C: "Berkembang biak", D: "Mengalami erosi" }, jawaban: "C", pembahasan: "Berkembang biak adalah ciri khas makhluk hidup.", tingkat: "dasar" },
+  ],
+  "Gaya": [
+    { pertanyaan: "Satuan gaya dalam SI adalah...", opsi: { A: "Kilogram (kg)", B: "Meter (m)", C: "Newton (N)", D: "Joule (J)" }, jawaban: "C", pembahasan: "Gaya diukur dalam Newton (N).", tingkat: "dasar" },
+  ],
+};
+
 function generatePGQuestion(nomor: number, topic: string, kesulitan: string, mapel: string): TryoutQuestion {
+  const topicQuestions = REAL_PG_QUESTIONS[topic];
+  if (topicQuestions && topicQuestions.length > 0) {
+    const q = topicQuestions[(nomor - 1) % topicQuestions.length];
+    return {
+      nomor,
+      tipe: "PG",
+      pertanyaan: q.pertanyaan,
+      opsi: q.opsi,
+      jawaban_benar: q.jawaban,
+      pembahasan_ringkas: q.pembahasan,
+      pembahasan_lengkap: [
+        "Baca soal dan identifikasi yang diketahui",
+        q.pembahasan,
+        "Cek kembali jawaban",
+      ],
+      topik: topic,
+      tingkat: q.tingkat,
+    };
+  }
   return {
     nomor,
     tipe: "PG",
-    pertanyaan: `Soal ${nomor} (${topic}): Selesaikan soal berikut sesuai konsep ${topic}.`,
-    opsi: { A: "Pilihan A", B: "Pilihan B", C: "Pilihan C", D: "Pilihan D" },
-    jawaban_benar: "A",
-    pembahasan_ringkas: `Pembahasan singkat untuk soal ${nomor} tentang ${topic}.`,
+    pertanyaan: `Soal ${nomor} — ${topic}: Manakah pernyataan di bawah ini yang BENAR tentang ${topic}?`,
+    opsi: {
+      A: `${topic} selalu memerlukan lebih dari satu langkah`,
+      B: `${topic} hanya berlaku untuk kondisi tertentu`,
+      C: `${topic} dapat diselesaikan dengan identifikasi besaran awal`,
+      D: `${topic} tidak memerlukan rumus khusus`,
+    },
+    jawaban_benar: "C",
+    pembahasan_ringkas: `Untuk ${topic}: selalu mulai dengan mengidentifikasi besaran yang diketahui dan ditanya.`,
     pembahasan_lengkap: [
-      `Langkah 1: Identifikasi konsep ${topic}`,
-      "Langkah 2: Terapkan rumus/metode yang tepat",
-      "Langkah 3: Hitung dan dapatkan jawaban",
+      "Langkah 1: Baca soal dan identifikasi besaran",
+      "Langkah 2: Tentukan rumus/metode yang tepat",
+      "Langkah 3: Substitusi dan selesaikan",
     ],
     topik: topic,
     tingkat: kesulitan as "dasar" | "sedang" | "sulit",
