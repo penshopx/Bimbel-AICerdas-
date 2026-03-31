@@ -175,22 +175,30 @@ export default function DashboardPage() {
               <h3 className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-3">
                 Aksi Cepat
               </h3>
-              <div className="grid grid-cols-2 gap-2">
+              <div className="grid grid-cols-3 gap-2">
                 <Link href="/leveling" className="bg-green-500/10 border border-green-500/20 rounded-lg p-3 text-center hover:bg-green-500/20 transition-all">
                   <div className="text-lg mb-1">📊</div>
                   <div className="text-xs text-green-400">Diagnostik</div>
-                </Link>
-                <Link href="/modul-ajar" className="bg-purple-500/10 border border-purple-500/20 rounded-lg p-3 text-center hover:bg-purple-500/20 transition-all">
-                  <div className="text-lg mb-1">📖</div>
-                  <div className="text-xs text-purple-400">Modul Ajar</div>
                 </Link>
                 <Link href="/tutor" className="bg-indigo-500/10 border border-indigo-500/20 rounded-lg p-3 text-center hover:bg-indigo-500/20 transition-all">
                   <div className="text-lg mb-1">💬</div>
                   <div className="text-xs text-indigo-400">Tutor AI</div>
                 </Link>
-                <Link href={`/tutor?mode=ExamSprint&subject=${currentSubject}`} className="bg-amber-500/10 border border-amber-500/20 rounded-lg p-3 text-center hover:bg-amber-500/20 transition-all">
+                <Link href="/exam-sprint" className="bg-red-500/10 border border-red-500/20 rounded-lg p-3 text-center hover:bg-red-500/20 transition-all">
                   <div className="text-lg mb-1">📝</div>
-                  <div className="text-xs text-amber-400">Exam Sprint</div>
+                  <div className="text-xs text-red-400">Exam Sprint</div>
+                </Link>
+                <Link href="/review" className="bg-emerald-500/10 border border-emerald-500/20 rounded-lg p-3 text-center hover:bg-emerald-500/20 transition-all">
+                  <div className="text-lg mb-1">🔄</div>
+                  <div className="text-xs text-emerald-400">Review</div>
+                </Link>
+                <Link href="/materi" className="bg-purple-500/10 border border-purple-500/20 rounded-lg p-3 text-center hover:bg-purple-500/20 transition-all">
+                  <div className="text-lg mb-1">📖</div>
+                  <div className="text-xs text-purple-400">Materi</div>
+                </Link>
+                <Link href="/rapor" className="bg-cyan-500/10 border border-cyan-500/20 rounded-lg p-3 text-center hover:bg-cyan-500/20 transition-all">
+                  <div className="text-lg mb-1">📄</div>
+                  <div className="text-xs text-cyan-400">Rapor</div>
                 </Link>
               </div>
             </div>

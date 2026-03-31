@@ -10,6 +10,9 @@ export default function Home() {
           <nav className="flex items-center gap-4">
             <Link href="/tutor" className="text-sm text-neutral-400 hover:text-white transition-colors">Tutor</Link>
             <Link href="/leveling" className="text-sm text-neutral-400 hover:text-white transition-colors">Diagnostik</Link>
+            <Link href="/exam-sprint" className="text-sm text-neutral-400 hover:text-white transition-colors">Exam Sprint</Link>
+            <Link href="/review" className="text-sm text-neutral-400 hover:text-white transition-colors">Review</Link>
+            <Link href="/materi" className="text-sm text-neutral-400 hover:text-white transition-colors">Materi</Link>
             <Link href="/dashboard" className="text-sm text-neutral-400 hover:text-white transition-colors">Dashboard</Link>
           </nav>
         </div>
