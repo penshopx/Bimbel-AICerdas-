@@ -403,13 +403,17 @@ function buildAgentMessageContent(
     "PHYS-AGENT": "⚡ Menganalisis konsep Fisika...",
     "CHEM-AGENT": "🧪 Menganalisis konsep Kimia...",
     "BIO-AGENT": "🧬 Menganalisis konsep Biologi...",
-    "SMP-TUTOR": "📚 Menyiapkan penjelasan level SMP...",
-    "SMA-TUTOR": "🎓 Menyiapkan penjelasan level SMA...",
-    "SD-TUTOR": "🌈 Menyiapkan penjelasan level SD...",
+    "TK-TUTOR": "🧒 Menyiapkan aktivitas bermain-sambil-belajar...",
+    "SD-TUTOR": "🌈 Menyiapkan penjelasan konkret & visual...",
+    "SMP-TUTOR": "📚 Menyiapkan penjelasan transisi abstrak...",
+    "SMA-TUTOR": "🎓 Menyiapkan penjelasan mendalam...",
+    "SMK-TUTOR": "🔧 Menyiapkan praktik kompetensi industri...",
     ITEMSMITH: "✏️ Membuat paket soal latihan...",
     "FACT-CHECKER": "✅ Memverifikasi kebenaran akademik...",
     "SAFEGUARD-KIDS": "🛡️ Memastikan keamanan konten...",
     GRADER: "📊 Menganalisis hasil jawaban...",
+    "MISCONCEPTION-FIXER": "🔧 Membuat remedial spesifik...",
+    "HONOR-CODE": "🔒 Mengatur hint policy...",
   };
 
   return agentDescriptions[msg.agent_name] || msg.content;
