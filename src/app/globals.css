@@ -5,16 +5,74 @@
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 }
 
+/* ─── DEFAULT: DARK MODE ─── */
 html {
   color-scheme: dark;
+  scroll-behavior: smooth;
 }
 
 body {
   background: #0a0a0a;
   color: #ededed;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
-/* Custom scrollbar */
+/* ─── LIGHT MODE OVERRIDES ─── */
+html.light {
+  color-scheme: light;
+}
+
+html.light body {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+/* Backgrounds */
+html.light .bg-neutral-950  { background-color: #f1f5f9 !important; }
+html.light .bg-neutral-900  { background-color: #e2e8f0 !important; }
+html.light .bg-neutral-800  { background-color: #cbd5e1 !important; }
+html.light .bg-neutral-700  { background-color: #94a3b8 !important; }
+
+/* Opacity variants */
+html.light .bg-neutral-950\/50 { background-color: rgba(241,245,249,0.5) !important; }
+html.light .bg-neutral-900\/80 { background-color: rgba(226,232,240,0.9) !important; }
+html.light .bg-neutral-900\/50 { background-color: rgba(226,232,240,0.5) !important; }
+html.light .bg-neutral-900\/30 { background-color: rgba(226,232,240,0.3) !important; }
+html.light .bg-neutral-800\/50 { background-color: rgba(203,213,225,0.5) !important; }
+html.light .bg-neutral-800\/30 { background-color: rgba(203,213,225,0.3) !important; }
+
+/* Text */
+html.light .text-white        { color: #0f172a !important; }
+html.light .text-neutral-100  { color: #0f172a !important; }
+html.light .text-neutral-200  { color: #1e293b !important; }
+html.light .text-neutral-300  { color: #334155 !important; }
+html.light .text-neutral-400  { color: #475569 !important; }
+html.light .text-neutral-500  { color: #64748b !important; }
+html.light .text-neutral-600  { color: #94a3b8 !important; }
+
+/* Borders */
+html.light .border-neutral-800 { border-color: #cbd5e1 !important; }
+html.light .border-neutral-700 { border-color: #94a3b8 !important; }
+html.light .border-neutral-600 { border-color: #64748b !important; }
+
+/* Hover states */
+html.light .hover\:bg-neutral-800:hover { background-color: #e2e8f0 !important; }
+html.light .hover\:bg-neutral-700:hover { background-color: #cbd5e1 !important; }
+html.light .hover\:text-white:hover     { color: #0f172a !important; }
+
+/* Gradient adjustments */
+html.light .from-neutral-900   { --tw-gradient-from: #e2e8f0 !important; }
+html.light .to-neutral-950     { --tw-gradient-to: #f1f5f9 !important; }
+html.light .via-neutral-900    { --tw-gradient-via: #e8edf4 !important; }
+
+/* Ring */
+html.light .ring-neutral-800   { --tw-ring-color: #cbd5e1 !important; }
+
+/* Scrollbar in light mode */
+html.light ::-webkit-scrollbar-thumb { background: #94a3b8; }
+html.light ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+/* ─── SCROLLBAR ─── */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -33,18 +91,18 @@ body {
   background: #555;
 }
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
-}
-
-/* Selection */
+/* ─── SELECTION ─── */
 ::selection {
   background: rgba(99, 102, 241, 0.3);
   color: white;
 }
 
-/* Animation delays for staggered effects */
+html.light ::selection {
+  background: rgba(99, 102, 241, 0.25);
+  color: #0f172a;
+}
+
+/* ─── ANIMATIONS ─── */
 @keyframes bounce-delay-1 {
   0%, 80%, 100% { transform: translateY(0); }
   40% { transform: translateY(-4px); }
