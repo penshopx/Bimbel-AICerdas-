@@ -263,12 +263,10 @@ export default function ChatPage() {
           <nav className="flex items-center gap-3">
             {jenjang && (
               <button onClick={resetSession} className="text-xs text-neutral-500 hover:text-neutral-300 transition-colors">
-                Ganti Jenjang
+                ← Ganti Jenjang
               </button>
             )}
-            <Link href="/tutor" className="text-sm text-neutral-400 hover:text-white transition-colors hidden sm:block">Tutor</Link>
-            <Link href="/review" className="text-sm text-neutral-400 hover:text-white transition-colors hidden sm:block">Review</Link>
-            <Link href="/dashboard" className="text-sm text-neutral-400 hover:text-white transition-colors hidden sm:block">Dashboard</Link>
+            <Link href="/" className="text-xs text-neutral-600 hover:text-neutral-400 transition-colors hidden sm:block">Beranda</Link>
             <ThemeToggleInline />
           </nav>
         </div>
@@ -279,60 +277,32 @@ export default function ChatPage() {
         {!jenjang && (
           <div>
             <div className="text-center mb-10">
-              <div className="text-xs font-semibold text-emerald-400 uppercase tracking-wider mb-2">Multi-Agent Chatbot</div>
-              <h1 className="text-2xl sm:text-3xl font-bold mb-3">Chatbot Pembelajaran Sokratik</h1>
-              <p className="text-sm text-neutral-400 max-w-2xl mx-auto mb-1">
-                Bukan chatbot yang langsung beri jawaban. AI tanya balik → siswa berpikir → step-by-step → cek paham → latihan → evaluasi.
-              </p>
-              <p className="text-xs text-neutral-600">5 mode: Paham Konsep · PR/Tugas · Latihan Soal · Persiapan Ujian · Simulasi Tryout</p>
+              <div className="text-5xl mb-4">🤖</div>
+              <h1 className="text-2xl sm:text-3xl font-bold mb-2">Mau belajar apa hari ini?</h1>
+              <p className="text-sm text-neutral-400">Pilih jenjangmu, lalu AI akan menemanimu belajar step by step</p>
             </div>
 
-            <div className="mb-8">
-              <div className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-3 text-center">Pilih Jenjang</div>
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+            <div className="mb-6">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 max-w-2xl mx-auto">
                 {(["TK", "SD", "SMP", "SMA", "SMK"] as JenjangChat[]).map((j) => {
                   const cfg = JENJANG_CONFIG_UI[j];
                   return (
                     <button
                       key={j}
                       onClick={() => handleJenjangSelect(j)}
-                      className={`p-5 rounded-2xl text-center transition-all border border-transparent bg-gradient-to-br ${cfg.color} hover:shadow-lg hover:shadow-black/30 hover:scale-105 group`}
+                      className={`p-5 rounded-2xl text-center transition-all border border-transparent bg-gradient-to-br ${cfg.color} hover:shadow-lg hover:shadow-black/30 hover:scale-105`}
                     >
-                      <div className="text-3xl mb-2">{cfg.icon}</div>
-                      <div className="text-sm font-bold mb-1">{j}</div>
-                      <div className="text-[10px] text-white/70">{cfg.label}</div>
-                      <div className="text-[9px] text-white/50 mt-1">{cfg.grade}</div>
+                      <div className="text-4xl mb-2">{cfg.icon}</div>
+                      <div className="text-base font-bold mb-1">{j}</div>
+                      <div className="text-[10px] text-white/70">{cfg.grade}</div>
                     </button>
                   );
                 })}
               </div>
             </div>
 
-            {/* Feature grid */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-8">
-              {TIPS_CHAT.map((tip) => (
-                <div key={tip.title} className="bg-neutral-800/40 border border-neutral-700 rounded-xl p-4">
-                  <div className="text-xl mb-2">{tip.icon}</div>
-                  <div className="text-xs font-semibold text-neutral-200 mb-1">{tip.title}</div>
-                  <div className="text-[10px] text-neutral-500">{tip.desc}</div>
-                </div>
-              ))}
-            </div>
-
-            {/* Subject preview */}
-            <div className="bg-neutral-800/30 border border-neutral-700 rounded-xl p-4">
-              <div className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-3">Topik yang Bisa Dibahas (Contoh)</div>
-              <div className="flex flex-wrap gap-2">
-                {[
-                  "SPLDV (Eliminasi/Substitusi)", "Persamaan Kuadrat", "Pythagoras", "Operasi Pecahan",
-                  "Hukum Newton (FBD)", "Kinematika", "Gelombang & Bunyi",
-                  "Pereaksi Pembatas", "Asam-Basa & pH", "Konsep Mol & Stoikiometri",
-                  "Genetika Mendel", "Struktur Sel", "Ekosistem & Rantai Makanan",
-                  "Literasi: Ide Pokok", "Numerasi Dasar", "Motorik TK",
-                ].map((topic) => (
-                  <span key={topic} className="text-[10px] text-neutral-400 bg-neutral-800 border border-neutral-700 px-2 py-1 rounded-lg">{topic}</span>
-                ))}
-              </div>
+            <div className="text-center text-xs text-neutral-600 mt-4">
+              💡 Ketuk jenjangmu untuk mulai ngobrol dengan AI
             </div>
           </div>
         )}

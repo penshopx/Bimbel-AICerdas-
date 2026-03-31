@@ -1,7 +1,13 @@
 # CerdasAI
 
 ## Overview
-CerdasAI is a multi-agent AI-driven educational platform (Bimbingan Belajar) for Indonesian students from TK/PAUD through SMK. It features 7 coordinating AI agents, 14 subjects, 200+ competency nodes, spaced repetition, and a full Socratic chatbot experience across all jenjang.
+CerdasAI is a multi-agent AI-driven educational platform (Bimbingan Belajar) for Indonesian students from TK/PAUD through SMK. Built with Next.js 16, React 19, Tailwind CSS v4, TypeScript. Designed student-first: homepage is a simple portal with jenjang selector → activity picker.
+
+## Recent Major Improvements (Session 6)
+- **Homepage complete redesign**: From 1204-line complex page → ~200-line student-first portal. Clean minimal header (CerdasAI logo + "Untuk Guru" + theme toggle). 5 big colorful jenjang cards (TK/SD/SMP/SMA/SMK). After selecting jenjang: 3 activity buttons appear (Tanya AI / Latihan Soal / Tes Kemampuan). Tips for parents/teachers shown for TK/SD. All stats, SOP, agent descriptions, and complex sections removed from front page.
+- **Chat page simplified**: Removed Tutor/Review/Dashboard nav links. Jenjang selection screen now shows just robot icon + friendly title + 5 big cards. Removed feature grid and topic preview clutter.
+- **OpenAI AI Integration activated**: `AI_INTEGRATIONS_OPENAI_API_KEY` and `AI_INTEGRATIONS_OPENAI_BASE_URL` configured via Replit blueprint. Real gpt-4o-mini calls working in `/api/chat`.
+- **next.config.ts**: Added `allowedDevOrigins` for `*.replit.dev` to fix cross-origin dev warning.
 
 ## Recent Major Improvements (Session 5)
 - **Homepage — Section "SOP & Template Operasional Bimbel"** (dari File 1: Template End-to-End Leveling TK–SMK):
