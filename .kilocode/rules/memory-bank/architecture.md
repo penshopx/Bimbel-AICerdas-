@@ -1,120 +1,73 @@
-# System Patterns: Next.js Starter Template
+# System Patterns: CerdasAI Multi-Agent Architecture
 
 ## Architecture Overview
 
 ```
 src/
-├── app/                    # Next.js App Router
-│   ├── layout.tsx          # Root layout + metadata
-│   ├── page.tsx            # Home page
-│   ├── globals.css         # Tailwind imports + global styles
-│   └── favicon.ico         # Site icon
-└── (expand as needed)
-    ├── components/         # React components (add when needed)
-    ├── lib/                # Utilities and helpers (add when needed)
-    └── db/                 # Database files (add via recipe)
+├── app/                         # Next.js App Router
+│   ├── layout.tsx               # Root layout + metadata
+│   ├── page.tsx                 # Home/landing page
+│   ├── globals.css              # Global styles
+│   ├── tutor/page.tsx           # Main tutoring interface
+│   ├── dashboard/page.tsx       # Progress dashboard
+│   └── api/
+│       └── agent/route.ts       # Multi-agent API endpoint
+├── agents/                      # Agent system
+│   ├── index.ts                 # Agent exports
+│   ├── orchestrator.ts          # ORION-EDU (Orchestrator)
+│   ├── subject-agents.ts        # MATH/PHYS/CHEM/BIO agents
+│   ├── tutor-agents.ts          # SD/SMP/SMA tutor agents
+│   ├── itemsmith.ts             # Question generator
+│   ├── grader.ts                # Evaluation agent
+│   └── quality-gates.ts         # Fact-checker & safeguard
+├── components/                  # UI components
+│   ├── ChatInterface.tsx        # Chat UI with mode selector
+│   ├── SubjectSelector.tsx      # Grade + subject picker
+│   ├── MasteryDashboard.tsx     # Progress visualization
+│   ├── AgentPipeline.tsx        # Pipeline execution viewer
+│   └── QuestionCard.tsx         # Question display + answer
+├── data/
+│   └── competencies.ts          # Competency graph database
+└── types/
+    └── index.ts                 # TypeScript type definitions
 ```
 
 ## Key Design Patterns
 
-### 1. App Router Pattern
-
-Uses Next.js App Router with file-based routing:
+### 1. Multi-Agent Pipeline Pattern
+Each learning request flows through a pipeline of specialized agents:
 ```
-src/app/
-├── page.tsx           # Route: /
-├── about/page.tsx     # Route: /about
-├── blog/
-│   ├── page.tsx       # Route: /blog
-│   └── [slug]/page.tsx # Route: /blog/:slug
-└── api/
-    └── route.ts       # API Route: /api
+Request → ORION-EDU → CURRICULUM-GRAPH → Subject-Agent → Tutor-Agent → ITEMSMITH → Quality Gates → Response
 ```
 
-### 2. Component Organization Pattern (When Expanding)
+### 2. Competency Graph Pattern
+Knowledge is modeled as a graph of competencies with prerequisites:
+- Each competency has an ID (e.g., MATH.SMP8.ALG.LINEQ2.01)
+- Prerequisites form a directed acyclic graph (DAG)
+- Mastery scores (0-100) track student progress per competency
 
-```
-src/components/
-├── ui/                # Reusable UI components (Button, Card, etc.)
-├── layout/            # Layout components (Header, Footer)
-├── sections/          # Page sections (Hero, Features, etc.)
-└── forms/             # Form components
-```
+### 3. Agent Contract Pattern
+Each agent follows a consistent input/output contract:
+- Input: structured data (StudentProfile, LearningRequest, etc.)
+- Output: structured data (ConceptKernel, PracticeSet, EvaluationReport, etc.)
 
-### 3. Server Components by Default
+### 4. Quality Gate Pattern
+Content passes through verification gates before reaching students:
+- FACT-CHECKER: Academic accuracy
+- SAFEGUARD-KIDS: Content safety
+- HONOR-CODE: Academic integrity (for homework mode)
 
-All components are Server Components unless marked with `"use client"`:
-```tsx
-// Server Component (default) - can fetch data, access DB
-export default function Page() {
-  return <div>Server rendered</div>;
-}
+## Data Flow
 
-// Client Component - for interactivity
-"use client";
-export default function Counter() {
-  const [count, setCount] = useState(0);
-  return <button onClick={() => setCount(c => c + 1)}>{count}</button>;
-}
-```
-
-### 4. Layout Pattern
-
-Layouts wrap pages and can be nested:
-```tsx
-// src/app/layout.tsx - Root layout
-export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <html lang="en">
-      <body>{children}</body>
-    </html>
-  );
-}
-
-// src/app/dashboard/layout.tsx - Nested layout
-export default function DashboardLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="flex">
-      <Sidebar />
-      <main>{children}</main>
-    </div>
-  );
-}
-```
-
-## Styling Conventions
-
-### Tailwind CSS Usage
-- Utility classes directly on elements
-- Component composition for repeated patterns
-- Responsive: `sm:`, `md:`, `lg:`, `xl:`
-
-### Common Patterns
-```tsx
-// Container
-<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-// Responsive grid
-<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-// Flexbox centering
-<div className="flex items-center justify-center">
-```
-
-## File Naming Conventions
-
-- Components: PascalCase (`Button.tsx`, `Header.tsx`)
-- Utilities: camelCase (`utils.ts`, `helpers.ts`)
-- Pages/Routes: lowercase (`page.tsx`, `layout.tsx`)
-- Directories: kebab-case (`api-routes/`) or lowercase (`components/`)
+1. User sends message via ChatInterface
+2. Frontend calls /api/agent with action: "session"
+3. API route orchestrates agents sequentially
+4. Each agent returns structured output
+5. Results accumulated and returned to frontend
+6. UI renders explanation, practice questions, and pipeline visualization
 
 ## State Management
 
-For simple needs:
-- `useState` for local component state
-- `useContext` for shared state
-- Server Components for data fetching
-
-For complex needs (add when necessary):
-- Zustand for client state
-- React Query for server state
+- Client state: useState for messages, plan, practice set, answers
+- Server state: API routes handle agent orchestration
+- Mastery data: In-memory for MVP, ready for database integration

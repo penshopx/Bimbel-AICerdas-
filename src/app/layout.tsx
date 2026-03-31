@@ -13,8 +13,21 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "CerdasAI - Bimbingan Belajar Multi-Agent",
+  description:
+    "Aplikasi bimbingan belajar adaptif untuk SD, SMP, SMA dengan arsitektur Multi-Agent AI. Fokus mata pelajaran eksakta: Matematika, Fisika, Kimia, Biologi.",
+  keywords: [
+    "bimbingan belajar",
+    "AI tutor",
+    "multi-agent",
+    "matematika",
+    "fisika",
+    "kimia",
+    "biologi",
+    "SD",
+    "SMP",
+    "SMA",
+  ],
 };
 
 export default function RootLayout({
@@ -23,7 +36,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="id">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >

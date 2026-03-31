@@ -1,44 +1,44 @@
-# Product Context: Next.js Starter Template
+# Product Context: CerdasAI
 
-## Why This Template Exists
+## Why This Product Exists
 
-Starting a new Next.js project involves boilerplate setup, configuration decisions, and establishing patterns. This template provides a clean, opinionated starting point that eliminates setup friction and establishes best practices from the start. It's optimized for AI-assisted development, where an AI can quickly extend the template based on user requirements.
+Indonesian students need personalized tutoring that adapts to their learning level, style, and pace. Traditional bimbingan belajar (tutoring centers) are expensive and one-size-fits-all. CerdasAI provides an AI-powered alternative that uses Multi-Agent architecture to deliver personalized STEM education at scale.
 
 ## Problems It Solves
 
-1. **Setup Time**: Eliminates boilerplate configuration (TypeScript, Tailwind, ESLint)
-2. **Decision Fatigue**: Pre-made choices for tooling and patterns
-3. **AI Context**: Memory bank provides persistent context for AI assistants
-4. **Extensibility**: Recipe system for adding common features
-5. **Consistency**: Standardized project structure and conventions
-
-## How It Should Work (User Flow)
-
-1. User starts with this template
-2. User describes what they want to build to AI assistant
-3. AI adds pages, components, and features as needed
-4. AI uses recipes for common additions (database, auth)
-5. User previews changes via hot reload
-6. Iterate until satisfied
-7. Deploy
+1. **Personalization Gap**: Traditional tutoring can't adapt in real-time to each student's level
+2. **Accessibility**: Quality STEM tutoring is expensive and geographically limited
+3. **Mastery Tracking**: Students don't know which concepts they've truly mastered
+4. **Adaptive Learning**: Most apps deliver static content regardless of student ability
+5. **Quality Control**: AI-generated content needs verification for academic accuracy
 
 ## Key User Experience Goals
 
-- **Zero to Feature Fast**: Get building immediately, no setup required
-- **AI-Friendly**: Memory bank and recipes make AI assistance effective
-- **Flexible Foundation**: Can become any type of application
-- **Best Practices Built-In**: TypeScript strict mode, ESLint, clean structure
+- **Chat-First Interface**: Students interact naturally, like talking to a tutor
+- **Transparent Pipeline**: Users can see which agents are working on their request
+- **Immediate Practice**: Every learning session includes practice questions
+- **Progress Visibility**: Clear dashboard showing mastery across competencies
+- **Grade-Appropriate**: Different teaching styles for SD (concrete), SMP (transition), SMA (abstract)
 
-## What This Template Provides
+## Feature Overview
 
-1. **Clean App Structure**: Single page ready for expansion
-2. **Type Safety**: Full TypeScript setup with strict mode
-3. **Modern Styling**: Tailwind CSS 4 ready to use
-4. **Code Quality**: ESLint configured
-5. **Extensibility**: Recipe system for common features
+### 4 Learning Modes
+1. **Daily Tutor**: Regular learning sessions with concept + practice
+2. **Exam Sprint**: Intensive preparation with diagnostic + drill
+3. **Homework Coach**: Step-by-step hints (integrity-preserving)
+4. **Remedial**: Targeted fix for specific misconceptions
 
-## Integration Points
+### Multi-Agent Pipeline
+1. ORION-EDU (Orchestrator) - plans the session
+2. CURRICULUM-GRAPH - maps prerequisites
+3. Subject Agent - generates concept kernel
+4. Tutor Agent - adapts explanation to grade level
+5. ITEMSMITH - generates practice questions
+6. FACT-CHECKER - verifies academic accuracy
+7. SAFEGUARD-KIDS - ensures content safety
 
-- **Database**: Use add-database recipe for Drizzle + SQLite
-- **Styling**: Tailwind CSS pre-configured
-- **AI Assistance**: Memory bank for context persistence
+### Subjects
+- Matematika (SD/SMP/SMA) - Full competency graph
+- Fisika (SMP/SMA) - Newton's Laws, Kinematics, etc.
+- Kimia (SMA) - Mol, Stoichiometry, Acid-Base, Redoks
+- Biologi (SMA) - Cell, Genetics, Evolution, Ecology
