@@ -3,17 +3,14 @@ import { tkContentModules, getTKContent } from "./tk";
 import { sdContentModules, getSDContent } from "./sd";
 import { smpContentModules, getSMPContent } from "./smp";
 import { smaContentModules, getSMAContent } from "./sma";
-
-// ============================================================
-// UNIFIED CONTENT INDEX
-// ============================================================
+import { smkContentModules, getSMKContent } from "./smk";
 
 export const allContentModules: Record<Jenjang, Partial<ModulAjar>[]> = {
   TK: tkContentModules,
   SD: sdContentModules,
   SMP: smpContentModules,
   SMA: smaContentModules,
-  SMK: smaContentModules, // SMK uses SMA-level academic content
+  SMK: smkContentModules,
 };
 
 export function getContentModule(
@@ -30,8 +27,9 @@ export function getContentModule(
     case "SMP":
       return getSMPContent(level, subject, topic);
     case "SMA":
-    case "SMK":
       return getSMAContent(level, subject, topic);
+    case "SMK":
+      return getSMKContent(subject, topic) || getSMAContent(level, subject, topic);
     default:
       return undefined;
   }
@@ -43,7 +41,7 @@ export function getContentIndex(): {
   subjects: string[];
   topics: { judul: string; level: string; mapel: string }[];
 }[] {
-  return (["TK", "SD", "SMP", "SMA"] as Jenjang[]).map((j) => {
+  return (["TK", "SD", "SMP", "SMA", "SMK"] as Jenjang[]).map((j) => {
     const modules = allContentModules[j];
     const subjects = [...new Set(modules.map((m) => m.identitas?.mapel || ""))];
     const topics = modules.map((m) => ({
@@ -55,8 +53,8 @@ export function getContentIndex(): {
   });
 }
 
-// Re-export individual modules
 export { tkContentModules, getTKContent } from "./tk";
 export { sdContentModules, getSDContent } from "./sd";
 export { smpContentModules, getSMPContent } from "./smp";
 export { smaContentModules, getSMAContent } from "./sma";
+export { smkContentModules, getSMKContent } from "./smk";
