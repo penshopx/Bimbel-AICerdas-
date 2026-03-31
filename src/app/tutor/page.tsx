@@ -21,6 +21,7 @@ import {
 const defaultProfile: StudentProfile = {
   student_id: "student-001",
   nama_panggilan: "Siswa",
+  jenjang: "SMP",
   grade_level: "SMP",
   grade_class: "SMP-8",
   curriculum: "Merdeka",
@@ -65,8 +66,9 @@ export default function TutorPage() {
     setCurrentGrade(grade);
     setProfile((prev) => ({
       ...prev,
+      jenjang: grade,
       grade_level: grade,
-      grade_class: `${grade}-${grade === "SD" ? "4" : grade === "SMP" ? "8" : "10"}`,
+      grade_class: `${grade}-${grade === "TK" ? "A" : grade === "SD" ? "4" : grade === "SMP" ? "8" : grade === "SMK" ? "11" : "10"}`,
     }));
   }, []);
 
@@ -85,7 +87,7 @@ export default function TutorPage() {
       };
       setMessages((prev) => [...prev, userMsg]);
 
-      const updatedProfile = { ...profile, grade_level: currentGrade };
+      const updatedProfile = { ...profile, jenjang: currentGrade, grade_level: currentGrade };
 
       try {
         const res = await fetch("/api/agent", {
