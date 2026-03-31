@@ -141,11 +141,11 @@ export default function LevelingPage() {
         riwayat_kelas: jenjang,
         rapor_sebelumnya: "tuntas",
       },
-      asesmen: {
-        literasi: { skor_raw: literasiScore, max_skor: 100, butir_benar: literasiCorrect, total_butir: literasiQ.length },
-        numerasi: { skor_raw: numerasiScore, max_skor: 100, butir_benar: numerasiCorrect, total_butir: numerasiQ.length },
+      asesmen_diagnostik: {
+        literasi_score: literasiScore,
+        numerasi_score: numerasiScore,
       },
-      observasi_guru: { kemandirian: 3, perhatian: 3, partisipasi: 3 },
+      observasi_guru: "kemandirian:3,perhatian:3,partisipasi:3",
     };
 
     const output = evaluateLeveling(input, jenjang);
@@ -389,13 +389,20 @@ export default function LevelingPage() {
 
             {/* Level Badge */}
             {(() => {
-              const levelKey = result.level_keputusan as keyof typeof LEVEL_INFO;
-              const levelData = LEVEL_INFO[levelKey] || LEVEL_INFO["Normal"];
+              const decisionMap: Record<string, keyof typeof LEVEL_INFO> = {
+                intensive: "Intensif",
+                reinforcement: "Penguatan",
+                normal: "Normal",
+                enrichment: "Pengayaan",
+                acceleration: "Pengayaan",
+              };
+              const levelKey = decisionMap[result.decision] || "Normal";
+              const levelData = LEVEL_INFO[levelKey];
               return (
                 <div className={`${levelData.bg} border rounded-2xl p-6 text-center`}>
                   <div className="text-3xl mb-2">{levelData.icon}</div>
-                  <div className={`text-2xl font-bold ${levelData.color} mb-1`}>Level: {result.level_keputusan}</div>
-                  <div className="text-sm text-neutral-300 mb-2">{result.program}</div>
+                  <div className={`text-2xl font-bold ${levelData.color} mb-1`}>Level: {levelKey}</div>
+                  <div className="text-sm text-neutral-300 mb-2">{result.rencana_intervensi}</div>
                   <p className="text-xs text-neutral-400 max-w-sm mx-auto">{levelData.desc}</p>
                 </div>
               );
