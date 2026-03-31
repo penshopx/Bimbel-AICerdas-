@@ -1,4 +1,5 @@
 import { ConceptKernel, Subject } from "@/types";
+import { getContentModule } from "@/data/content";
 
 interface ConceptTemplate {
   definisi: string;
@@ -276,9 +277,28 @@ const CONCEPT_DATABASE: Record<string, ConceptTemplate> = {
 
 export function getSubjectConcept(
   topic: string,
-  _subject: Subject,
-  _grade: string
+  subject: Subject,
+  grade: string
 ): ConceptKernel {
+  // First, try to get from content modules (real learning content)
+  const jenjang = grade.split("-")[0] as "TK" | "SD" | "SMP" | "SMA" | "SMK";
+  if (["TK", "SD", "SMP", "SMA", "SMK"].includes(jenjang)) {
+    const contentModule = getContentModule(jenjang, grade, subject, topic);
+    if (contentModule?.materi_inti) {
+      return {
+        definisi: contentModule.identitas?.judul
+          ? `Materi "${contentModule.identitas.judul}" untuk ${jenjang} ${contentModule.identitas.mapel}.`
+          : `${topic} merupakan konsep penting yang perlu dipahami.`,
+        metode: contentModule.tujuan_pembelajaran || [],
+        rumus: undefined,
+        syarat_pemakaian: contentModule.identitas?.prasyarat || [],
+        worked_examples: [],
+        common_mistakes: [],
+      };
+    }
+  }
+
+  // Fallback to concept template database
   const topicLower = topic.toLowerCase();
 
   let template: ConceptTemplate | undefined;

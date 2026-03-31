@@ -16,6 +16,7 @@ import {
   SessionResult,
   Question,
 } from "@/types";
+import { getContentModule } from "@/data/content";
 
 export async function POST(request: NextRequest) {
   try {
@@ -67,12 +68,22 @@ export async function POST(request: NextRequest) {
         learningRequest.topic,
         conceptKernel
       );
+
+      // Check if we have a real content module for this topic
+      const contentModule = getContentModule(
+        profile.jenjang,
+        profile.grade_class,
+        learningRequest.subject,
+        learningRequest.topic
+      );
+      const contentMateri = contentModule?.materi_inti || null;
+
       messages.push({
         role: "agent",
         agent_name: `${profile.grade_level}-TUTOR`,
-        content: `Penjelasan sesuai level ${profile.grade_level} telah disiapkan.`,
+        content: `Penjelasan sesuai level ${profile.grade_level} telah disiapkan.${contentMateri ? " (materi konten tersedia)" : ""}`,
         timestamp: new Date().toISOString(),
-        metadata: { tutor_output: tutorOutput },
+        metadata: { tutor_output: tutorOutput, has_content: !!contentMateri },
       });
 
       // Step 4: ITEMSMITH generates practice set
@@ -96,8 +107,10 @@ export async function POST(request: NextRequest) {
       });
 
       // Step 6: SAFEGUARD-KIDS quality gate
-      const safeguardResult = safeguardCheck(tutorOutput.explanation_script);
-      let finalExplanation = tutorOutput.explanation_script;
+      // Use content module materi_inti if available, otherwise use tutor explanation
+      const rawExplanation = contentMateri || tutorOutput.explanation_script;
+      const safeguardResult = safeguardCheck(rawExplanation);
+      let finalExplanation = rawExplanation;
       if (safeguardResult.status === "REVISE") {
         finalExplanation = applySafeguardRevision(
           finalExplanation,
